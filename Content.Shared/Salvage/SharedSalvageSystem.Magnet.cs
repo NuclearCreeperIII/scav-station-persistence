@@ -1,8 +1,10 @@
+using System.Linq;
 using Content.Shared.Destructible.Thresholds;
 using Content.Shared.Procedural;
 using Content.Shared.Procedural.DungeonLayers;
 using Content.Shared.Random;
 using Content.Shared.Random.Helpers;
+using Content.Shared.Salvage.Auction;
 using Content.Shared.Salvage.Magnet;
 using Robust.Shared.Prototypes;
 using Robust.Shared.Random;
@@ -16,9 +18,9 @@ public abstract partial class SharedSalvageSystem
 
     private readonly Dictionary<ISalvageMagnetOffering, float> _offeringWeights = new()
     {
-        { new AsteroidOffering(), 4.5f },
+        // { new AsteroidOffering(), 4.5f }, // Scav: Disabled
         { new DebrisOffering(), 3.5f },
-        // { new SalvageOffering(), 2.0f }, Persistence14: Only roids and Debris available (for now).
+        { new SalvageOffering(), 2.0f }, // Scav: Reenabled from persistence disabling
     };
 
     private readonly List<ProtoId<DungeonConfigPrototype>> _asteroidConfigs = new()
@@ -44,6 +46,7 @@ public abstract partial class SharedSalvageSystem
         rand.SetSeed(seed);
 
         var type = SharedRandomExtensions.Pick(_offeringWeights, rand);
+        var rating = rand.NextGaussian(50, 30);
         switch (type)
         {
             case AsteroidOffering:
@@ -83,12 +86,15 @@ public abstract partial class SharedSalvageSystem
                 var id = rand.Pick(_debrisConfigs);
                 return new DebrisOffering
                 {
-                    Id = id
+                    Id = id,
+                    Rating = rating,
                 };
             case SalvageOffering:
                 // Salvage map seed
                 _salvageMaps.Clear();
-                _salvageMaps.AddRange(ProtoMan.EnumeratePrototypes<SalvageMapPrototype>());
+                _salvageMaps.AddRange(ProtoMan.EnumeratePrototypes<SalvageMapPrototype>().Where(x => x.Rating != 0 && rating - 20 <= x.Rating && x.Rating <= rating + 20 )); // Scav: Exclude maps with unset rating (this is all maps pre-rating update) and filter based on desired rating
+                if (_salvageMaps.Count == 0)
+                    _salvageMaps.AddRange(ProtoMan.EnumeratePrototypes<SalvageMapPrototype>().Where(x => x.Rating != 0)); //Fallback: if nothing was found get any
                 _salvageMaps.Sort((x, y) => string.Compare(x.ID, y.ID, StringComparison.Ordinal));
                 var mapIndex = rand.Next(_salvageMaps.Count);
                 var map = _salvageMaps[mapIndex];

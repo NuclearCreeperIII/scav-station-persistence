@@ -18,4 +18,16 @@ public sealed partial class SalvageMapPrototype : IPrototype
     /// </summary>
     [DataField(required: true)]
     public LocId SizeString;
+
+    /// <summary>
+    /// Name of the wreck.
+    /// </summary>
+    [DataField]
+    public string Name = "Unknown";
+
+    /// <summary>
+    /// Quality rating, 0-100.
+    /// </summary>
+    [DataField]
+    public int Rating;
 }

@@ -36,6 +36,8 @@
   id: SmallCargo
   mapPath: /Maps/Salvage/small-cargo.yml
   sizeString: salvage-map-wreck-size-small
+  name: Cargo Shuttle
+  rating: 20
 
 - type: salvageMap
   id: SmallChapel
