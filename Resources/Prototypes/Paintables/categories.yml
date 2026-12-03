@@ -3,6 +3,7 @@
   groups:
   - AirlockStandard
   - AirlockGlass
+  - AirlockHatch # Wilds Sector 14
 
 - type: paintableGroupCategory
   id: Canisters

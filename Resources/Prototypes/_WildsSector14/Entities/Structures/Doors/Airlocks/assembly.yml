@@ -1,0 +1,11 @@
+- type: entity
+  parent: AirlockAssembly
+  id: AirlockAssemblyAirtightHatch
+  suffix: Hatch
+  components:
+  - type: Sprite
+    sprite: Structures/Doors/Airlocks/Standard/hatch.rsi
+    state: "assembly"
+  - type: Construction
+    graph: AirlockHatch
+    node: assembly

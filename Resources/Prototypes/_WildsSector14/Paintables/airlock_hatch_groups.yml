@@ -1,0 +1,9 @@
+- type: paintableGroup
+  id: AirlockHatch
+  time: 3
+  cost: 3
+  defaultStyle: basic
+  styles:
+    basic: AirlockHatch
+    maintenance: AirlockHatchMaintenance
+    syndicate: AirlockHatchSyndicate
