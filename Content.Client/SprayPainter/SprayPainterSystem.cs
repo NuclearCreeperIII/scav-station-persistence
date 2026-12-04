@@ -79,12 +79,7 @@ public sealed partial class SprayPainterSystem : SharedSprayPainterSystem
         Decals.Clear();
         foreach (var decalPrototype in ProtoMan.EnumeratePrototypes<DecalPrototype>().OrderBy(x => x.ID))
         {
-            if (!decalPrototype.Tags.Contains("station")
-                && !decalPrototype.Tags.Contains("markings")
-                || decalPrototype.Tags.Contains("dirty"))
-                continue;
-
-            Decals.Add(new SprayPainterDecalEntry(decalPrototype.ID, decalPrototype.Sprite));
+            Decals.Add(new SprayPainterDecalEntry(decalPrototype.ID, decalPrototype.Sprite, decalPrototype.Tags));
         }
     }
 
@@ -126,4 +121,4 @@ public sealed partial class SprayPainterSystem : SharedSprayPainterSystem
 /// <summary>
 /// A spray paintable decal, mapped by ID.
 /// </summary>
-public sealed record SprayPainterDecalEntry(string Name, SpriteSpecifier Sprite);
+public sealed record SprayPainterDecalEntry(string Name, SpriteSpecifier Sprite, List<string> Tags);

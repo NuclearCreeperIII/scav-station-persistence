@@ -34,11 +34,18 @@ public sealed class SprayPainterBoundUserInterface(EntityUid owner, Enum uiKey) 
         }
 
         var sprayPainter = EntMan.System<SprayPainterSystem>();
-        _window.PopulateCategories(sprayPainter.PaintableStylesByGroup, sprayPainter.PaintableGroupsByCategory, sprayPainter.Decals);
-        Update();
 
         if (EntMan.TryGetComponent(Owner, out SprayPainterComponent? sprayPainterComp))
+        {
+            _window.PopulateCategories(sprayPainter.PaintableStylesByGroup, sprayPainter.PaintableGroupsByCategory, sprayPainter.Decals, sprayPainterComp.DecalWhiteList, sprayPainterComp.DecalBlacklist);
+            Update();
             _window.SetSelectedTab(sprayPainterComp.SelectedTab);
+        }
+        else
+        {
+            _window.PopulateCategories(sprayPainter.PaintableStylesByGroup, sprayPainter.PaintableGroupsByCategory, sprayPainter.Decals);
+            Update();
+        }
     }
 
     public override void Update()

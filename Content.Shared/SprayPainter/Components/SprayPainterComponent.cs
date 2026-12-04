@@ -111,6 +111,18 @@ public sealed partial class SprayPainterComponent : Component
     /// </summary>
     [DataField, AutoNetworkedField]
     public bool ColorPickerEnabled = false;
+
+    /// <summary>
+    /// If not null, only decals with the listed tags will be displayed
+    /// </summary>
+    [DataField]
+    public List<string>? DecalWhiteList;
+
+    /// <summary>
+    /// If not null, decals with the listed tags will be hidden
+    /// </summary>
+    [DataField]
+    public List<string>? DecalBlacklist;
 }
 
 /// <summary>

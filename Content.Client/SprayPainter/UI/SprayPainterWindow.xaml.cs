@@ -100,7 +100,7 @@ public sealed partial class SprayPainterWindow : DefaultWindow
     /// <param name="stylesByGroup">Each group, mapped by name to the set of named styles by their associated entity prototype.</param>
     /// <param name="groupsByCategory">The set of categories and the groups associated with them.</param>
     /// <param name="decals">A list of each decal.</param>
-    public void PopulateCategories(Dictionary<string, Dictionary<string, EntProtoId>> stylesByGroup, Dictionary<string, List<string>> groupsByCategory, List<SprayPainterDecalEntry> decals)
+    public void PopulateCategories(Dictionary<string, Dictionary<string, EntProtoId>> stylesByGroup, Dictionary<string, List<string>> groupsByCategory, List<SprayPainterDecalEntry> decals, List<string>? decalWhitelist = null, List<string>? decalBlacklist = null)
     {
         bool tabsCleared = false;
         var lastTab = Tabs.CurrentTab;
@@ -201,6 +201,11 @@ public sealed partial class SprayPainterWindow : DefaultWindow
                 Tabs.AddChild(_sprayPainterDecals);
                 TabContainer.SetTabTitle(_sprayPainterDecals, Loc.GetString("spray-painter-tab-category-decals"));
             }
+
+            decals = decals.Where(d =>
+                    (decalWhitelist is null || d.Tags.Intersect(decalWhitelist).Any()) &&
+                    !d.Tags.Intersect(decalBlacklist ?? []).Any())
+                .ToList();
 
             _sprayPainterDecals.PopulateDecals(decals, _spriteSystem);
         }
