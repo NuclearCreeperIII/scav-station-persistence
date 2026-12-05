@@ -37,7 +37,7 @@ public sealed class SprayPainterBoundUserInterface(EntityUid owner, Enum uiKey) 
 
         if (EntMan.TryGetComponent(Owner, out SprayPainterComponent? sprayPainterComp))
         {
-            _window.PopulateCategories(sprayPainter.PaintableStylesByGroup, sprayPainter.PaintableGroupsByCategory, sprayPainter.Decals, sprayPainterComp.DecalWhiteList, sprayPainterComp.DecalBlacklist);
+            _window.PopulateCategories(sprayPainter.PaintableStylesByGroup, sprayPainter.PaintableGroupsByCategory, sprayPainter.Decals, sprayPainterComp.DecalWhitelist, sprayPainterComp.DecalBlacklist);
             Update();
             _window.SetSelectedTab(sprayPainterComp.SelectedTab);
         }

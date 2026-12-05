@@ -44,6 +44,11 @@
       hydrogen: '#30648C'
       methane: '#3D1215'
       nitrous oxide: '#9C1728'
+    decalWhitelist:
+    - station
+    - markings
+    decalBlacklist:
+    - dirty
   - type: StaticPrice
     price: 40
   - type: LimitedCharges

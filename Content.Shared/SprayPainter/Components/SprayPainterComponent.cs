@@ -116,7 +116,7 @@ public sealed partial class SprayPainterComponent : Component
     /// If not null, only decals with the listed tags will be displayed
     /// </summary>
     [DataField]
-    public List<string>? DecalWhiteList;
+    public List<string>? DecalWhitelist;
 
     /// <summary>
     /// If not null, decals with the listed tags will be hidden
