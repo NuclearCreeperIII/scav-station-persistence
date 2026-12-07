@@ -1,0 +1,29 @@
+- type: entity
+  parent: SprayPainter
+  id: RLD
+  name: RLD
+  description: The rapid landscaping device can be used to place plants
+  components:
+  - type: Sprite
+    sprite: _Scav/Objects/Tools/rld.rsi
+    state: icon
+  - type: Item
+    sprite: _Scav/Objects/Tools/rld.rsi
+  - type: ActivatableUI
+    key: enum.SprayPainterUiKey.Key
+  - type: UserInterface
+    interfaces:
+      enum.SprayPainterUiKey.Key:
+        type: SprayPainterBoundUserInterface
+  - type: SprayPainter
+    selectedDecal: Busha1
+    decalWhitelist:
+    - flora
+  - type: StaticPrice
+    price: 40
+  - type: LimitedCharges
+    maxCharges: 90
+    lastCharges: 90
+  - type: PhysicalComposition
+    materialComposition:
+      Steel: 100
