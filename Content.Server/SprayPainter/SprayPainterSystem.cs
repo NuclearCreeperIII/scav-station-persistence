@@ -103,7 +103,7 @@ public sealed partial class SprayPainterSystem : SharedSprayPainterSystem
                 return;
             }
 
-            var decals = _decals.GetDecalsInRange(grid, position.Position, validDelegate: IsDecalValid);
+            var decals = _decals.GetDecalsInRange(grid, position.Position, validDelegate: x => IsDecalValid(x, ent));
             if (decals.Count <= 0)
             {
                 _popup.PopupEntity(Loc.GetString("spray-painter-interact-nothing-to-remove"), args.User, args.User);
@@ -126,14 +126,13 @@ public sealed partial class SprayPainterSystem : SharedSprayPainterSystem
     /// <summary>
     /// Returns whether <paramref name="decal"/> is valid to interact with when a spray painter is used to interact with the floor.
     /// </summary>
-    private bool IsDecalValid(Decal decal)
+    private bool IsDecalValid(Decal decal, Entity<SprayPainterComponent> painter)
     {
         if (!ProtoMan.TryIndex<DecalPrototype>(decal.Id, out var decalProto))
             return false;
 
-        return (decalProto.Tags.Contains("station")
-            || decalProto.Tags.Contains("markings"))
-            && !decalProto.Tags.Contains("dirty");
+        return (painter.Comp.DecalWhitelist is null || decalProto.Tags.Intersect(painter.Comp.DecalWhitelist).Any())
+               && !decalProto.Tags.Intersect(painter.Comp.DecalBlacklist ?? []).Any();
     }
 
     /// <summary>
@@ -233,7 +232,7 @@ public sealed partial class SprayPainterSystem : SharedSprayPainterSystem
             return;
 
         var clickPos = args.ClickLocation.Position;
-        var decals = _decals.GetDecalsInRange(grid, clickPos, validDelegate: IsDecalValid);
+        var decals = _decals.GetDecalsInRange(grid, clickPos, validDelegate: x => IsDecalValid(x, ent));
         if (decals.Count == 0)
         {
             _popup.PopupEntity(Loc.GetString("spray-painter-interact-no-color-pick"), args.User, args.User);
