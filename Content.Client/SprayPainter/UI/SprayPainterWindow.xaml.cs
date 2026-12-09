@@ -100,7 +100,7 @@ public sealed partial class SprayPainterWindow : DefaultWindow
     /// <param name="stylesByGroup">Each group, mapped by name to the set of named styles by their associated entity prototype.</param>
     /// <param name="groupsByCategory">The set of categories and the groups associated with them.</param>
     /// <param name="decals">A list of each decal.</param>
-    public void PopulateCategories(Dictionary<string, Dictionary<string, EntProtoId>> stylesByGroup, Dictionary<string, List<string>> groupsByCategory, List<SprayPainterDecalEntry> decals, List<string>? decalWhitelist = null, List<string>? decalBlacklist = null)
+    public void PopulateCategories(Dictionary<string, Dictionary<string, EntProtoId>> stylesByGroup, Dictionary<string, List<string>> groupsByCategory, List<SprayPainterDecalEntry> decals, List<string>? decalWhitelist = null, List<string>? decalBlacklist = null, bool onlyDecals = false)
     {
         bool tabsCleared = false;
         var lastTab = Tabs.CurrentTab;
@@ -116,73 +116,76 @@ public sealed partial class SprayPainterWindow : DefaultWindow
         }
 
         // Only clear if the entries change. Otherwise the list would "jump" after selecting an item
-        if (tabsCleared || !_currentStylesByGroup.Equals(stylesByGroup))
+        if (!onlyDecals)
         {
-            _currentStylesByGroup = stylesByGroup;
-
-            var tabIndex = 0;
-            foreach (var (categoryName, categoryGroups) in groupsByCategory.OrderBy(c => c.Key))
+            if (tabsCleared || !_currentStylesByGroup.Equals(stylesByGroup) || true)
             {
-                if (categoryGroups.Count <= 0)
-                    continue;
+                _currentStylesByGroup = stylesByGroup;
 
-                // Repopulating controls:
-                //      ensure that categories with multiple groups have separate subtabs
-                //      but single-group categories do not.
-                if (tabsCleared)
+                var tabIndex = 0;
+                foreach (var (categoryName, categoryGroups) in groupsByCategory.OrderBy(c => c.Key))
                 {
-                    TabContainer? subTabs = null;
-                    if (categoryGroups.Count > 1)
-                        subTabs = new();
-
-                    foreach (var group in categoryGroups)
-                    {
-                        if (!stylesByGroup.TryGetValue(group, out var styles))
-                            continue;
-
-                        var groupControl = new SprayPainterGroup();
-                        groupControl.OnButtonPressed += OnStyleSelected;
-                        _paintableControls[group] = groupControl;
-                        if (categoryGroups.Count > 1)
-                        {
-                            if (subTabs != null)
-                            {
-                                subTabs?.AddChild(groupControl);
-                                var subTabLocalization = Loc.GetString("spray-painter-tab-group-" + group.ToLower());
-                                TabContainer.SetTabTitle(groupControl, subTabLocalization);
-                            }
-                        }
-                        else
-                        {
-                            Tabs.AddChild(groupControl);
-                        }
-                    }
-
-                    if (subTabs != null)
-                        Tabs.AddChild(subTabs);
-
-                    var tabLocalization = Loc.GetString("spray-painter-tab-category-" + categoryName.ToLower());
-                    Tabs.SetTabTitle(tabIndex, tabLocalization);
-                    tabIndex++;
-                }
-
-                // Finally, populate all groups with new data.
-                foreach (var group in categoryGroups)
-                {
-                    if (!stylesByGroup.TryGetValue(group, out var styles) ||
-                        !_paintableControls.TryGetValue(group, out var control))
+                    if (categoryGroups.Count <= 0)
                         continue;
 
-                    var dataList = styles
-                        .Select(e => new SpriteListData(group, e.Key, e.Value, 0))
-                        .OrderBy(d => Loc.GetString($"spray-painter-style-{group.ToLower()}-{d.Style.ToLower()}"))
-                        .ToList();
-                    control.PopulateList(dataList);
+                    // Repopulating controls:
+                    //      ensure that categories with multiple groups have separate subtabs
+                    //      but single-group categories do not.
+                    if (tabsCleared)
+                    {
+                        TabContainer? subTabs = null;
+                        if (categoryGroups.Count > 1)
+                            subTabs = new();
+
+                        foreach (var group in categoryGroups)
+                        {
+                            if (!stylesByGroup.TryGetValue(group, out var styles))
+                                continue;
+
+                            var groupControl = new SprayPainterGroup();
+                            groupControl.OnButtonPressed += OnStyleSelected;
+                            _paintableControls[group] = groupControl;
+                            if (categoryGroups.Count > 1)
+                            {
+                                if (subTabs != null)
+                                {
+                                    subTabs?.AddChild(groupControl);
+                                    var subTabLocalization = Loc.GetString("spray-painter-tab-group-" + group.ToLower());
+                                    TabContainer.SetTabTitle(groupControl, subTabLocalization);
+                                }
+                            }
+                            else
+                            {
+                                Tabs.AddChild(groupControl);
+                            }
+                        }
+
+                        if (subTabs != null)
+                            Tabs.AddChild(subTabs);
+
+                        var tabLocalization = Loc.GetString("spray-painter-tab-category-" + categoryName.ToLower());
+                        Tabs.SetTabTitle(tabIndex, tabLocalization);
+                        tabIndex++;
+                    }
+
+                    // Finally, populate all groups with new data.
+                    foreach (var group in categoryGroups)
+                    {
+                        if (!stylesByGroup.TryGetValue(group, out var styles) ||
+                            !_paintableControls.TryGetValue(group, out var control))
+                            continue;
+
+                        var dataList = styles
+                            .Select(e => new SpriteListData(group, e.Key, e.Value, 0))
+                            .OrderBy(d => Loc.GetString($"spray-painter-style-{group.ToLower()}-{d.Style.ToLower()}"))
+                            .ToList();
+                        control.PopulateList(dataList);
+                    }
                 }
             }
-        }
 
-        PopulateColors(_currentPalette);
+            PopulateColors(_currentPalette);
+        }
 
         if (!_currentDecals.Equals(decals))
         {

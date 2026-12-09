@@ -123,6 +123,12 @@ public sealed partial class SprayPainterComponent : Component
     /// </summary>
     [DataField]
     public List<string>? DecalBlacklist;
+
+    /// <summary>
+    /// Should this painter only display the decal editor, with none of the secondary functionality?
+    /// </summary>
+    [DataField]
+    public bool OnlyDecals = false;
 }
 
 /// <summary>

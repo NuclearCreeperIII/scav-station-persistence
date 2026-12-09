@@ -1,7 +1,7 @@
 - type: entity
   parent: SprayPainter
-  id: RLD
-  name: RLD
+  id: RapidLandscapingDevice
+  name: rapid landscaping device
   description: The rapid landscaping device can be used to place plants
   components:
   - type: Sprite
@@ -16,6 +16,8 @@
       enum.SprayPainterUiKey.Key:
         type: SprayPainterBoundUserInterface
   - type: SprayPainter
+    onlyDecals: true
+    decalMode: Add
     selectedDecal: Busha1
     decalWhitelist:
     - flora

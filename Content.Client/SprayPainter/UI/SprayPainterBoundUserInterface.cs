@@ -1,4 +1,6 @@
+using System.Globalization;
 using Content.Shared.Decals;
+using Content.Shared.IdentityManagement;
 using Content.Shared.SprayPainter;
 using Content.Shared.SprayPainter.Components;
 using Robust.Client.UserInterface;
@@ -33,11 +35,13 @@ public sealed class SprayPainterBoundUserInterface(EntityUid owner, Enum uiKey) 
             _window.OnDecalColorPickerToggled += OnDecalColorPickerToggled;
         }
 
+        _window.Title = CultureInfo.CurrentCulture.TextInfo.ToTitleCase(Identity.Name(owner, EntMan));
+
         var sprayPainter = EntMan.System<SprayPainterSystem>();
 
         if (EntMan.TryGetComponent(Owner, out SprayPainterComponent? sprayPainterComp))
         {
-            _window.PopulateCategories(sprayPainter.PaintableStylesByGroup, sprayPainter.PaintableGroupsByCategory, sprayPainter.Decals, sprayPainterComp.DecalWhitelist, sprayPainterComp.DecalBlacklist);
+            _window.PopulateCategories(sprayPainter.PaintableStylesByGroup, sprayPainter.PaintableGroupsByCategory, sprayPainter.Decals, sprayPainterComp.DecalWhitelist, sprayPainterComp.DecalBlacklist, sprayPainterComp.OnlyDecals);
             Update();
             _window.SetSelectedTab(sprayPainterComp.SelectedTab);
         }
@@ -56,7 +60,8 @@ public sealed class SprayPainterBoundUserInterface(EntityUid owner, Enum uiKey) 
         if (!EntMan.TryGetComponent(Owner, out SprayPainterComponent? sprayPainter))
             return;
 
-        _window.PopulateColors(sprayPainter.ColorPalette);
+        if (!sprayPainter.OnlyDecals)
+            _window.PopulateColors(sprayPainter.ColorPalette);
         if (sprayPainter.PickedColor != null)
             _window.SelectColor(sprayPainter.PickedColor);
         _window.SetSelectedStyles(sprayPainter.StylesByGroup);
