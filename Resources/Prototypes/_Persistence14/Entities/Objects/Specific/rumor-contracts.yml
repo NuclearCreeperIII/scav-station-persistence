@@ -51,15 +51,15 @@
         Quantity: 1.25
   - type: RumorContract
 
-- type: entity
-  id: RumorContractZenith
-  suffix: Zenith
-  parent: RumorContractBase
-  components:
-  - type: Sprite
-    color: Red
-  - type: RumorContract
-    faction: Zenith
+# - type: entity
+#   id: RumorContractZenith
+#   suffix: Zenith
+#   parent: RumorContractBase
+#   components:
+#   - type: Sprite
+#     color: Red
+#   - type: RumorContract
+#     faction: Zenith
 
 - type: entity
   id: RumorContractGreen
@@ -71,15 +71,15 @@
   - type: RumorContract
     faction: Green
 
-- type: entity
-  id: RumorContractMarines
-  suffix: Marines
-  parent: RumorContractBase
-  components:
-  - type: Sprite
-    color: Olive
-  - type: RumorContract
-    faction: Marines
+# - type: entity
+#   id: RumorContractMarines
+#   suffix: Marines
+#   parent: RumorContractBase
+#   components:
+#   - type: Sprite
+#     color: Olive
+#   - type: RumorContract
+#     faction: Marines
 
 - type: entity
   id: RumorContractPrecursor
@@ -91,22 +91,22 @@
   - type: RumorContract
     faction: Precursor
 
-- type: entity
-  id: RumorContractLuminals
-  suffix: Luminals
-  parent: RumorContractBase
-  components:
-  - type: Sprite
-    color: Yellow
-  - type: RumorContract
-    faction: Luminals
+# - type: entity
+#   id: RumorContractLuminals
+#   suffix: Luminals
+#   parent: RumorContractBase
+#   components:
+#   - type: Sprite
+#     color: Yellow
+#   - type: RumorContract
+#     faction: Luminals
 
-- type: entity
-  id: RumorContractShadow
-  suffix: Shadow
-  parent: RumorContractBase
-  components:
-  - type: Sprite
-    color: DarkGray
-  - type: RumorContract
-    faction: Shadow
+# - type: entity
+#   id: RumorContractShadow
+#   suffix: Shadow
+#   parent: RumorContractBase
+#   components:
+#   - type: Sprite
+#     color: DarkGray
+#   - type: RumorContract
+#     faction: Shadow

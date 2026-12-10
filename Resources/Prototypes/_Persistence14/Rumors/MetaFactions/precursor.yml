@@ -22,7 +22,7 @@
     # - PrecursorCodexFragment
     - PrecursorPJs
     - PrecursorMerchCrate
-    - PrecursorRumorContract
+    # - PrecursorRumorContract
   rewardsToOffer: 2
 
 - type: metaFactionLevel
