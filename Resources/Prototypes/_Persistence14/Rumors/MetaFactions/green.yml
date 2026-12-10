@@ -23,7 +23,7 @@
     # - GreenCodexFragment
     - GreenPlasmaCrate
     - GreenMerchCrate
-    - GreenRumorContract
+    # - GreenRumorContract
   rewardsToOffer: 2
 
 
