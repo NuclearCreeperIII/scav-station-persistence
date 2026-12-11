@@ -35,7 +35,7 @@ public sealed class SprayPainterBoundUserInterface(EntityUid owner, Enum uiKey) 
             _window.OnDecalColorPickerToggled += OnDecalColorPickerToggled;
         }
 
-        _window.Title = CultureInfo.CurrentCulture.TextInfo.ToTitleCase(Identity.Name(owner, EntMan));
+        _window.Title = CultureInfo.CurrentCulture.TextInfo.ToTitleCase(Identity.Name(Owner, EntMan));
 
         var sprayPainter = EntMan.System<SprayPainterSystem>();
 
