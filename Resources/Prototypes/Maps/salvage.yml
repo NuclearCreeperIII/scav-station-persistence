@@ -38,6 +38,7 @@
   sizeString: salvage-map-wreck-size-small
   name: Cargo Shuttle
   rating: 20
+  price: 6000
 
 - type: salvageMap
   id: SmallChapel

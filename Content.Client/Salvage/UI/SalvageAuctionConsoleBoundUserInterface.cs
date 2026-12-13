@@ -50,7 +50,6 @@ public sealed partial class SalvageAuctionConsoleBoundUserInterface : BoundUserI
         _window.Claimed = current.Claimed;
 
         var salvageSystem = _entManager.System<SalvageSystem>();
-        var priceMult = _cfgManager.GetCVar(CCVars.SalvageAuctionPriceMultiplier);
 
         for (var i = 0; i < current.Offers.Count; i++)
         {
@@ -70,6 +69,7 @@ public sealed partial class SalvageAuctionConsoleBoundUserInterface : BoundUserI
             };
 
             double rating;
+            int price;
 
             var container = new BoxContainer
             {
@@ -82,10 +82,12 @@ public sealed partial class SalvageAuctionConsoleBoundUserInterface : BoundUserI
                 case DebrisOffering debris:
                     option.Title = Loc.GetString($"salvage-magnet-debris-{debris.Id}");
                     rating = debris.Rating;
+                    price = 3000;
                     break;
                 case SalvageOffering salvage:
                     option.Title = Loc.GetString($"salvage-map-wreck");
                     rating = salvage.SalvageMap.Rating;
+                    price = salvage.SalvageMap.Price;
                     var nameLabel = new Label
                     {
                         Text = Loc.GetString("salvage-map-wreck-desc-name"),
@@ -129,7 +131,7 @@ public sealed partial class SalvageAuctionConsoleBoundUserInterface : BoundUserI
             {
                 HorizontalAlignment = Control.HAlignment.Right, HorizontalExpand = true,
             };
-            priceValueLabel.SetMarkup((rating * priceMult).ToString());
+            priceValueLabel.SetMarkup(price.ToString());
 
             container.AddChild(priceLabel);
             container.AddChild(priceValueLabel);

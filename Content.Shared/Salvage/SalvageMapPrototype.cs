@@ -30,4 +30,10 @@ public sealed partial class SalvageMapPrototype : IPrototype
     /// </summary>
     [DataField]
     public int Rating;
+
+    /// <summary>
+    /// Purchase price.
+    /// </summary>
+    [DataField]
+    public int Price = 5000;
 }

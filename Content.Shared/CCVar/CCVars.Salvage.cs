@@ -21,10 +21,4 @@ public sealed partial class CCVars
     /// </summary>
     public static readonly CVarDef<float>
         SalvageAuctionCooldown = CVarDef.Create("salvage.auction_cooldown", 200f, CVar.REPLICATED);
-
-    /// <summary>
-    ///     Multiplied against an auction entry's rating to calculate the price.
-    /// </summary>
-    public static readonly CVarDef<float>
-        SalvageAuctionPriceMultiplier = CVarDef.Create("salvage.auction_price_modifier", 3000f, CVar.REPLICATED);
 }
