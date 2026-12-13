@@ -67,11 +67,10 @@ public sealed partial class SalvageSystem
             return;
 
         _ui.SetUiState(entity.Owner, SalvageAuctionConsoleUiKey.Key,
-            new SalvageAuctionConsoleBoundUserInterfaceState(dataComp.Offered)
+            new SalvageAuctionConsoleBoundUserInterfaceState(dataComp.Offered, entity.Comp.ClaimedSeeds)
             {
                 Cooldown = dataComp.OfferCooldown,
                 NextOffer = dataComp.NextOffer,
-                ActiveSeed = dataComp.ActiveSeed,
             });
     }
 
@@ -86,6 +85,9 @@ public sealed partial class SalvageSystem
     {
         var seed = data.Comp.Offered[index];
 
+        if (console.Comp.ClaimedSeeds.Contains(seed))
+            return;
+
         var offering = GetSalvageOffering(seed);
         var salvMap = _mapSystem.CreateMap();
         var salvMapXform = Transform(salvMap);
@@ -94,6 +96,7 @@ public sealed partial class SalvageSystem
         data.Comp.ActiveSeed = seed;
         data.Comp.EndTime = _timing.CurTime + data.Comp.ActiveTime;
         data.Comp.NextOffer = data.Comp.EndTime.Value;
+        console.Comp.ClaimedSeeds.Add(seed);
         UpdateAuctionConsoleUIs(data);
 
         var salvageName = "salvage-auction-default";
@@ -154,7 +157,7 @@ public sealed partial class SalvageSystem
 
             attachedBounds = new Box2Rotated(gridAABB.Translated(gridPos), gridRot, gridPos);
 
-            worldAngle = (gridRot + consoleXform.LocalRotation) - MathF.PI / 2;
+            worldAngle = (gridRot + consoleXform.LocalRotation.Opposite()) - MathF.PI / 2;
             mapId = magnetGridXform.MapID;
         }
         else

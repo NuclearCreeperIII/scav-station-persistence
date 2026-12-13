@@ -47,7 +47,6 @@ public sealed partial class SalvageAuctionConsoleBoundUserInterface : BoundUserI
         _window.ClearOptions();
         _window.Cooldown = current.Cooldown;
         _window.NextOffer = current.NextOffer;
-        _window.Claimed = current.Claimed;
 
         var salvageSystem = _entManager.System<SalvageSystem>();
 
@@ -57,7 +56,7 @@ public sealed partial class SalvageAuctionConsoleBoundUserInterface : BoundUserI
             var offer = salvageSystem.GetSalvageOffering(seed);
             var option = new OfferingWindowOption();
             option.MinWidth = 210f;
-            option.Claimed = current.ActiveSeed == seed;
+            option.Claimed = option.Disabled = current.Claimed.Contains(seed);
             var claimIndex = i;
 
             option.ClaimPressed += _ =>
@@ -66,6 +65,7 @@ public sealed partial class SalvageAuctionConsoleBoundUserInterface : BoundUserI
                 {
                     Index = claimIndex
                 });
+                option.Claimed = option.Disabled = true;
             };
 
             double rating;

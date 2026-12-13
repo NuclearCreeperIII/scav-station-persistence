@@ -6,16 +6,15 @@ namespace Content.Shared.Salvage.Auction;
 public sealed class SalvageAuctionConsoleBoundUserInterfaceState : BoundUserInterfaceState
 {
     public TimeSpan NextOffer;
-    public bool Claimed;
 
     public TimeSpan Cooldown;
 
-    public int ActiveSeed;
-
     public List<int> Offers;
+    public List<int> Claimed;
 
-    public SalvageAuctionConsoleBoundUserInterfaceState(List<int> offers)
+    public SalvageAuctionConsoleBoundUserInterfaceState(List<int> offers, List<int> claimed)
     {
         Offers = offers;
+        Claimed = claimed;
     }
 }

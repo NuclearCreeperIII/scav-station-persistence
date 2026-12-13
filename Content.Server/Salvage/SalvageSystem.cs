@@ -48,6 +48,7 @@ namespace Content.Server.Salvage
 
             InitializeExpeditions();
             InitializeMagnet();
+            InitializeAuction();
             InitializeRunner();
         }
 
