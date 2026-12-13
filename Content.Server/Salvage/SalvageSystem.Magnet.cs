@@ -219,6 +219,7 @@ public sealed partial class SalvageSystem
 
         data.Comp.NextOffer = _timing.CurTime + data.Comp.OfferCooldown;
         UpdateMagnetUIs(data);
+        UpdateAuctionConsoleUIs(data);
     }
 
     // Just need something to announce.

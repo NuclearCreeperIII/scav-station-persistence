@@ -71,12 +71,6 @@ public sealed partial class SalvageAuctionConsoleBoundUserInterface : BoundUserI
             double rating;
             int price;
 
-            var container = new BoxContainer
-            {
-                Orientation = BoxContainer.LayoutOrientation.Horizontal,
-                HorizontalExpand = true,
-            };
-
             switch (offer)
             {
                 case DebrisOffering debris:
@@ -88,6 +82,12 @@ public sealed partial class SalvageAuctionConsoleBoundUserInterface : BoundUserI
                     option.Title = Loc.GetString($"salvage-map-wreck");
                     rating = salvage.SalvageMap.Rating;
                     price = salvage.SalvageMap.Price;
+
+                    var nameContainer = new BoxContainer
+                    {
+                        Orientation = BoxContainer.LayoutOrientation.Horizontal,
+                        HorizontalExpand = true,
+                    };
                     var nameLabel = new Label
                     {
                         Text = Loc.GetString("salvage-map-wreck-desc-name"),
@@ -101,16 +101,23 @@ public sealed partial class SalvageAuctionConsoleBoundUserInterface : BoundUserI
                     };
                     nameValueLabel.SetMarkup(salvage.SalvageMap.Name);
 
-                    container.AddChild(nameLabel);
-                    container.AddChild(nameValueLabel);
+                    nameContainer.AddChild(nameLabel);
+                    nameContainer.AddChild(nameValueLabel);
+                    option.AddContent(nameContainer);
+
                     break;
                 default:
                     continue;
             }
 
+            var ratingContainer = new BoxContainer
+            {
+                Orientation = BoxContainer.LayoutOrientation.Horizontal,
+                HorizontalExpand = true,
+            };
             var ratingLabel = new Label
             {
-                Text = Loc.GetString("salvage-map-wreck-desc-name"), HorizontalAlignment = Control.HAlignment.Left,
+                Text = Loc.GetString("salvage-map-wreck-desc-rating"), HorizontalAlignment = Control.HAlignment.Left,
             };
 
             var ratingValueLabel = new RichTextLabel
@@ -119,9 +126,15 @@ public sealed partial class SalvageAuctionConsoleBoundUserInterface : BoundUserI
             };
             ratingValueLabel.SetMarkup(rating.ToString());
 
-            container.AddChild(ratingLabel);
-            container.AddChild(ratingValueLabel);
+            ratingContainer.AddChild(ratingLabel);
+            ratingContainer.AddChild(ratingValueLabel);
+            option.AddContent(ratingContainer);
 
+            var priceContainer = new BoxContainer
+            {
+                Orientation = BoxContainer.LayoutOrientation.Horizontal,
+                HorizontalExpand = true,
+            };
             var priceLabel = new Label
             {
                 Text = Loc.GetString("salvage-map-wreck-desc-price"), HorizontalAlignment = Control.HAlignment.Left,
@@ -133,10 +146,10 @@ public sealed partial class SalvageAuctionConsoleBoundUserInterface : BoundUserI
             };
             priceValueLabel.SetMarkup(price.ToString());
 
-            container.AddChild(priceLabel);
-            container.AddChild(priceValueLabel);
+            priceContainer.AddChild(priceLabel);
+            priceContainer.AddChild(priceValueLabel);
 
-            option.AddContent(container);
+            option.AddContent(priceContainer);
 
             _window.AddOption(option);
         }

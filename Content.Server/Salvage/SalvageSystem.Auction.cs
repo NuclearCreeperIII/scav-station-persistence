@@ -1,0 +1,235 @@
+using Content.Server.Salvage.Magnet;
+using Content.Shared.Mobs.Components;
+using Content.Shared.Procedural;
+using Content.Shared.Radio;
+using Content.Shared.Salvage.Magnet;
+using Robust.Shared.Exceptions;
+using Robust.Shared.Map;
+using Robust.Shared.Map.Components;
+using Robust.Shared.Prototypes;
+using System.Linq;
+using System.Numerics;
+using System.Threading.Tasks;
+using Content.Server.Salvage.Auction;
+using Content.Shared.Salvage.Auction;
+
+namespace Content.Server.Salvage;
+
+public sealed partial class SalvageSystem
+{
+    private void InitializeAuction()
+    {
+        SubscribeLocalEvent<SalvageAuctionConsoleComponent, AuctionConsolePurchaseEvent>(OnAuctionPurchase);
+        SubscribeLocalEvent<SalvageAuctionConsoleComponent, ComponentStartup>(OnAuctionConsoleStartup);
+        SubscribeLocalEvent<SalvageAuctionConsoleComponent, AnchorStateChangedEvent>(OnAuctionConsoleAnchored);
+    }
+
+    private void OnAuctionPurchase(EntityUid uid, SalvageAuctionConsoleComponent component, ref AuctionConsolePurchaseEvent args)
+    {
+
+        if (!TryComp(uid, out SalvageMagnetDataComponent? dataComp))
+        {
+            return;
+        }
+
+        var index = args.Index;
+        async void TryTakeMagnetOffer()
+        {
+            try
+            {
+                await TakeMagnetOffer((uid, dataComp), index, (uid, component));
+            }
+            catch (Exception e)
+            {
+                _runtimeLog.LogException(e, $"{nameof(SalvageSystem)}.{nameof(TakeMagnetOffer)}");
+            }
+        }
+        TryTakeMagnetOffer();
+    }
+
+    private void OnAuctionConsoleStartup(EntityUid uid, SalvageAuctionConsoleComponent component, ComponentStartup args)
+    {
+        UpdateAuctionConsoleUI((uid, component), Transform(uid));
+    }
+
+    private void OnAuctionConsoleAnchored(EntityUid uid, SalvageAuctionConsoleComponent component, ref AnchorStateChangedEvent args)
+    {
+        if (!args.Anchored)
+            return;
+
+        UpdateAuctionConsoleUI((uid, component), args.Transform);
+    }
+
+    private void UpdateAuctionConsoleUI(Entity<SalvageAuctionConsoleComponent> entity, TransformComponent xform)
+    {
+
+        if (!TryComp(entity, out SalvageMagnetDataComponent? dataComp))
+            return;
+
+        _ui.SetUiState(entity.Owner, SalvageAuctionConsoleUiKey.Key,
+            new SalvageAuctionConsoleBoundUserInterfaceState(dataComp.Offered)
+            {
+                Cooldown = dataComp.OfferCooldown,
+                NextOffer = dataComp.NextOffer,
+                ActiveSeed = dataComp.ActiveSeed,
+            });
+    }
+
+    private void UpdateAuctionConsoleUIs(Entity<SalvageMagnetDataComponent> data)
+    {
+        if (!TryComp(data, out SalvageAuctionConsoleComponent? dataComp))
+            return;
+        UpdateAuctionConsoleUI((data.Owner, dataComp), Transform(data.Owner));
+    }
+
+    private async Task TakeMagnetOffer(Entity<SalvageMagnetDataComponent> data, int index, Entity<SalvageAuctionConsoleComponent> console)
+    {
+        var seed = data.Comp.Offered[index];
+
+        var offering = GetSalvageOffering(seed);
+        var salvMap = _mapSystem.CreateMap();
+        var salvMapXform = Transform(salvMap);
+
+        // Set values while awaiting asteroid dungeon if relevant so we can't double-take offers.
+        data.Comp.ActiveSeed = seed;
+        data.Comp.EndTime = _timing.CurTime + data.Comp.ActiveTime;
+        data.Comp.NextOffer = data.Comp.EndTime.Value;
+        UpdateAuctionConsoleUIs(data);
+
+        var salvageName = "salvage-auction-default";
+
+        switch (offering)
+        {
+            case DebrisOffering debris:
+                var debrisProto = ProtoMan.Index<DungeonConfigPrototype>(debris.Id);
+                var debrisGrid = _mapSystem.CreateGridEntity(salvMap);
+                await _dungeon.GenerateDungeonAsync(debrisProto, debrisGrid.Owner, debrisGrid.Comp, Vector2i.Zero, seed);
+                break;
+            case SalvageOffering wreck:
+                var salvageProto = wreck.SalvageMap;
+
+                if (!_loader.TryLoadGrid(salvMapXform.MapID, salvageProto.MapPath, out _))
+                {
+                    Report(console, MagnetChannel, "salvage-system-announcement-spawn-debris-disintegrated");
+                    _mapSystem.DeleteMap(salvMapXform.MapID);
+                    return;
+                }
+
+                break;
+            default:
+                throw new ArgumentOutOfRangeException();
+        }
+
+        Box2? bounds = null;
+
+        if (salvMapXform.ChildCount == 0)
+        {
+            Report(console.Owner, MagnetChannel, "salvage-system-announcement-spawn-no-debris-available");
+            return;
+        }
+
+        var mapChildren = salvMapXform.ChildEnumerator;
+
+        while (mapChildren.MoveNext(out var mapChild))
+        {
+            // If something went awry in dungen.
+            if (!_gridQuery.TryGetComponent(mapChild, out var childGrid))
+                continue;
+
+            var childAABB = _transform.GetWorldMatrix(mapChild).TransformBox(childGrid.LocalAABB);
+            bounds = bounds?.Union(childAABB) ?? childAABB;
+        }
+
+        var consoleXform = Transform(console.Owner);
+        var consoleGridUid = consoleXform.GridUid;
+        var attachedBounds = new Box2Rotated();
+        var mapId = MapId.Nullspace;
+        Angle worldAngle;
+
+        if (consoleGridUid != null)
+        {
+            var magnetGridXform = Transform(consoleGridUid.Value);
+            var (gridPos, gridRot) = _transform.GetWorldPositionRotation(magnetGridXform);
+            var gridAABB = _gridQuery.GetComponent(consoleGridUid.Value).LocalAABB;
+
+            attachedBounds = new Box2Rotated(gridAABB.Translated(gridPos), gridRot, gridPos);
+
+            worldAngle = (gridRot + consoleXform.LocalRotation) - MathF.PI / 2;
+            mapId = magnetGridXform.MapID;
+        }
+        else
+        {
+            worldAngle = _random.NextAngle();
+        }
+
+        if (!TryGetSalvagePlacementLocation(console, mapId, attachedBounds, bounds!.Value, worldAngle, out var spawnLocation, out var spawnAngle))
+        {
+            Report(console.Owner, MagnetChannel, "salvage-system-announcement-spawn-no-debris-available");
+            _mapSystem.DeleteMap(salvMapXform.MapID);
+            return;
+        }
+
+        // I have no idea if we want to return on failure or not
+        // but I assume trying to set the parent with a null value wouldn't have worked out anyways
+        if (!_mapSystem.TryGetMap(spawnLocation.MapId, out var spawnUid))
+            return;
+
+        data.Comp.ActiveEntities = null;
+        mapChildren = salvMapXform.ChildEnumerator;
+
+        // It worked, move it into position and cleanup values.
+        while (mapChildren.MoveNext(out var mapChild))
+        {
+            var salvXForm = Transform(mapChild);
+            var localPos = salvXForm.LocalPosition;
+
+            _transform.SetParent(mapChild, salvXForm, spawnUid.Value);
+            _transform.SetWorldPositionRotation(mapChild, spawnLocation.Position + localPos, spawnAngle, salvXForm);
+        }
+
+        Report(console.Owner, MagnetChannel, "salvage-auction-announcement-purchased", ("name", salvageName));
+        _mapSystem.DeleteMap(salvMapXform.MapID);
+
+        data.Comp.Announced = false;
+    }
+
+    private bool TryGetSalvagePlacementLocation(Entity<SalvageAuctionConsoleComponent> console, MapId mapId, Box2Rotated attachedBounds, Box2 bounds, Angle worldAngle, out MapCoordinates coords, out Angle angle)
+    {
+        var attachedAABB = attachedBounds.CalcBoundingBox();
+        var magnetPos = _transform.GetWorldPosition(console) + worldAngle.ToVec() * bounds.MaxDimension;
+        var origin = attachedAABB.ClosestPoint(magnetPos);
+        var fraction = 0.50f;
+        var grids = new List<Entity<MapGridComponent>>();
+
+        // Thanks 20kdc
+        for (var i = 0; i < 20; i++)
+        {
+            var randomPos = origin +
+                            worldAngle.ToVec() * (console.Comp.MagnetSpawnDistance * fraction) +
+                            (worldAngle + Math.PI / 2).ToVec() * _random.NextFloat(-console.Comp.LateralOffset, console.Comp.LateralOffset);
+            var finalCoords = new MapCoordinates(randomPos, mapId);
+
+            angle = _random.NextAngle();
+            var box2 = Box2.CenteredAround(finalCoords.Position, bounds.Size);
+            var box2Rot = new Box2Rotated(box2, angle, finalCoords.Position);
+
+            // This doesn't stop it from spawning on top of random things in space
+            // Might be better like this, ghosts could stop it before
+            grids.Clear();
+            _mapSystem.FindGridsIntersecting(finalCoords.MapId, box2Rot, ref grids);
+            if (grids.Count > 0)
+            {
+                // Bump it further and further just in case.
+                fraction += 0.1f;
+                continue;
+            }
+
+            coords = finalCoords;
+            return true;
+        }
+
+        angle = Angle.Zero;
+        coords = MapCoordinates.Nullspace;
+        return false;
+    }
+}
