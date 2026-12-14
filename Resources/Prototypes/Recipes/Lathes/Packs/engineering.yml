@@ -126,6 +126,7 @@
   recipes:
   - RCD
   - HCD
+  - RapidLandscapingDevice
   - PowerDrill
   - WelderExperimental
   - JawsOfLife

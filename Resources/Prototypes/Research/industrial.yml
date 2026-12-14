@@ -69,6 +69,7 @@
   recipeUnlocks:
     RCD: 2
     HCD: 2
+    RapidLandscapingDevice: 2
 
 - type: technology
   id: IndustrialEngineering

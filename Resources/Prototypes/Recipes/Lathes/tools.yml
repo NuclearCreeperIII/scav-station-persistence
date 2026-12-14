@@ -403,3 +403,11 @@
     Plasma: 150
     Uranium: 150
   unlockUses: 3
+
+- type: latheRecipe
+  parent: BaseToolRecipe
+  id: RapidLandscapingDevice
+  result: RapidLandscapingDevice
+  materials:
+    Steel: 300
+    Plastic: 100
