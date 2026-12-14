@@ -111,6 +111,24 @@ public sealed partial class SprayPainterComponent : Component
     /// </summary>
     [DataField, AutoNetworkedField]
     public bool ColorPickerEnabled = false;
+
+    /// <summary>
+    /// If not null, only decals with the listed tags will be displayed
+    /// </summary>
+    [DataField]
+    public List<string>? DecalWhitelist;
+
+    /// <summary>
+    /// If not null, decals with the listed tags will be hidden
+    /// </summary>
+    [DataField]
+    public List<string>? DecalBlacklist;
+
+    /// <summary>
+    /// Should this painter only display the decal editor, with none of the secondary functionality?
+    /// </summary>
+    [DataField]
+    public bool OnlyDecals = false;
 }
 
 /// <summary>

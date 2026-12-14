@@ -44,6 +44,11 @@
       hydrogen: '#30648C'
       methane: '#3D1215'
       nitrous oxide: '#9C1728'
+    decalWhitelist:
+    - station
+    - markings
+    decalBlacklist:
+    - dirty
   - type: StaticPrice
     price: 40
   - type: LimitedCharges
@@ -83,7 +88,7 @@
   parent: BaseItem
   id: SprayPainterAmmo
   name: compressed paint
-  description: A cartridge of highly compressed paint, commonly used in spray painters.
+  description: A cartridge of highly compressed paint, commonly used in spray painters. Makes for surprisingly good fertilizer.
   components:
   - type: SprayPainterAmmo
     charges: 45

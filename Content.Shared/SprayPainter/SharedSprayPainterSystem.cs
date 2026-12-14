@@ -172,6 +172,7 @@ public abstract partial class SharedSprayPainterSystem : EntitySystem
         switch (ent.Comp.DecalMode)
         {
             case DecalPaintMode.Off:
+            case DecalPaintMode.Remove when ent.Comp.OnlyDecals:
             default:
                 ent.Comp.DecalMode = DecalPaintMode.Add;
                 pitch = 1.0f;
