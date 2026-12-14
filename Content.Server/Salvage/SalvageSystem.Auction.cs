@@ -10,6 +10,8 @@ using Robust.Shared.Prototypes;
 using System.Linq;
 using System.Numerics;
 using System.Threading.Tasks;
+using Content.Server._NF.Bank;
+using Content.Server.Popups;
 using Content.Server.Salvage.Auction;
 using Content.Shared.Salvage.Auction;
 
@@ -17,6 +19,9 @@ namespace Content.Server.Salvage;
 
 public sealed partial class SalvageSystem
 {
+    [Dependency] private BankSystem _bank = default!;
+    [Dependency] private PopupSystem _popup = default!;
+
     private void InitializeAuction()
     {
         SubscribeLocalEvent<SalvageAuctionConsoleComponent, AuctionConsolePurchaseEvent>(OnAuctionPurchase);
@@ -33,18 +38,19 @@ public sealed partial class SalvageSystem
         }
 
         var index = args.Index;
-        async void TryTakeMagnetOffer()
+        var buyer = args.Actor;
+        async void TryPurchase()
         {
             try
             {
-                await TakeMagnetOffer((uid, dataComp), index, (uid, component));
+                await TryAuctionPurchase((uid, dataComp), index, (uid, component), buyer);
             }
             catch (Exception e)
             {
-                _runtimeLog.LogException(e, $"{nameof(SalvageSystem)}.{nameof(TakeMagnetOffer)}");
+                _runtimeLog.LogException(e, $"{nameof(SalvageSystem)}.{nameof(TryAuctionPurchase)}");
             }
         }
-        TryTakeMagnetOffer();
+        TryPurchase();
     }
 
     private void OnAuctionConsoleStartup(EntityUid uid, SalvageAuctionConsoleComponent component, ComponentStartup args)
@@ -81,7 +87,7 @@ public sealed partial class SalvageSystem
         UpdateAuctionConsoleUI((data.Owner, dataComp), Transform(data.Owner));
     }
 
-    private async Task TakeMagnetOffer(Entity<SalvageMagnetDataComponent> data, int index, Entity<SalvageAuctionConsoleComponent> console)
+    private async Task TryAuctionPurchase(Entity<SalvageMagnetDataComponent> data, int index, Entity<SalvageAuctionConsoleComponent> console, EntityUid buyer)
     {
         var seed = data.Comp.Offered[index];
 
@@ -89,6 +95,24 @@ public sealed partial class SalvageSystem
             return;
 
         var offering = GetSalvageOffering(seed);
+
+        //Try to charge the bank account, if possible
+        var offeringPrice = offering switch
+        {
+            DebrisOffering debris => (int)(debris.Rating * 3000),
+            SalvageOffering wreck => wreck.SalvageMap.Price,
+            _ => throw new ArgumentOutOfRangeException()
+        };
+
+        _bank.TryGetBalance(buyer, out var balance);
+
+        // Not enough balance
+        if (offeringPrice > balance)
+        {
+            _popup.PopupCursor(Loc.GetString("cargo-console-insufficient-funds", ("cost", offeringPrice)), buyer);
+            return;
+        }
+
         var salvMap = _mapSystem.CreateMap();
         var salvMapXform = Transform(salvMap);
 
@@ -188,6 +212,11 @@ public sealed partial class SalvageSystem
 
             _transform.SetParent(mapChild, salvXForm, spawnUid.Value);
             _transform.SetWorldPositionRotation(mapChild, spawnLocation.Position + localPos, spawnAngle, salvXForm);
+        }
+
+        if (!_bank.TryBankWithdraw(buyer, offeringPrice))
+        {
+            _popup.PopupCursor("Withdraw error!", buyer); //Unlike the cargo console we cant easily abort at this point
         }
 
         Report(console.Owner, MagnetChannel, "salvage-auction-announcement-purchased", ("name", salvageName));
