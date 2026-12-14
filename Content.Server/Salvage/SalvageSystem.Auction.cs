@@ -44,6 +44,7 @@ public sealed partial class SalvageSystem
             try
             {
                 await TryAuctionPurchase((uid, dataComp), index, (uid, component), buyer);
+                UpdateAuctionConsoleUI((uid, component), Transform(uid));
             }
             catch (Exception e)
             {
@@ -117,9 +118,6 @@ public sealed partial class SalvageSystem
         var salvMapXform = Transform(salvMap);
 
         // Set values while awaiting asteroid dungeon if relevant so we can't double-take offers.
-        data.Comp.ActiveSeed = seed;
-        data.Comp.EndTime = _timing.CurTime + data.Comp.ActiveTime;
-        data.Comp.NextOffer = data.Comp.EndTime.Value;
         console.Comp.ClaimedSeeds.Add(seed);
         UpdateAuctionConsoleUIs(data);
 
