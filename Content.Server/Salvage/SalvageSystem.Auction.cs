@@ -13,6 +13,7 @@ using System.Threading.Tasks;
 using Content.Server._NF.Bank;
 using Content.Server.Popups;
 using Content.Server.Salvage.Auction;
+using Content.Shared.Procedural.DungeonGenerators;
 using Content.Shared.Salvage.Auction;
 
 namespace Content.Server.Salvage;
@@ -100,7 +101,7 @@ public sealed partial class SalvageSystem
         //Try to charge the bank account, if possible
         var offeringPrice = offering switch
         {
-            DebrisOffering debris => (int)(debris.Rating * 3000),
+            DebrisOffering debris => ApplyRatingModifier(3000, debris.Rating),
             SalvageOffering wreck => wreck.SalvageMap.Price,
             _ => throw new ArgumentOutOfRangeException()
         };
@@ -127,6 +128,9 @@ public sealed partial class SalvageSystem
         {
             case DebrisOffering debris:
                 var debrisProto = ProtoMan.Index<DungeonConfigPrototype>(debris.Id);
+                var noiseDunGen = debrisProto.Layers.FirstOrDefault(x => x is NoiseDunGen) as NoiseDunGen;
+                noiseDunGen?.TileCap = ApplyRatingModifier(noiseDunGen.TileCap, debris.Rating);
+                noiseDunGen?.CapStd = ApplyRatingModifier(noiseDunGen.CapStd, debris.Rating);
                 var debrisGrid = _mapSystem.CreateGridEntity(salvMap);
                 await _dungeon.GenerateDungeonAsync(debrisProto, debrisGrid.Owner, debrisGrid.Comp, Vector2i.Zero, seed);
                 break;
@@ -222,6 +226,8 @@ public sealed partial class SalvageSystem
 
         data.Comp.Announced = false;
     }
+
+    private static int ApplyRatingModifier(double value, double rating) => (int)(value * rating * 0.01);
 
     private bool TryGetSalvagePlacementLocation(Entity<SalvageAuctionConsoleComponent> console, MapId mapId, Box2Rotated attachedBounds, Box2 bounds, Angle worldAngle, out MapCoordinates coords, out Angle angle)
     {

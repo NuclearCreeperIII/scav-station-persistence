@@ -46,7 +46,7 @@ public abstract partial class SharedSalvageSystem
         rand.SetSeed(seed);
 
         var type = SharedRandomExtensions.Pick(_offeringWeights, rand);
-        var rating = rand.NextGaussian(50, 30);
+        var rating = Math.Clamp(rand.NextGaussian(50, 30), 5, 100);
         switch (type)
         {
             case AsteroidOffering:
