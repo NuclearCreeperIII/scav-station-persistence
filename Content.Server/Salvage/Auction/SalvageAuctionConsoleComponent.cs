@@ -18,10 +18,4 @@ public sealed partial class SalvageAuctionConsoleComponent : Component
     /// </summary>
     [DataField]
     public float LateralOffset = 16f;
-
-    /// <summary>
-    /// The Salvage Data Component seeds that have been claimed by this console.
-    /// </summary>
-    [DataField]
-    public List<int> ClaimedSeeds = [];
 }

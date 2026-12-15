@@ -54,4 +54,10 @@ public sealed partial class SalvageMagnetDataComponent : Component
     /// </summary>
     [DataField]
     public bool Announced;
+
+    /// <summary>
+    /// The seeds that have been claimed by this console. Used instead of ActiveSeed and Claimed by the Auction console, as multiple options can be chosen at once.
+    /// </summary>
+    [DataField]
+    public List<int> ClaimedSeeds = [];
 }

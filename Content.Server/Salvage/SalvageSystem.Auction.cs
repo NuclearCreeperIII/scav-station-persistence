@@ -74,7 +74,7 @@ public sealed partial class SalvageSystem
             return;
 
         _ui.SetUiState(entity.Owner, SalvageAuctionConsoleUiKey.Key,
-            new SalvageAuctionConsoleBoundUserInterfaceState(dataComp.Offered, entity.Comp.ClaimedSeeds)
+            new SalvageAuctionConsoleBoundUserInterfaceState(dataComp.Offered, dataComp.ClaimedSeeds)
             {
                 Cooldown = dataComp.OfferCooldown,
                 NextOffer = dataComp.NextOffer,
@@ -92,7 +92,7 @@ public sealed partial class SalvageSystem
     {
         var seed = data.Comp.Offered[index];
 
-        if (console.Comp.ClaimedSeeds.Contains(seed))
+        if (data.Comp.ClaimedSeeds.Contains(seed))
             return;
 
         var offering = GetSalvageOffering(seed);
@@ -118,7 +118,7 @@ public sealed partial class SalvageSystem
         var salvMapXform = Transform(salvMap);
 
         // Set values while awaiting asteroid dungeon if relevant so we can't double-take offers.
-        console.Comp.ClaimedSeeds.Add(seed);
+        data.Comp.ClaimedSeeds.Add(seed);
         UpdateAuctionConsoleUIs(data);
 
         var salvageName = "salvage-auction-default";
