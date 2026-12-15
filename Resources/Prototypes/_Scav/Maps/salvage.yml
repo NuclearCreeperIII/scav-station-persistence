@@ -1,0 +1,157 @@
+# Angel
+# Medium Medical
+- type: salvageMap
+  id: ShuttleAngel
+  mapPath: /Maps/_Scav/Shuttles/angel.yml
+  sizeString: salvage-map-wreck-size-medium
+  name: Angel
+  rating: 100
+  price: 17500 #Actual 13545
+
+# Commdart
+#Small Command
+- type: salvageMap
+  id: ShuttleCommdart
+  mapPath: /Maps/_Scav/Shuttles/commdart.yml
+  sizeString: salvage-map-wreck-size-small
+  name: Commdart
+  rating: 100
+  price: 15000 #Actual 11908
+
+# Courier
+# Medium Cargo
+- type: salvageMap
+  id: ShuttleCourier
+  mapPath: /Maps/_Scav/Shuttles/courier.yml
+  sizeString: salvage-map-wreck-size-medium
+  name: Courier
+  rating: 100
+  price: 16000 #Actual 13044
+
+# Cutter
+# Small Transport/Salvage
+- type: salvageMap
+  id: ShuttleCutter
+  mapPath: /Maps/_Scav/Shuttles/cutter.yml
+  sizeString: salvage-map-wreck-size-small
+  name: Cutter
+  rating: 100
+  price: 9000 #Actual 7557
+
+# Gazelle
+# Medium/Small Cargo
+- type: salvageMap
+  id: ShuttleGazelle
+  mapPath: /Maps/_Scav/Shuttles/gazelle.yml
+  sizeString: salvage-map-wreck-size-small
+  name: Gazelle
+  rating: 100
+  price: 15500 #Actual 12186
+
+# Guardian
+# Small Medical
+- type: salvageMap
+  id: ShuttleGuardian
+  mapPath: /Maps/_Scav/Shuttles/guardian.yml
+  sizeString: salvage-map-wreck-size-small
+  name: Guardian
+  rating: 100
+  price: 14000 #Actual 12699
+
+#Hauler
+- type: salvageMap
+  id: ShuttleHauler
+  mapPath: /Maps/_Scav/Shuttles/hauler_100.yml
+  sizeString: salvage-map-wreck-size-medium
+  name: Hauler
+  rating: 100
+  price: 26000 #Actual 18216
+
+- type: salvageMap
+  id: ShuttleHauler_95
+  mapPath: /Maps/_Scav/Shuttles/hauler_95.yml
+  sizeString: salvage-map-wreck-size-medium
+  name: Hauler
+  rating: 95
+  price: 20000 #Actual 18563
+
+- type: salvageMap
+  id: ShuttleHauler_35
+  mapPath: /Maps/_Scav/Shuttles/hauler_35.yml
+  sizeString: salvage-map-wreck-size-medium
+  name: Hauler
+  rating: 35
+  price: 8950 #Actual 14658
+
+# Honcho
+# Security/Administrative Dropship
+- type: salvageMap
+  id: ShuttleHoncho
+  mapPath: /Maps/_Scav/Shuttles/honcho.yml
+  sizeString: salvage-map-wreck-size-medium
+  name: Honcho
+  rating: 100
+  price: 16500 #Actual 12188
+
+# Pathfinder
+# Small/Medium Salvage
+- type: salvageMap
+  id: ShuttlePathfinder_85Carp
+  mapPath: /Maps/_Scav/Shuttles/pathfinder.yml
+  sizeString: salvage-map-wreck-size-small
+  name: Pathfinder
+  rating: 85
+  price: 10000 #Actual 10925
+
+# Small Science
+- type: salvageMap
+  id: ShuttleScience
+  mapPath: /Maps/_Scav/Shuttles/scienceshuttle.yml
+  sizeString: salvage-map-wreck-size-small
+  name: Science Shuttle
+  rating: 100
+  price: 16000 #Actual 13628
+
+# Skate
+# Small Security/Brig
+- type: salvageMap
+  id: ShuttleSkate
+  mapPath: /Maps/_Scav/Shuttles/skate.yml
+  sizeString: salvage-map-wreck-size-small
+  name: Skate
+  rating: 100
+  price: 11000 #Actual 10645
+
+# Swordsman
+# Combat Fighter (Perforator Cannon)
+- type: salvageMap
+  id: ShuttleSwordsman
+  mapPath: /Maps/_Scav/Shuttles/swordsman.yml
+  sizeString: salvage-map-wreck-size-small
+  name: Swordsman
+  rating: 100
+  price: 16000 #Actual 9232 (Marked up because cannons are rare)
+
+# Wagon
+# Small Secure Transport
+- type: salvageMap
+  id: ShuttleWagon
+  mapPath: /Maps/_Scav/Shuttles/wagon.yml
+  sizeString: salvage-map-wreck-size-small
+  name: Wagon
+  rating: 100
+  price: 9500 #Actual 8238
+
+
+
+# Non-Shuttle Salvage
+
+# Fisherman
+# Mining Outpost
+- type: salvageMap
+  id: StationFisherman  
+  mapPath: /Maps/_Scav/fisherman.yml
+  sizeString: salvage-map-wreck-size-large
+  name: Fisherman
+  rating: 100
+  price: 32000 #Actual 21095

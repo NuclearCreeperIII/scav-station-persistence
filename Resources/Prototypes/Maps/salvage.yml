@@ -36,7 +36,7 @@
   id: SmallCargo
   mapPath: /Maps/Salvage/small-cargo.yml
   sizeString: salvage-map-wreck-size-small
-  name: Cargo Shuttle
+  name: Mining Shuttle
   rating: 20
   price: 6000
 
@@ -144,10 +144,14 @@
   mapPath: /Maps/Salvage/vegan-meatball.yml
   sizeString: salvage-map-wreck-size-medium
 
-- type: salvageMap
-  id: MediumHaulingShuttleWreck
-  mapPath: /Maps/Salvage/hauling-shuttle.yml
-  sizeString: salvage-map-wreck-size-medium
+# Scav: moved to our own version
+# - type: salvageMap
+#   id: MediumHaulingShuttleWreck
+#   mapPath: /Maps/Salvage/hauling-shuttle.yml
+#   sizeString: salvage-map-wreck-size-medium
+#   name: Hauler
+#   rating: 20
+#   price: 8950 #Actual value 14658
 
 # """Large""" maps
 

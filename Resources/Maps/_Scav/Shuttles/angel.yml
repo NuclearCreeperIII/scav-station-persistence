@@ -1,0 +1,5595 @@
+meta:
+  format: 7
+  category: Grid
+  engineVersion: 295.0.4
+  forkId: ""
+  forkVersion: ""
+  time: 12/07/2026 23:36:43
+  entityCount: 343
+maps: []
+grids:
+- 17950
+orphans:
+- 17950
+nullspace:
+- 19395
+- 19396
+tilemap:
+  8: Space
+  39: FloorAsteroidIronsand
+  7: FloorAsteroidSandUnvariantized
+  40: FloorAstroAsteroidSand
+  0: FloorAstroGrass
+  17: FloorConcrete
+  13: FloorConcreteMono
+  4: FloorDark
+  29: FloorDarkDiagonal
+  45: FloorDarkDiagonalMini
+  33: FloorDarkHerringbone
+  44: FloorDarkHorizontalSlatsBordered
+  5: FloorDarkMini
+  10: FloorDarkMono
+  31: FloorDarkPavement
+  32: FloorDarkPavementVertical
+  62: FloorDarkSlatsContinuous
+  65: FloorDarkVerticalSlatsBordered
+  58: FloorDesert
+  38: FloorDirt
+  23: FloorFreezer
+  12: FloorGlass
+  15: FloorGrayConcrete
+  16: FloorGrayConcreteMono
+  28: FloorHydro
+  47: FloorIce
+  49: FloorLino
+  52: FloorMetalDiamond
+  63: FloorMining
+  61: FloorMiningDark
+  14: FloorMowedAstroGrass
+  25: FloorOldConcreteSmooth
+  2: FloorRGlass
+  41: FloorReinforced
+  48: FloorShowroom
+  64: FloorShuttleBlack
+  42: FloorShuttlePurple
+  35: FloorShuttleWhite
+  1: FloorSteel
+  24: FloorSteelCheckerDark
+  54: FloorSteelDiagonalMini
+  56: FloorSteelHerringbone
+  36: FloorSteelMini
+  30: FloorSteelMono
+  55: FloorSteelPavement
+  37: FloorSteelPavementVertical
+  27: FloorTechMaint
+  18: FloorTechMaint2
+  21: FloorTechMaint3
+  6: FloorTechMaintDark
+  20: FloorWhite
+  51: FloorWhiteHerringbone
+  19: FloorWhiteMini
+  50: FloorWhiteMono
+  57: FloorWhitePavement
+  43: FloorWhitePavementVertical
+  34: FloorWhitePlastic
+  53: FloorWhiteVerticalSlatsBordered
+  11: FloorWood
+  26: FloorWoodLarge
+  46: FloorWoodTile
+  9: Lattice
+  3: Plating
+  59: PlatingAsteroid
+  22: PlatingDamaged
+  60: PlatingIronsand
+entities:
+- proto: ""
+  entities:
+  - uid: 17950
+    components:
+    - type: MetaData
+      name: ECL-211 Ambulance "Angel"
+    - type: Transform
+      parent: invalid
+      pos: 0,0
+    - type: MapGrid
+      chunks:
+        0,0:
+          ind: 0,0
+          tiles: AQAAAAAAAAEAAAAAAAABAAAAAAAAEgAAAAAAACkAAAAAAAAJAAAAAAAACQAAAAAAAAkAAAAAAAAJAAAAAAAACQAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAEAAAAAAAABAAAAAAAAHgAAAAAAAAMAAAAAAAADAAAAAAAACQAAAAAAAAkAAAAAAAAJAAAAAAAACQAAAAAAAAkAAAAAAAAJAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAASAAAAAAAAEgAAAAAAAAMAAAAAAAADAAAAAAAACQAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACgAAAAAAAAoAAAAAAAAEAAAAAAAAAwAAAAAAAAkAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAMAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAADAAAAAAAAAwAAAAAAAAMAAAAAAAAJAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAA==
+          version: 7
+        -1,0:
+          ind: -1,0
+          tiles: CAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAJAAAAAAAACQAAAAAAAAkAAAAAAAAJAAAAAAAACQAAAAAAACkAAAAAAAASAAAAAAAAAQAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAJAAAAAAAACQAAAAAAAAkAAAAAAAAJAAAAAAAACQAAAAAAAAkAAAAAAAADAAAAAAAAAwAAAAAAAB4AAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACQAAAAAAAAMAAAAAAAADAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAkAAAAAAAADAAAAAAAABAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAAAwAAAAAAAAQAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAkAAAAAAAADAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAA==
+          version: 7
+        -1,-1:
+          ind: -1,-1
+          tiles: CAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAMAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAkAAAAAAAADAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAJAAAAAAAAAwAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAJAAAAAAAACQAAAAAAAAMAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACQAAAAAAAAMAAAAAAAASAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACQAAAAAAAAkAAAAAAAADAAAAAAAAEgAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAkAAAAAAAAJAAAAAAAAAwAAAAAAABIAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAJAAAAAAAACQAAAAAAAAMAAAAAAAASAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACQAAAAAAAAkAAAAAAAADAAAAAAAAEgAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAJAAAAAAAAAwAAAAAAABIAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACQAAAAAAAAMAAAAAAAADAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAkAAAAAAAAJAAAAAAAACQAAAAAAAAkAAAAAAAAJAAAAAAAACQAAAAAAAAMAAAAAAAADAAAAAAAAHgAAAAAAAA==
+          version: 7
+        0,-1:
+          ind: 0,-1
+          tiles: CAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAMAAAAAAAADAAAAAAAAAwAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAApAAAAAAAAKQAAAAAAAAMAAAAAAAAJAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAAKQAAAAAAACkAAAAAAAADAAAAAAAACQAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAABIAAAAAAAASAAAAAAAAAwAAAAAAAAkAAAAAAAAJAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAArAAAAAAAAKwAAAAAAABIAAAAAAAADAAAAAAAACQAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAAKwAAAAAAACsAAAAAAAASAAAAAAAAAwAAAAAAAAkAAAAAAAAJAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAACsAAAAAAAArAAAAAAAAEgAAAAAAAAMAAAAAAAAJAAAAAAAACQAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAArAAAAAAAAKwAAAAAAABIAAAAAAAADAAAAAAAACQAAAAAAAAkAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAAKwAAAAAAACsAAAAAAAASAAAAAAAAAwAAAAAAAAkAAAAAAAAJAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAACsAAAAAAAArAAAAAAAAEgAAAAAAAAMAAAAAAAAJAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAASAAAAAAAAEgAAAAAAAAMAAAAAAAADAAAAAAAACQAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAAAQAAAAAAAAEAAAAAAAAeAAAAAAAAAwAAAAAAAAMAAAAAAAAJAAAAAAAACQAAAAAAAAkAAAAAAAAJAAAAAAAACQAAAAAAAAkAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAA==
+          version: 7
+    - type: Broadphase
+    - type: Physics
+      fixedRotation: False
+      bodyType: Dynamic
+      bodyStatus: InAir
+    - type: Fixtures
+      fixtures: {}
+    - type: OccluderTree
+    - type: TileHistory
+      chunkHistory: {}
+    - type: SpreaderGrid
+    - type: Shuttle
+      dampingModifier: 0.25
+    - type: ImplicitRoof
+    - type: GridPathfinding
+    - type: Gravity
+      gravityShakeSound: !type:SoundPathSpecifier
+        path: /Audio/Effects/alert.ogg
+    - type: GridAtmosphere
+      version: 2
+      data:
+        uniqueMixes:
+        - temperature: 293.15
+          volume: 2500
+          moles:
+            Oxygen: 21.824879
+            Nitrogen: 82.10312
+        - volume: 2500
+          moles: {}
+          immutable: True
+        tiles:
+          0,0:
+            0: 29559
+          0,-1:
+            0: 29559
+          -1,0:
+            0: 32906
+            1: 8721
+          0,1:
+            0: 7
+            1: 128
+          -1,1:
+            0: 8
+            1: 64
+          1,0:
+            0: 1
+            1: 4590
+          1,-1:
+            1: 57619
+          2,0:
+            1: 115
+          2,-1:
+            1: 28672
+          -3,0:
+            1: 128
+          -2,0:
+            1: 255
+          -2,-1:
+            1: 61440
+          -1,-1:
+            1: 4643
+            0: 32904
+          -3,-1:
+            1: 32768
+          -1,-2:
+            1: 13106
+            0: 34824
+          -1,-3:
+            1: 25664
+            0: 128
+          0,-3:
+            0: 13171
+            1: 34944
+          0,-2:
+            0: 30583
+          1,-3:
+            1: 4096
+          1,-2:
+            1: 13105
+        chunkSize: 4
+      atmosDevicesOrder: []
+    - type: GasTileOverlay
+    - type: ExplosionAirtightGrid
+    - type: RadiationGridResistance
+    - type: GridSplitNode
+    - type: ChunkContainer
+      chunkEntities:
+      - 19395
+      - 19396
+- proto: AirAlarm
+  entities:
+  - uid: 17951
+    components:
+    - type: Transform
+      parent: 17950
+      rot: -1.5707963267948966 rad
+      pos: 3.5,-0.5
+    - type: DeviceNetwork
+      transmitFrequency: 1621
+      receiveFrequency: 1621
+      address: AIR-23BB-4513
+    - type: DeviceList
+      devices:
+      - 18131
+      - 18136
+      - 18135
+      - 18132
+      - 18134
+      - 18133
+    - type: Wires
+      wireSeed: 136681258
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+- proto: AirlockCommandGlass
+  entities:
+  - uid: 17952
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: 1.5,2.5
+    - type: WiresPanelSecurity
+      wiresAccessible: False
+      examine: wires-panel-component-on-examine-security-level2
+    - type: Wires
+      wireSeed: 1685833396
+    - type: Construction
+      node: medSecurity
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 417B-223F
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 17953
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: 0.5,2.5
+    - type: WiresPanelSecurity
+      wiresAccessible: False
+      examine: wires-panel-component-on-examine-security-level2
+    - type: Wires
+      wireSeed: 545233940
+    - type: Construction
+      node: medSecurity
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 38D0-C10F
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+- proto: AirlockEngineering
+  entities:
+  - uid: 17954
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 0.5,-1.5
+    - type: Wires
+      wireSeed: 343935352
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 5948-A7C3
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 17955
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 1.5,-1.5
+    - type: Wires
+      wireSeed: 173358245
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 30DC-7E02
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+- proto: AirlockExternalGlass
+  entities:
+  - uid: 17956
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -0.5,-10.5
+    - type: Wires
+      wireSeed: 228417363
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 6F7F-4617
+    - type: DeviceLinkSink
+      invokeCounter: 2
+    - type: DeviceLinkSource
+      linkedPorts:
+        825e6eb1-be2f-459e-a0fe-96713d9364e4:
+        - - DoorStatus
+          - InputB
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: PersistentIdentifier
+      id: 94015a4b-fb97-4b64-9db6-c5010bfbf8a6
+  - uid: 17957
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 2.5,-10.5
+    - type: Wires
+      wireSeed: 2064608059
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 56BD-52D7
+    - type: DeviceLinkSink
+      invokeCounter: 2
+    - type: DeviceLinkSource
+      linkedPorts:
+        a933500c-52de-43b7-898d-3471918eaa6e:
+        - - DoorStatus
+          - InputB
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: PersistentIdentifier
+      id: 64795881-b055-4aef-be76-047eb186d124
+- proto: AirlockMedical
+  entities:
+  - uid: 17958
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 0.5,-8.5
+    - type: Wires
+      wireSeed: 1742187653
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 4F9B-BD6C
+    - type: DeviceLinkSink
+      invokeCounter: 1
+    - type: DeviceLinkSource
+      linkedPorts:
+        863f2801-edad-423a-b88f-db7c77e54ba9:
+        - - DoorStatus
+          - InputB
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: PersistentIdentifier
+      id: 544b6267-4d45-41c1-b978-5bb46f3f685f
+  - uid: 17959
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 1.5,-8.5
+    - type: Wires
+      wireSeed: 2102675178
+    - type: Door
+      state: Opening
+      secondsUntilStateChange: -233587.2
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 4A3C-E91A
+    - type: DeviceLinkSink
+      invokeCounter: 1
+    - type: DeviceLinkSource
+      linkedPorts:
+        863f2801-edad-423a-b88f-db7c77e54ba9:
+        - - DoorStatus
+          - InputA
+      lastSignals:
+        DoorStatus: True
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: PersistentIdentifier
+      id: 61ee0465-e20d-485c-8121-6a21124764f0
+- proto: AirlockShuttle
+  entities:
+  - uid: 17960
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 0.5,-11.5
+    - type: Wires
+      wireSeed: 1622692440
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 4648-F5B2
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 17961
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 1.5,-11.5
+    - type: Wires
+      wireSeed: 1043042050
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 3834-A6F1
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+- proto: APCHighCapacity
+  entities:
+  - uid: 17962
+    components:
+    - type: Transform
+      parent: 17950
+      rot: -1.5707963267948966 rad
+      pos: 3.5,4.5
+    - type: Battery
+      lastCharge: 40000
+    - type: Wires
+      wireSeed: 868424658
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+- proto: APCMediumCapacity
+  entities:
+  - uid: 17963
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 2.5,-1.5
+    - type: Battery
+      lastCharge: 30000
+    - type: Wires
+      wireSeed: 996293854
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 17964
+    components:
+    - type: Transform
+      parent: 17950
+      rot: -1.5707963267948966 rad
+      pos: 3.5,1.5
+    - type: Battery
+      lastCharge: 30000
+    - type: Wires
+      wireSeed: 371859482
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+- proto: BedsheetMedical
+  entities:
+  - uid: 17965
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 2.5,-5.5
+  - uid: 17966
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 2.5,-4.5
+- proto: BlastDoor
+  entities:
+  - uid: 17967
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -1.5,0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 0491-618A
+    - type: PersistentIdentifier
+      id: f7e940c3-9784-4cc5-a547-979d30f107df
+  - uid: 17968
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 3.5,0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 65CA-819E
+    - type: PersistentIdentifier
+      id: 930729b9-7725-4260-a97e-24bf68254291
+- proto: ButtonFrameExit
+  entities:
+  - uid: 17969
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: -1.5,1.5
+- proto: CableApcExtension
+  entities:
+  - uid: 17970
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 2.5,-1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 17971
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 1.5,-1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 17972
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 1.5,-2.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 17973
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 1.5,-3.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 17974
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 1.5,-5.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 17975
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 1.5,-6.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 17976
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 1.5,-4.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 17977
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 3.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 17978
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 2.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 17979
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 1.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 17980
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 0.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 17981
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -0.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 17982
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -0.5,0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 17983
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 2.5,0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 17984
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 3.5,4.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 17985
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 2.5,4.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 17986
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 1.5,4.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 17987
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 0.5,4.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 17988
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -0.5,4.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 17989
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -1.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 17990
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -2.5,0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 17991
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -2.5,-0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 17992
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -2.5,-2.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 17993
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -2.5,-3.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 17994
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -2.5,-4.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 17995
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -2.5,-1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 17996
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -2.5,-5.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 17997
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -2.5,-6.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 17998
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 4.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 17999
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 4.5,-0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18000
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 4.5,-1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18001
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 4.5,-2.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18002
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 4.5,-3.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18003
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 4.5,0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18004
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 4.5,-4.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18005
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 4.5,-6.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18006
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 4.5,-5.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18007
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -2.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18008
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 1.5,-7.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18009
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 1.5,-8.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18010
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 1.5,-10.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18011
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 1.5,-9.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+- proto: CableHV
+  entities:
+  - uid: 18012
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 10.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18013
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 9.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18014
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 8.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18015
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 7.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18016
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 5.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18017
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 6.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18018
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 10.5,-0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18019
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 9.5,-0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18020
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 8.5,-0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18021
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 7.5,-0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18022
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 6.5,-0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18023
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 5.5,-0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18024
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 5.5,0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18025
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 4.5,0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18026
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 3.5,0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18027
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 2.5,0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18028
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 1.5,0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18029
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -0.5,0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18030
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 0.5,0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18031
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -1.5,0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18032
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -2.5,0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18033
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -3.5,0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18034
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -3.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18035
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -4.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18036
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -5.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18037
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -6.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18038
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -8.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18039
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -7.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18040
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -3.5,-0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18041
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -4.5,-0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18042
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -5.5,-0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18043
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -6.5,-0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18044
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -8.5,-0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18045
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -7.5,-0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18046
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -7.5,0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18047
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 9.5,0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18048
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -0.5,-1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18049
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -0.5,-0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18050
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 1.5,-0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18051
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 1.5,-1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18052
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 1.5,-2.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18053
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 1.5,-4.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18054
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 1.5,-5.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18055
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 1.5,-6.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18056
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 1.5,-7.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18057
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 1.5,-3.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18058
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 1.5,-8.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18059
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 1.5,-9.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18060
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 1.5,-10.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18061
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 0.5,-10.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+- proto: CableMV
+  entities:
+  - uid: 18062
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -0.5,-1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18063
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 0.5,-1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18064
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 1.5,-1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18065
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 2.5,-1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18066
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 1.5,-0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18067
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 1.5,0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18068
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 1.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18069
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 2.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18070
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 3.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18071
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 1.5,2.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18072
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 1.5,3.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18073
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 1.5,4.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18074
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 2.5,4.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18075
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 3.5,4.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+- proto: CableTerminal
+  entities:
+  - uid: 18076
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -0.5,0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+- proto: ChairPilotSeat
+  entities:
+  - uid: 18077
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 3.141592653589793 rad
+      pos: 0.5,3.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18078
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 3.141592653589793 rad
+      pos: 1.5,3.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+- proto: ChemDispenserEmpty
+  entities:
+  - uid: 18079
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -0.5,-5.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+- proto: ChunkEntity
+  entities:
+  - uid: 19395
+    components:
+    - type: ChunkEntity
+      root: 17950
+    - type: DecalChunk
+      decals:
+        version: 1
+        nodes:
+        - node:
+            id: BotRightGreyscale
+            color: '#1861D5FF'
+          decals:
+            0: 2,1
+  - uid: 19396
+    components:
+    - type: ChunkEntity
+      root: 17950
+      chunk: -1,0
+    - type: DecalChunk
+      maxDecalId: 1
+      decals:
+        version: 1
+        nodes:
+        - node:
+            id: BotRightGreyscale
+            color: '#951710FF'
+          decals:
+            1: -1,1
+- proto: ComputerPowerMonitoring
+  entities:
+  - uid: 18080
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 1.5,4.5
+    - type: Wires
+      wireSeed: 1259895370
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+- proto: ComputerShuttle
+  entities:
+  - uid: 18081
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 0.5,4.5
+    - type: Wires
+      wireSeed: 2044017378
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+- proto: ComputerSolarControl
+  entities:
+  - uid: 18082
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: -0.5,3.5
+    - type: Wires
+      wireSeed: 2039617324
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+- proto: Defibrillator
+  entities:
+  - uid: 18083
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 2.4871979,-6.3989677
+    - type: ContainerContainer
+      containers:
+        cell_slot: !type:ContainerSlot
+          ent: 18084
+          showEnts: False
+          occludes: True
+- proto: GasFilterFlipped
+  entities:
+  - uid: 18085
+    components:
+    - type: Transform
+      parent: 17950
+      rot: -1.5707963267948966 rad
+      pos: 2.5,-0.5
+    - type: GasFilter
+      filteredGases:
+      - Oxygen
+    - type: AtmosPipeLayers
+      pipeLayer: Tertiary
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#990000FF'
+  - uid: 18086
+    components:
+    - type: Transform
+      parent: 17950
+      rot: -1.5707963267948966 rad
+      pos: -0.5,-0.5
+    - type: GasFilter
+      filteredGases:
+      - Nitrogen
+    - type: AtmosPipeLayers
+      pipeLayer: Tertiary
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#990000FF'
+- proto: GasMixer
+  entities:
+  - uid: 18087
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 0.5,-0.5
+    - type: GasMixer
+      inletTwoConcentration: 0.75
+      inletOneConcentration: 0.25
+    - type: AtmosPipeLayers
+      pipeLayer: Secondary
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+- proto: GasPassiveVent
+  entities:
+  - uid: 18088
+    components:
+    - type: Transform
+      parent: 17950
+      rot: -1.5707963267948966 rad
+      pos: 5.5,-0.5
+    - type: AtmosPipeLayers
+      pipeLayer: Tertiary
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#990000FF'
+- proto: GasPipeBendAlt1
+  entities:
+  - uid: 18089
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 2.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#5E7CFFFF'
+  - uid: 18090
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: 0.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#5E7CFFFF'
+  - uid: 18091
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 3.141592653589793 rad
+      pos: -0.5,-0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#FF1A1AFF'
+  - uid: 18092
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 3.141592653589793 rad
+      pos: 0.5,-5.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+  - uid: 18093
+    components:
+    - type: Transform
+      parent: 17950
+      rot: -1.5707963267948966 rad
+      pos: 1.5,-2.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+- proto: GasPipeBendAlt2
+  entities:
+  - uid: 18094
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 0.5,-1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#990000FF'
+  - uid: 18095
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 1.5,-10.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#990000FF'
+  - uid: 18096
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 1.5,3.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#990000FF'
+  - uid: 18097
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 3.141592653589793 rad
+      pos: -1.5,-1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#990000FF'
+  - uid: 18098
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: -1.5,-0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#990000FF'
+- proto: GasPipeManifold
+  entities:
+  - uid: 18099
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 3.141592653589793 rad
+      pos: -0.5,0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#FF1A1AFF'
+  - uid: 18100
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 3.141592653589793 rad
+      pos: 2.5,0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#5E7CFFFF'
+- proto: GasPipeStraightAlt1
+  entities:
+  - uid: 18101
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: 1.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#5E7CFFFF'
+  - uid: 18102
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 0.5,0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#5E7CFFFF'
+  - uid: 18103
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 3.141592653589793 rad
+      pos: 0.5,-4.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+  - uid: 18104
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 3.141592653589793 rad
+      pos: 0.5,-3.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+  - uid: 18105
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 3.141592653589793 rad
+      pos: 0.5,-1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+  - uid: 18106
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 3.141592653589793 rad
+      pos: 1.5,-1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+  - uid: 18107
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 3.141592653589793 rad
+      pos: 1.5,-0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+  - uid: 18108
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 3.141592653589793 rad
+      pos: 1.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+  - uid: 18109
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 3.141592653589793 rad
+      pos: 1.5,2.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+- proto: GasPipeStraightAlt2
+  entities:
+  - uid: 18110
+    components:
+    - type: Transform
+      parent: 17950
+      rot: -1.5707963267948966 rad
+      pos: 0.5,-0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#990000FF'
+  - uid: 18111
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 3.141592653589793 rad
+      pos: 0.5,-2.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#990000FF'
+  - uid: 18112
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 3.141592653589793 rad
+      pos: 0.5,-3.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#990000FF'
+  - uid: 18113
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 3.141592653589793 rad
+      pos: 0.5,-5.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#990000FF'
+  - uid: 18114
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 3.141592653589793 rad
+      pos: 0.5,-6.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#990000FF'
+  - uid: 18115
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 0.5,-7.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#990000FF'
+  - uid: 18116
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 0.5,-8.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#990000FF'
+  - uid: 18117
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 3.141592653589793 rad
+      pos: 1.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#990000FF'
+  - uid: 18118
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 3.141592653589793 rad
+      pos: 1.5,2.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#990000FF'
+  - uid: 18119
+    components:
+    - type: Transform
+      parent: 17950
+      rot: -1.5707963267948966 rad
+      pos: -0.5,-1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#990000FF'
+  - uid: 18120
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: 4.5,-0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#990000FF'
+  - uid: 18121
+    components:
+    - type: Transform
+      parent: 17950
+      rot: -1.5707963267948966 rad
+      pos: 3.5,-0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#990000FF'
+- proto: GasPipeTJunctionAlt1
+  entities:
+  - uid: 18122
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: 0.5,-2.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+  - uid: 18123
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: 1.5,0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+- proto: GasPipeTJunctionAlt2
+  entities:
+  - uid: 18124
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 3.141592653589793 rad
+      pos: 1.5,-0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#990000FF'
+  - uid: 18125
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: 0.5,-4.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#990000FF'
+  - uid: 18126
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: 0.5,-10.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#990000FF'
+  - uid: 18127
+    components:
+    - type: Transform
+      parent: 17950
+      rot: -1.5707963267948966 rad
+      pos: 1.5,0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#990000FF'
+- proto: GasPort
+  entities:
+  - uid: 18128
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -0.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#FF1A1AFF'
+  - uid: 18129
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 2.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#5E7CFFFF'
+- proto: GasPressurePumpAlt2
+  entities:
+  - uid: 18130
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 3.141592653589793 rad
+      pos: 0.5,-9.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#990000FF'
+- proto: GasVentPump
+  entities:
+  - uid: 18131
+    components:
+    - type: Transform
+      parent: 17950
+      rot: -1.5707963267948966 rad
+      pos: 1.5,-5.5
+    - type: DeviceNetwork
+      transmitFrequency: 1621
+      receiveFrequency: 1621
+      deviceLists:
+      - 17951
+      address: VNT-7E66-0F1A
+    - type: AtmosPipeLayers
+      pipeLayer: Secondary
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+  - uid: 18132
+    components:
+    - type: Transform
+      parent: 17950
+      rot: -1.5707963267948966 rad
+      pos: 2.5,0.5
+    - type: DeviceNetwork
+      transmitFrequency: 1621
+      receiveFrequency: 1621
+      deviceLists:
+      - 17951
+      address: VNT-672A-2F34
+    - type: AtmosPipeLayers
+      pipeLayer: Secondary
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+  - uid: 18133
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 1.5,3.5
+    - type: DeviceNetwork
+      transmitFrequency: 1621
+      receiveFrequency: 1621
+      deviceLists:
+      - 17951
+      address: VNT-074C-969F
+    - type: AtmosPipeLayers
+      pipeLayer: Secondary
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+- proto: GasVentScrubber
+  entities:
+  - uid: 18134
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: 0.5,3.5
+    - type: DeviceNetwork
+      transmitFrequency: 1621
+      receiveFrequency: 1621
+      deviceLists:
+      - 17951
+      address: SCR-47F3-9154
+    - type: AtmosPipeLayers
+      pipeLayer: Tertiary
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#990000FF'
+  - uid: 18135
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: 0.5,0.5
+    - type: DeviceNetwork
+      transmitFrequency: 1621
+      receiveFrequency: 1621
+      deviceLists:
+      - 17951
+      address: SCR-5608-315D
+    - type: AtmosPipeLayers
+      pipeLayer: Tertiary
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#990000FF'
+  - uid: 18136
+    components:
+    - type: Transform
+      parent: 17950
+      rot: -1.5707963267948966 rad
+      pos: 1.5,-4.5
+    - type: DeviceNetwork
+      transmitFrequency: 1621
+      receiveFrequency: 1621
+      deviceLists:
+      - 17951
+      address: SCR-0466-2435
+    - type: AtmosPipeLayers
+      pipeLayer: Tertiary
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#990000FF'
+- proto: Grille
+  entities:
+  - uid: 18137
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -0.5,2.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18138
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 2.5,2.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18139
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 0.5,5.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18140
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 1.5,5.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18141
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -1.5,3.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18142
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 3.5,3.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18143
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: -1.5,-2.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18144
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: -1.5,-3.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18145
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: -1.5,-4.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18146
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: -1.5,-5.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18147
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: -1.5,-6.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18148
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: 3.5,-2.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18149
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: 3.5,-4.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18150
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: 3.5,-5.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18151
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: 3.5,-3.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18152
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: 3.5,-6.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18153
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -3.5,-6.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18154
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -3.5,-5.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18155
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -3.5,-4.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18156
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -3.5,-3.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18157
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -2.5,-7.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18158
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -2.5,-2.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18159
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 4.5,-7.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18160
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 5.5,-6.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18161
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 5.5,-5.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18162
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 5.5,-4.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18163
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 5.5,-3.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18164
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 4.5,-2.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18165
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: -0.5,-9.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+- proto: GrilleReinforced
+  entities:
+  - uid: 18166
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -2.5,-6.5
+    - type: Construction
+      defaultTarget: null
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18167
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -2.5,-5.5
+    - type: Construction
+      defaultTarget: null
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18168
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -2.5,-4.5
+    - type: Construction
+      defaultTarget: null
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18169
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -2.5,-3.5
+    - type: Construction
+      defaultTarget: null
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18170
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 4.5,-6.5
+    - type: Construction
+      defaultTarget: null
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18171
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 4.5,-5.5
+    - type: Construction
+      defaultTarget: null
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18172
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 4.5,-4.5
+    - type: Construction
+      defaultTarget: null
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18173
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 4.5,-3.5
+    - type: Construction
+      defaultTarget: null
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+- proto: Gyroscope
+  entities:
+  - uid: 18239
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 3.141592653589793 rad
+      pos: 2.5,4.5
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 3101-D299
+- proto: HolopadLongRange
+  entities:
+  - uid: 18174
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 2.5,3.5
+    - type: Wires
+      wireSeed: 1846286575
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+- proto: LockableButtonMedical
+  entities:
+  - uid: 18175
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: -1.5,1.5
+    - type: DeviceNetwork
+      address: 293A-2FAA
+    - type: DeviceLinkSource
+      linkedPorts:
+        f7e940c3-9784-4cc5-a547-979d30f107df:
+        - - Pressed
+          - Toggle
+        930729b9-7725-4260-a97e-24bf68254291:
+        - - Pressed
+          - Toggle
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+- proto: LockerMedicineFilled
+  entities:
+  - uid: 18176
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 2.5,-2.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+- proto: LogicGateOr
+  entities:
+  - uid: 18177
+    components:
+    - type: Transform
+      parent: 17950
+      rot: -1.5707963267948966 rad
+      pos: -0.5,-9.5
+    - type: DeviceLinkSink
+      invokeCounter: 1
+    - type: DeviceLinkSource
+      linkedPorts:
+        07a2503b-695f-46a0-82a0-97e169c89209:
+        - - Output
+          - InputA
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 4709-95EC
+    - type: PersistentIdentifier
+      id: 825e6eb1-be2f-459e-a0fe-96713d9364e4
+  - uid: 18178
+    components:
+    - type: Transform
+      parent: 17950
+      rot: -1.5707963267948966 rad
+      pos: 2.5,-9.5
+    - type: DeviceLinkSink
+      invokeCounter: 1
+    - type: DeviceLinkSource
+      linkedPorts:
+        07a2503b-695f-46a0-82a0-97e169c89209:
+        - - Output
+          - InputB
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 6379-2926
+    - type: PersistentIdentifier
+      id: a933500c-52de-43b7-898d-3471918eaa6e
+  - uid: 18179
+    components:
+    - type: Transform
+      parent: 17950
+      rot: -1.5707963267948966 rad
+      pos: 1.5,-8.5
+    - type: LogicGate
+      stateA: High
+      lastOutput: True
+    - type: DeviceLinkSink
+      invokeCounter: 1
+    - type: DeviceLinkSource
+      linkedPorts:
+        94015a4b-fb97-4b64-9db6-c5010bfbf8a6:
+        - - Output
+          - DoorBolt
+        - - Output
+          - Close
+        64795881-b055-4aef-be76-047eb186d124:
+        - - Output
+          - DoorBolt
+        - - Output
+          - Close
+      lastSignals:
+        Output: True
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 7471-97B8
+    - type: PersistentIdentifier
+      id: 863f2801-edad-423a-b88f-db7c77e54ba9
+  - uid: 18180
+    components:
+    - type: Transform
+      parent: 17950
+      rot: -1.5707963267948966 rad
+      pos: -0.5,-10.5
+    - type: DeviceLinkSink
+      invokeCounter: 1
+    - type: DeviceLinkSource
+      linkedPorts:
+        544b6267-4d45-41c1-b978-5bb46f3f685f:
+        - - Output
+          - DoorBolt
+        - - Output
+          - Close
+        61ee0465-e20d-485c-8121-6a21124764f0:
+        - - Output
+          - DoorBolt
+        - - Output
+          - Close
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 29D0-148B
+    - type: PersistentIdentifier
+      id: 07a2503b-695f-46a0-82a0-97e169c89209
+- proto: MCTNodeMachine
+  entities:
+  - uid: 18181
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 0.5,-11.5
+    - type: Physics
+      canCollide: False
+    - type: Damageable
+      radiationDamageTypes:
+      - Radiation
+      painDamageGroups:
+      - Brute
+      - Burn
+      healthIcons:
+        Alive: HealthIconFine
+        Critical: HealthIconCritical
+        Dead: HealthIconDead
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18182
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 1.5,-11.5
+    - type: Physics
+      canCollide: False
+    - type: Damageable
+      radiationDamageTypes:
+      - Radiation
+      painDamageGroups:
+      - Brute
+      - Burn
+      healthIcons:
+        Alive: HealthIconFine
+        Critical: HealthIconCritical
+        Dead: HealthIconDead
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+- proto: MedicalBed
+  entities:
+  - uid: 18183
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 2.5,-5.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18184
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 2.5,-4.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+- proto: Morgue
+  entities:
+  - uid: 18185
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -0.5,-2.5
+    - type: Construction
+      containers:
+      - entity_storage
+- proto: NitrogenCanister
+  entities:
+  - uid: 18186
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -0.5,1.5
+      anchored: True
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: Physics
+      bodyType: Static
+- proto: OxygenCanister
+  entities:
+  - uid: 18187
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 2.5,1.5
+      anchored: True
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: Physics
+      bodyType: Static
+- proto: PlushieLizardJobParamedic
+  entities:
+  - uid: 18188
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 1.5238571,3.527645
+- proto: PowerCellMedium
+  entities:
+  - uid: 18084
+    components:
+    - type: Transform
+      parent: 18083
+    - type: Physics
+      canCollide: False
+- proto: PowerCellRecharger
+  entities:
+  - uid: 18189
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: 2.5,-6.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18190
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 3.141592653589793 rad
+      pos: -0.5,4.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+- proto: Poweredlight
+  entities:
+  - uid: 18191
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 2.5,-2.5
+    - type: DeviceNetwork
+      receiveFrequency: 1173
+      address: 7F40-0E36
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18192
+    components:
+    - type: Transform
+      parent: 17950
+      rot: -1.5707963267948966 rad
+      pos: 2.5,1.5
+    - type: DeviceNetwork
+      receiveFrequency: 1173
+      address: 7F5B-EFF5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18193
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: -0.5,1.5
+    - type: DeviceNetwork
+      receiveFrequency: 1173
+      address: 0165-7AF6
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+- proto: PoweredSmallLight
+  entities:
+  - uid: 18194
+    components:
+    - type: Transform
+      parent: 17950
+      rot: -1.5707963267948966 rad
+      pos: 1.5,-9.5
+    - type: DeviceNetwork
+      receiveFrequency: 1173
+      address: 0143-896D
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+- proto: ReinforcedWindow
+  entities:
+  - uid: 18195
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: -1.5,-6.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18196
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -1.5,3.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18197
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 0.5,5.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18198
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 1.5,5.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18199
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 3.5,3.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18200
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 2.5,2.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18201
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: -1.5,-2.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18202
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: -1.5,-3.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18203
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: -1.5,-4.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18204
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: -1.5,-5.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18205
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: 3.5,-2.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18206
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: 3.5,-3.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18207
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: 3.5,-4.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18208
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: 3.5,-5.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18209
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: 3.5,-6.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18210
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -0.5,2.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18211
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: -0.5,-9.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+- proto: SmartFridge
+  entities:
+  - uid: 18212
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -0.5,-6.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+- proto: SMESAdvanced
+  entities:
+  - uid: 18213
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -0.5,-0.5
+    - type: PowerNetworkBattery
+      maxSupply: 5000
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: DeviceNetwork
+      transmitFrequency: 1621
+      receiveFrequency: 1621
+      address: SMS-2A00-B980
+- proto: SolarPanel
+  entities:
+  - uid: 18214
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: -8.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18215
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: -7.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18216
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: -5.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18217
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: -4.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18218
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: -6.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18219
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: -4.5,-0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18220
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: -5.5,-0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18221
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: -7.5,-0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18222
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: -8.5,-0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18223
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: -6.5,-0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18224
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: 6.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18225
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: 7.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18226
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: 8.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18227
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: 10.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18228
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: 9.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18229
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: 10.5,-0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18230
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: 9.5,-0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18231
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: 8.5,-0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18232
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: 6.5,-0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18233
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: 7.5,-0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+- proto: SolarTracker
+  entities:
+  - uid: 18234
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 9.5,0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18235
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -7.5,0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+- proto: StasisBed
+  entities:
+  - uid: 18236
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 2.5,-3.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+- proto: SubstationWallBasic
+  entities:
+  - uid: 18237
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 3.141592653589793 rad
+      pos: -0.5,-1.5
+    - type: Battery
+      lastCharge: 2000000
+    - type: PowerNetworkBattery
+      maxSupply: 5000
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+- proto: TableReinforced
+  entities:
+  - uid: 18238
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -0.5,4.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18240
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -0.5,-4.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18241
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: 2.5,-6.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+- proto: Thruster
+  entities:
+  - uid: 18242
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -2.5,-3.5
+    - type: Thruster
+      enabled: False
+    - type: ApcPowerReceiver
+      powerLoad: 1
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 5040-89EB
+  - uid: 18243
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: -2.5,-4.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 7AFC-D9CF
+  - uid: 18244
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: -2.5,-5.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 7272-7E00
+  - uid: 18245
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 3.141592653589793 rad
+      pos: -2.5,-6.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 523A-B19F
+  - uid: 18246
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 3.141592653589793 rad
+      pos: 4.5,-6.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 47E1-10EE
+  - uid: 18247
+    components:
+    - type: Transform
+      parent: 17950
+      rot: -1.5707963267948966 rad
+      pos: 4.5,-5.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 65CE-C9C2
+  - uid: 18248
+    components:
+    - type: Transform
+      parent: 17950
+      rot: -1.5707963267948966 rad
+      pos: 4.5,-4.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 1F36-FD71
+  - uid: 18249
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 4.5,-3.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 2C16-356B
+- proto: WallReinforced
+  entities:
+  - uid: 18250
+    components:
+    - type: Transform
+      parent: 17950
+      rot: -1.5707963267948966 rad
+      pos: 2.5,-9.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18251
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: -1.5,4.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18252
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: -0.5,5.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18253
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: 2.5,5.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18254
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: 3.5,4.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18255
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: -1.5,2.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18256
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: 3.5,2.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18257
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 3.5,-0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18258
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: -2.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18259
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: 4.5,-0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18260
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: -2.5,-0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18261
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: -1.5,-1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18262
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: 3.5,-1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18263
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -1.5,-0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18264
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -1.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18265
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 3.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18266
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 4.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18267
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: 3.5,-7.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18268
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: -1.5,-7.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18269
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: -0.5,-1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18270
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: 2.5,-1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18271
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 2.5,-8.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18272
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -0.5,-8.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18273
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -0.5,-11.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18274
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 2.5,-11.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+- proto: WallReinforcedDiagonal
+  entities:
+  - uid: 18275
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -2.5,2.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18276
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: -2.5,-1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18277
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 3.141592653589793 rad
+      pos: 4.5,-1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18278
+    components:
+    - type: Transform
+      parent: 17950
+      rot: -1.5707963267948966 rad
+      pos: 4.5,2.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18279
+    components:
+    - type: Transform
+      parent: 17950
+      rot: -1.5707963267948966 rad
+      pos: 3.5,5.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18280
+    components:
+    - type: Transform
+      parent: 17950
+      pos: -1.5,5.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18281
+    components:
+    - type: Transform
+      parent: 17950
+      rot: -1.5707963267948966 rad
+      pos: -0.5,-7.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18282
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: -1.5,-8.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18283
+    components:
+    - type: Transform
+      parent: 17950
+      pos: 2.5,-7.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 18284
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 3.141592653589793 rad
+      pos: 3.5,-8.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+- proto: Windoor
+  entities:
+  - uid: 18285
+    components:
+    - type: Transform
+      parent: 17950
+      rot: -1.5707963267948966 rad
+      pos: 5.5,0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 00F4-E2F6
+    - type: DeviceLinkSink
+      invokeCounter: 1
+    - type: DeviceLinkSource
+      linkedPorts:
+        2db3f4d7-38a5-47c6-a42c-3a712228c976:
+        - - DoorStatus
+          - DoorBolt
+    - type: Wires
+      wireSeed: 2144971670
+    - type: PersistentIdentifier
+      id: 80952490-5f54-45fe-b957-385ad02b027d
+  - uid: 18286
+    components:
+    - type: Transform
+      parent: 17950
+      rot: -1.5707963267948966 rad
+      pos: 4.5,0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 5E5C-1BB7
+    - type: DeviceLinkSink
+      invokeCounter: 1
+    - type: DeviceLinkSource
+      linkedPorts:
+        80952490-5f54-45fe-b957-385ad02b027d:
+        - - DoorStatus
+          - DoorBolt
+    - type: Wires
+      wireSeed: 130772558
+    - type: PersistentIdentifier
+      id: 2db3f4d7-38a5-47c6-a42c-3a712228c976
+  - uid: 18287
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: -2.5,0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 1EB8-3F25
+    - type: DeviceLinkSink
+      invokeCounter: 1
+    - type: DeviceLinkSource
+      linkedPorts:
+        28d0d5d2-4996-4746-81fa-b051b82ccba6:
+        - - DoorStatus
+          - DoorBolt
+    - type: Wires
+      wireSeed: 1163308315
+    - type: PersistentIdentifier
+      id: c21229ee-3a16-4d24-b6bd-38b029c61d98
+  - uid: 18288
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: -3.5,0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 1FD6-D126
+    - type: DeviceLinkSink
+      invokeCounter: 1
+    - type: DeviceLinkSource
+      linkedPorts:
+        c21229ee-3a16-4d24-b6bd-38b029c61d98:
+        - - DoorStatus
+          - DoorBolt
+    - type: Wires
+      wireSeed: 1659198268
+    - type: PersistentIdentifier
+      id: 28d0d5d2-4996-4746-81fa-b051b82ccba6
+  - uid: 18289
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 3.141592653589793 rad
+      pos: -0.5,-3.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 70F1-5899
+    - type: Wires
+      wireSeed: 658329312
+- proto: WindowReinforcedDirectional
+  entities:
+  - uid: 18290
+    components:
+    - type: Transform
+      parent: 17950
+      rot: 1.5707963267948966 rad
+      pos: -0.5,-2.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+...

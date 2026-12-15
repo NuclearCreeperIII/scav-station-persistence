@@ -1,0 +1,6793 @@
+meta:
+  format: 7
+  category: Grid
+  engineVersion: 295.0.4
+  forkId: ""
+  forkVersion: ""
+  time: 12/07/2026 23:30:46
+  entityCount: 269
+maps: []
+grids:
+- 22798
+orphans:
+- 22798
+nullspace: []
+tilemap:
+  4: Space
+  9: FloorAsteroidIronsand
+  32: FloorAsteroidIronsandUnvariantized
+  49: FloorAsteroidSand
+  31: FloorAstroAsteroidSand
+  2: FloorAstroGrass
+  22: FloorAstroIronsand
+  19: FloorAstroSnow
+  48: FloorBasalt
+  26: FloorBlue
+  14: FloorChromite
+  17: FloorDark
+  20: FloorDarkAstroGrass
+  27: FloorDarkDiagonal
+  36: FloorDarkHerringbone
+  18: FloorDarkMono
+  34: FloorDarkOffset
+  33: FloorDarkPavement
+  37: FloorDarkPavementVertical
+  21: FloorGlass
+  11: FloorHydro
+  24: FloorKitchen
+  28: FloorLino
+  35: FloorMetalDiamond
+  47: FloorMetalFoam
+  46: FloorMining
+  6: FloorMiningDark
+  8: FloorMowedAstroGrass
+  0: FloorRGlass
+  13: FloorReinforced
+  5: FloorSteel
+  23: FloorSteelCheckerLight
+  43: FloorSteelMini
+  44: FloorSteelPavementVertical
+  30: FloorTechMaint
+  41: FloorTechMaint2
+  45: FloorTechMaint3
+  15: FloorTechMaintDark
+  16: FloorWhite
+  39: FloorWhiteHerringbone
+  12: FloorWhiteMini
+  42: FloorWhiteMono
+  40: FloorWhitePavement
+  38: FloorWhitePavementVertical
+  7: FloorWood
+  25: FloorWoodLarge
+  10: FloorWoodTile
+  3: Lattice
+  1: Plating
+  29: PlatingDamaged
+entities:
+- proto: ""
+  entities:
+  - uid: 22798
+    paused: false
+    components:
+    - type: MetaData
+      name: SLTS Gazelle
+    - type: Transform
+      parent: invalid
+      pos: 0,0
+    - type: MapGrid
+      chunks:
+        0,0:
+          ind: 0,0
+          tiles: BAAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAAQAAAAAAAAEAAAAAAAABAAAAAAAAA==
+          version: 7
+    - type: Broadphase
+    - type: Physics
+      linearDamping: 0.05
+      fixedRotation: False
+      bodyType: Dynamic
+      bodyStatus: InAir
+      angularDamping: 0.05
+    - type: Fixtures
+      fixtures: {}
+    - type: OccluderTree
+    - type: TileHistory
+      chunkHistory: {}
+    - type: SpreaderGrid
+      updateAccumulator: 0.81375456
+    - type: Shuttle
+      dampingModifier: 0.25
+    - type: ImplicitRoof
+    - type: GridPathfinding
+    - type: Gravity
+      gravityShakeSound: !type:SoundPathSpecifier
+        path: /Audio/Effects/alert.ogg
+    - type: GridAtmosphere
+      version: 2
+      data:
+        uniqueMixes:
+        - volume: 2500
+          moles: {}
+          immutable: True
+        - temperature: 293.15
+          volume: 2500
+          moles: {}
+        - temperature: 293.15
+          volume: 2500
+          moles:
+            Oxygen: 21.778196
+            Nitrogen: 81.928
+        - temperature: 293.15643
+          volume: 2500
+          moles:
+            Oxygen: 21.780252
+            Nitrogen: 81.92595
+        - temperature: 293.34918
+          volume: 2500
+          moles:
+            Oxygen: 21.84337
+            Nitrogen: 81.86283
+            CarbonDioxide: 7.1000625E-07
+        - temperature: 293.15
+          volume: 2500
+          moles:
+            Oxygen: 21.778198
+            Nitrogen: 81.928
+        - temperature: 293.15692
+          volume: 2500
+          moles:
+            Oxygen: 21.780441
+            Nitrogen: 81.92576
+            CarbonDioxide: 3.797657E-06
+        - temperature: 118.86129
+          volume: 2500
+          moles:
+            CarbonDioxide: 7.95966E-07
+        - temperature: 293.1524
+          volume: 2500
+          moles:
+            Oxygen: 21.779041
+            Nitrogen: 81.92716
+        - temperature: 293.48346
+          volume: 2500
+          moles:
+            Oxygen: 21.907087
+            Nitrogen: 81.90282
+            CarbonDioxide: 3.130229E-07
+        - temperature: 293.4257
+          volume: 2500
+          moles:
+            Oxygen: 21.867466
+            Nitrogen: 81.83873
+            CarbonDioxide: 3.1567095E-07
+        - temperature: 293.1614
+          volume: 2500
+          moles:
+            Oxygen: 21.781973
+            Nitrogen: 81.92423
+            CarbonDioxide: 7.663095E-08
+        - temperature: 293.35333
+          volume: 2500
+          moles:
+            Oxygen: 21.844671
+            Nitrogen: 81.861534
+            CarbonDioxide: 7.2673174E-07
+        - temperature: 293.14996
+          volume: 2500
+          moles:
+            Oxygen: 21.778292
+            Nitrogen: 81.92791
+        - temperature: 293.34998
+          volume: 2500
+          moles:
+            Oxygen: 21.843626
+            Nitrogen: 81.86257
+            CarbonDioxide: 7.2700124E-07
+        - temperature: 293.15164
+          volume: 2500
+          moles:
+            Oxygen: 21.778759
+            Nitrogen: 81.92744
+            CarbonDioxide: 4.999134E-06
+        - temperature: 293.1498
+          volume: 2500
+          moles:
+            Oxygen: 21.778164
+            Nitrogen: 81.928024
+            CarbonDioxide: 4.4505227E-06
+        - temperature: 293.15
+          volume: 2500
+          moles:
+            Oxygen: 21.778177
+            Nitrogen: 81.928024
+        - temperature: 293.15137
+          volume: 2500
+          moles:
+            Oxygen: 21.778606
+            Nitrogen: 81.9276
+        - temperature: 293.15002
+          volume: 2500
+          moles:
+            Oxygen: 21.778208
+            Nitrogen: 81.927986
+        - temperature: 293.15
+          volume: 2500
+          moles:
+            Oxygen: 21.778168
+            Nitrogen: 81.92803
+        - temperature: 293.1522
+          volume: 2500
+          moles:
+            Oxygen: 21.779058
+            Nitrogen: 81.92714
+        - temperature: 293.14972
+          volume: 2500
+          moles:
+            Oxygen: 21.778183
+            Nitrogen: 81.92802
+        - temperature: 293.15
+          volume: 2500
+          moles:
+            Oxygen: 21.77817
+            Nitrogen: 81.92803
+        - temperature: 293.15
+          volume: 2500
+          moles:
+            Oxygen: 21.778145
+            Nitrogen: 81.928055
+        - temperature: 293.15
+          volume: 2500
+          moles:
+            Oxygen: 21.778172
+            Nitrogen: 81.928024
+        - temperature: 293.15
+          volume: 2500
+          moles:
+            Oxygen: 21.778194
+            Nitrogen: 81.92801
+        - temperature: 293.15
+          volume: 2500
+          moles:
+            Oxygen: 21.778152
+            Nitrogen: 81.92805
+        - temperature: 293.15
+          volume: 2500
+          moles:
+            Oxygen: 21.778193
+            Nitrogen: 81.92801
+        - temperature: 293.15555
+          volume: 2500
+          moles:
+            Oxygen: 21.78006
+            Nitrogen: 81.92613
+            CarbonDioxide: 8.373465E-06
+        - temperature: 293.40753
+          volume: 2500
+          moles:
+            Oxygen: 21.863655
+            Nitrogen: 81.84232
+            CarbonDioxide: 0.00022285269
+        - temperature: 293.4068
+          volume: 2500
+          moles:
+            Oxygen: 21.86482
+            Nitrogen: 81.841156
+            CarbonDioxide: 0.00022480657
+        - temperature: 293.51465
+          volume: 2500
+          moles:
+            Oxygen: 21.917599
+            Nitrogen: 81.88077
+            CarbonDioxide: 0.0005003053
+        - temperature: 293.1548
+          volume: 2500
+          moles:
+            Oxygen: 21.779718
+            Nitrogen: 81.926384
+            CarbonDioxide: 0.00010030541
+        - temperature: 293.14062
+          volume: 2500
+          moles:
+            Oxygen: 21.778067
+            Nitrogen: 81.92801
+            CarbonDioxide: 0.00011930149
+        - temperature: 293.14917
+          volume: 2500
+          moles:
+            Oxygen: 21.777985
+            Nitrogen: 81.92801
+            CarbonDioxide: 0.00020969013
+        - temperature: 293.1499
+          volume: 2500
+          moles:
+            Oxygen: 21.778154
+            Nitrogen: 81.92804
+            CarbonDioxide: 3.9830115E-06
+        - temperature: 293.43924
+          volume: 2500
+          moles:
+            Oxygen: 21.87333
+            Nitrogen: 81.83235
+            CarbonDioxide: 0.00051808375
+        - temperature: 293.13852
+          volume: 2500
+          moles:
+            Oxygen: 21.777145
+            Nitrogen: 81.92763
+            CarbonDioxide: 0.0014373609
+        - temperature: 293.14795
+          volume: 2500
+          moles:
+            Oxygen: 21.77797
+            Nitrogen: 81.92801
+            CarbonDioxide: 0.00022023541
+        - temperature: 293.1624
+          volume: 2500
+          moles:
+            Oxygen: 21.78313
+            Nitrogen: 81.9205
+            CarbonDioxide: 0.0025639788
+        - temperature: 293.13773
+          volume: 2500
+          moles:
+            Oxygen: 21.772327
+            Nitrogen: 81.927475
+            CarbonDioxide: 0.006395336
+        - temperature: 293.12784
+          volume: 2500
+          moles:
+            Oxygen: 21.769506
+            Nitrogen: 81.928024
+            CarbonDioxide: 0.008667944
+        - temperature: 293.15
+          volume: 2500
+          moles:
+            Oxygen: 21.778147
+            Nitrogen: 81.92805
+        - temperature: 293.15
+          volume: 2500
+          moles:
+            Oxygen: 21.778185
+            Nitrogen: 81.92801
+        - temperature: 293.15
+          volume: 2500
+          moles:
+            Oxygen: 21.778166
+            Nitrogen: 81.92802
+            CarbonDioxide: 1.3109556E-05
+        - temperature: 293.15
+          volume: 2500
+          moles:
+            Oxygen: 21.778162
+            Nitrogen: 81.92804
+        tiles:
+          0,0:
+            0: 1
+            1: 310
+            2: 512
+            3: 1024
+            4: 16384
+            5: 2048
+            6: 32768
+            7: 8
+            8: 8192
+          0,1:
+            9: 4
+            10: 64
+            11: 1024
+            12: 2
+            13: 16384
+            14: 8
+            15: 128
+            16: 2048
+            17: 32768
+            18: 32
+            19: 512
+            20: 8192
+            21: 1
+            22: 256
+          0,2:
+            23: 4
+            24: 64
+            25: 128
+            26: 8
+            27: 2
+            28: 32
+            0: 61440
+            1: 784
+          1,0:
+            1: 1123
+            29: 256
+            30: 4096
+            31: 512
+            32: 8192
+            0: 34948
+          1,1:
+            33: 1
+            34: 256
+            35: 16
+            36: 4096
+            37: 2
+            38: 512
+            39: 8192
+            40: 32
+            41: 4
+            42: 1024
+            0: 34952
+          1,2:
+            43: 1
+            44: 16
+            45: 2
+            46: 32
+            0: 30856
+            1: 1600
+          -1,0:
+            0: 34944
+          0,-1:
+            0: 57344
+          1,-1:
+            0: 12288
+          -1,1:
+            0: 34952
+          -1,2:
+            0: 2184
+        chunkSize: 4
+      atmosDevicesOrder:
+      - 22914
+      - 22916
+      - 23019
+      - 23031
+      - 23032
+      - 23033
+    - type: GasTileOverlay
+    - type: RadiationGridResistance
+    - type: ExplosionAirtightGrid
+    - type: IFF
+      color: '#FFB078FF'
+    - type: ChunkContainer
+      chunkEntities: []
+  - uid: 22801
+    mapInit: true
+    components:
+    - type: MetaData
+      name: solution - steel
+    - type: Transform
+      parent: 22800
+    - type: Solution
+      solution:
+        maxVol: 10
+        reagents:
+        - ReagentId: Iron
+          data: []
+          Quantity: 9
+        - ReagentId: Carbon
+          data: []
+          Quantity: 1
+    - type: ContainedSolution
+      container: 22800
+  - uid: 22806
+    mapInit: true
+    components:
+    - type: MetaData
+      name: solution - steel
+    - type: Transform
+      parent: 22805
+    - type: Solution
+      solution:
+        maxVol: 10
+        reagents:
+        - ReagentId: Iron
+          data: []
+          Quantity: 9
+        - ReagentId: Carbon
+          data: []
+          Quantity: 1
+    - type: ContainedSolution
+      container: 22805
+  - uid: 22811
+    mapInit: true
+    components:
+    - type: MetaData
+      name: solution - steel
+    - type: Transform
+      parent: 22810
+    - type: Solution
+      solution:
+        maxVol: 10
+        reagents:
+        - ReagentId: Iron
+          data: []
+          Quantity: 9
+        - ReagentId: Carbon
+          data: []
+          Quantity: 1
+    - type: ContainedSolution
+      container: 22810
+  - uid: 22816
+    mapInit: true
+    components:
+    - type: MetaData
+      name: solution - steel
+    - type: Transform
+      parent: 22815
+    - type: Solution
+      solution:
+        maxVol: 10
+        reagents:
+        - ReagentId: Iron
+          data: []
+          Quantity: 9
+        - ReagentId: Carbon
+          data: []
+          Quantity: 1
+    - type: ContainedSolution
+      container: 22815
+  - uid: 22821
+    mapInit: true
+    components:
+    - type: MetaData
+      name: solution - glass
+    - type: Transform
+      parent: 22820
+    - type: Solution
+      solution:
+        maxVol: 10
+        reagents:
+        - ReagentId: Silicon
+          data: []
+          Quantity: 10
+    - type: ContainedSolution
+      container: 22820
+  - uid: 22826
+    mapInit: true
+    components:
+    - type: MetaData
+      name: solution - steel
+    - type: Transform
+      parent: 22825
+    - type: Solution
+      solution:
+        maxVol: 10
+        reagents:
+        - ReagentId: Iron
+          data: []
+          Quantity: 9
+        - ReagentId: Carbon
+          data: []
+          Quantity: 1
+    - type: ContainedSolution
+      container: 22825
+  - uid: 22831
+    mapInit: true
+    components:
+    - type: MetaData
+      name: solution - steel
+    - type: Transform
+      parent: 22830
+    - type: Solution
+      solution:
+        maxVol: 10
+        reagents:
+        - ReagentId: Iron
+          data: []
+          Quantity: 9
+        - ReagentId: Carbon
+          data: []
+          Quantity: 1
+    - type: ContainedSolution
+      container: 22830
+  - uid: 22836
+    mapInit: true
+    components:
+    - type: MetaData
+      name: solution - steel
+    - type: Transform
+      parent: 22835
+    - type: Solution
+      solution:
+        maxVol: 10
+        reagents:
+        - ReagentId: Iron
+          data: []
+          Quantity: 9
+        - ReagentId: Carbon
+          data: []
+          Quantity: 1
+    - type: ContainedSolution
+      container: 22835
+  - uid: 22841
+    mapInit: true
+    components:
+    - type: MetaData
+      name: solution - hvcable
+    - type: Transform
+      parent: 22840
+    - type: Solution
+      solution:
+        maxVol: 6
+        reagents:
+        - ReagentId: Iron
+          data: []
+          Quantity: 3
+        - ReagentId: Copper
+          data: []
+          Quantity: 2
+        - ReagentId: Carbon
+          data: []
+          Quantity: 1
+    - type: ContainedSolution
+      container: 22840
+  - uid: 22843
+    mapInit: true
+    components:
+    - type: MetaData
+      name: solution - battery
+    - type: Transform
+      parent: 22842
+    - type: Solution
+      solution:
+        maxVol: 5
+        reagents: []
+    - type: ContainedSolution
+      container: 22842
+  - uid: 22845
+    mapInit: true
+    components:
+    - type: MetaData
+      name: solution - battery
+    - type: Transform
+      parent: 22844
+    - type: Solution
+      solution:
+        maxVol: 5
+        reagents: []
+    - type: ContainedSolution
+      container: 22844
+  - uid: 22847
+    mapInit: true
+    components:
+    - type: MetaData
+      name: solution - battery
+    - type: Transform
+      parent: 22846
+    - type: Solution
+      solution:
+        maxVol: 5
+        reagents: []
+    - type: ContainedSolution
+      container: 22846
+  - uid: 22849
+    mapInit: true
+    components:
+    - type: MetaData
+      name: solution - battery
+    - type: Transform
+      parent: 22848
+    - type: Solution
+      solution:
+        maxVol: 5
+        reagents: []
+    - type: ContainedSolution
+      container: 22848
+  - uid: 22854
+    mapInit: true
+    components:
+    - type: MetaData
+      name: solution - steel
+    - type: Transform
+      parent: 22853
+    - type: Solution
+      solution:
+        maxVol: 10
+        reagents:
+        - ReagentId: Iron
+          data: []
+          Quantity: 9
+        - ReagentId: Carbon
+          data: []
+          Quantity: 1
+    - type: ContainedSolution
+      container: 22853
+  - uid: 22856
+    mapInit: true
+    components:
+    - type: MetaData
+      name: solution - hvcable
+    - type: Transform
+      parent: 22855
+    - type: Solution
+      solution:
+        maxVol: 6
+        reagents:
+        - ReagentId: Iron
+          data: []
+          Quantity: 3
+        - ReagentId: Copper
+          data: []
+          Quantity: 2
+        - ReagentId: Carbon
+          data: []
+          Quantity: 1
+    - type: ContainedSolution
+      container: 22855
+  - uid: 22858
+    mapInit: true
+    components:
+    - type: MetaData
+      name: solution - food
+    - type: Transform
+      parent: 22857
+    - type: Solution
+      solution:
+        maxVol: 10
+        reagents:
+        - ReagentId: Uranium
+          data: []
+          Quantity: 8
+        - ReagentId: Radium
+          data: []
+          Quantity: 2
+        canReact: False
+    - type: ContainedSolution
+      container: 22857
+  - uid: 22863
+    mapInit: true
+    components:
+    - type: MetaData
+      name: solution - steel
+    - type: Transform
+      parent: 22862
+    - type: Solution
+      solution:
+        maxVol: 10
+        reagents:
+        - ReagentId: Iron
+          data: []
+          Quantity: 9
+        - ReagentId: Carbon
+          data: []
+          Quantity: 1
+    - type: ContainedSolution
+      container: 22862
+  - uid: 22868
+    mapInit: true
+    components:
+    - type: MetaData
+      name: solution - steel
+    - type: Transform
+      parent: 22867
+    - type: Solution
+      solution:
+        maxVol: 10
+        reagents:
+        - ReagentId: Iron
+          data: []
+          Quantity: 9
+        - ReagentId: Carbon
+          data: []
+          Quantity: 1
+    - type: ContainedSolution
+      container: 22867
+  - uid: 22873
+    mapInit: true
+    components:
+    - type: MetaData
+      name: solution - battery
+    - type: Transform
+      parent: 22872
+    - type: Solution
+      solution:
+        maxVol: 5
+        reagents: []
+    - type: ContainedSolution
+      container: 22872
+  - uid: 22878
+    mapInit: true
+    components:
+    - type: MetaData
+      name: solution - lvcable
+    - type: Transform
+      parent: 22877
+    - type: Solution
+      solution:
+        maxVol: 5
+        reagents:
+        - ReagentId: Iron
+          data: []
+          Quantity: 3
+        - ReagentId: Copper
+          data: []
+          Quantity: 2
+    - type: ContainedSolution
+      container: 22877
+  - uid: 22880
+    mapInit: true
+    components:
+    - type: MetaData
+      name: solution - mvcable
+    - type: Transform
+      parent: 22879
+    - type: Solution
+      solution:
+        maxVol: 5
+        reagents:
+        - ReagentId: Iron
+          data: []
+          Quantity: 3
+        - ReagentId: Copper
+          data: []
+          Quantity: 2
+    - type: ContainedSolution
+      container: 22879
+  - uid: 22882
+    mapInit: true
+    components:
+    - type: MetaData
+      name: solution - hvcable
+    - type: Transform
+      parent: 22881
+    - type: Solution
+      solution:
+        maxVol: 6
+        reagents:
+        - ReagentId: Iron
+          data: []
+          Quantity: 3
+        - ReagentId: Copper
+          data: []
+          Quantity: 2
+        - ReagentId: Carbon
+          data: []
+          Quantity: 1
+    - type: ContainedSolution
+      container: 22881
+  - uid: 22884
+    mapInit: true
+    components:
+    - type: MetaData
+      name: solution - steel
+    - type: Transform
+      parent: 22883
+    - type: Solution
+      solution:
+        maxVol: 10
+        reagents:
+        - ReagentId: Iron
+          data: []
+          Quantity: 9
+        - ReagentId: Carbon
+          data: []
+          Quantity: 1
+    - type: ContainedSolution
+      container: 22883
+  - uid: 22890
+    mapInit: true
+    components:
+    - type: MetaData
+      name: solution - battery
+    - type: Transform
+      parent: 22889
+    - type: Solution
+      solution:
+        maxVol: 5
+        reagents: []
+    - type: ContainedSolution
+      container: 22889
+  - uid: 22904
+    mapInit: true
+    components:
+    - type: MetaData
+      name: solution - lvcable
+    - type: Transform
+      parent: 22903
+    - type: Solution
+      solution:
+        maxVol: 5
+        reagents:
+        - ReagentId: Iron
+          data: []
+          Quantity: 3
+        - ReagentId: Copper
+          data: []
+          Quantity: 2
+    - type: ContainedSolution
+      container: 22903
+  - uid: 22906
+    mapInit: true
+    components:
+    - type: MetaData
+      name: solution - mvcable
+    - type: Transform
+      parent: 22905
+    - type: Solution
+      solution:
+        maxVol: 5
+        reagents:
+        - ReagentId: Iron
+          data: []
+          Quantity: 3
+        - ReagentId: Copper
+          data: []
+          Quantity: 2
+    - type: ContainedSolution
+      container: 22905
+  - uid: 22908
+    mapInit: true
+    components:
+    - type: MetaData
+      name: solution - hvcable
+    - type: Transform
+      parent: 22907
+    - type: Solution
+      solution:
+        maxVol: 6
+        reagents:
+        - ReagentId: Iron
+          data: []
+          Quantity: 3
+        - ReagentId: Copper
+          data: []
+          Quantity: 2
+        - ReagentId: Carbon
+          data: []
+          Quantity: 1
+    - type: ContainedSolution
+      container: 22907
+  - uid: 22910
+    mapInit: true
+    components:
+    - type: MetaData
+      name: solution - steel
+    - type: Transform
+      parent: 22909
+    - type: Solution
+      solution:
+        maxVol: 10
+        reagents:
+        - ReagentId: Iron
+          data: []
+          Quantity: 9
+        - ReagentId: Carbon
+          data: []
+          Quantity: 1
+    - type: ContainedSolution
+      container: 22909
+- proto: AirAlarm
+  entities:
+  - uid: 22914
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 1.5707963267948966 rad
+      pos: 0.5,3.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: DeviceNetwork
+      transmitFrequency: 1621
+      receiveFrequency: 1621
+      address: AIR-3963-303D
+    - type: DeviceList
+      devices:
+      - 23033
+      - 23032
+    - type: DeviceLinkSource
+      lastSignals:
+        AirDanger: False
+        AirWarning: False
+        AirNormal: True
+    - type: Wires
+      wireSeed: 1172995410
+    - type: AccessReader
+      accessNames:
+      - Atmospherics
+    - type: ContainerContainer
+      containers:
+        board: !type:Container
+          ents:
+          - 22915
+          showEnts: False
+          occludes: True
+- proto: AirAlarmElectronics
+  entities:
+  - uid: 22915
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22914
+    - type: EmitSoundOnCollide
+      nextSound: -207355.2570778
+    - type: Physics
+      canCollide: False
+- proto: AirCanister
+  entities:
+  - uid: 22916
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 2.5,4.5
+      anchored: True
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: Physics
+      linearDamping: 12
+      bodyType: Static
+      angularDamping: 12
+    - type: Pullable
+      prevFixedRotation: True
+    - type: GasCanister
+      air:
+        temperature: 292.71124
+        volume: 1500
+        moles:
+          Oxygen: 42.749397
+          Nitrogen: 151.50793
+        immutable: False
+    - type: AccessReader
+      accessNames:
+      - Atmospherics
+      - Engineering
+      - Research
+    - type: Forensics
+      residues: []
+      fingerprints: []
+      fibers: []
+      dNAs: []
+- proto: AirGrenade
+  entities:
+  - uid: 22891
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22887
+    - type: RemoveComponentsOnTrigger
+      components:
+      - keyOut: trigger
+        netsync: True
+        type: TriggerOnUse
+      - user: null
+        popup: timer-trigger-activated
+        nextTrigger: -156495.7167152
+        nextBeep: -156495.7167152
+        keysIn:
+        - trigger
+        keyOut: timer
+        initialBeepDelay: null
+        examinable: True
+        delayOptions: []
+        delay: 1
+        beepSound: null
+        beepInterval: 1
+        netsync: True
+        type: TimerTrigger
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: TimerTrigger
+      nextTrigger: -207355.2570778
+      nextBeep: -207355.2570778
+    - type: ReleaseGasOnTrigger
+      nextReleaseTime: -207355.2570778
+    - type: EmitSoundOnCollide
+      nextSound: -207355.2570778
+    - type: Physics
+      canCollide: False
+  - uid: 22892
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22887
+    - type: RemoveComponentsOnTrigger
+      components:
+      - keyOut: trigger
+        netsync: True
+        type: TriggerOnUse
+      - user: null
+        popup: timer-trigger-activated
+        nextTrigger: -156495.7167152
+        nextBeep: -156495.7167152
+        keysIn:
+        - trigger
+        keyOut: timer
+        initialBeepDelay: null
+        examinable: True
+        delayOptions: []
+        delay: 1
+        beepSound: null
+        beepInterval: 1
+        netsync: True
+        type: TimerTrigger
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: TimerTrigger
+      nextTrigger: -207355.2570778
+      nextBeep: -207355.2570778
+    - type: ReleaseGasOnTrigger
+      nextReleaseTime: -207355.2570778
+    - type: EmitSoundOnCollide
+      nextSound: -207355.2570778
+    - type: Physics
+      canCollide: False
+  - uid: 22893
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22887
+    - type: RemoveComponentsOnTrigger
+      components:
+      - keyOut: trigger
+        netsync: True
+        type: TriggerOnUse
+      - user: null
+        popup: timer-trigger-activated
+        nextTrigger: -156495.7167152
+        nextBeep: -156495.7167152
+        keysIn:
+        - trigger
+        keyOut: timer
+        initialBeepDelay: null
+        examinable: True
+        delayOptions: []
+        delay: 1
+        beepSound: null
+        beepInterval: 1
+        netsync: True
+        type: TimerTrigger
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: TimerTrigger
+      nextTrigger: -207355.2570778
+      nextBeep: -207355.2570778
+    - type: ReleaseGasOnTrigger
+      nextReleaseTime: -207355.2570778
+    - type: EmitSoundOnCollide
+      nextSound: -207355.2570778
+    - type: Physics
+      canCollide: False
+- proto: AirlockGlassShuttle
+  entities:
+  - uid: 22917
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 1.5707963267948966 rad
+      pos: 6.5,4.5
+    - type: Airlock
+      powered: True
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: DeviceLinkSource
+      lastSignals:
+        DoorStatus: False
+        DockStatus: False
+    - type: Wires
+      wireSeed: 1000843189
+    - type: ContainerContainer
+      containers:
+        board: !type:Container
+          ents:
+          - 22918
+          showEnts: False
+          occludes: True
+    - type: DoorBolt
+      powered: True
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 0FE2-3A34
+    - type: Forensics
+      residues: []
+      fingerprints: []
+      fibers: []
+      dNAs: []
+  - uid: 22919
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 1.5707963267948966 rad
+      pos: 6.5,6.5
+    - type: Airlock
+      powered: True
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: DeviceLinkSource
+      lastSignals:
+        DoorStatus: False
+        DockStatus: False
+    - type: Wires
+      wireSeed: 1677643113
+    - type: ContainerContainer
+      containers:
+        board: !type:Container
+          ents:
+          - 22920
+          showEnts: False
+          occludes: True
+    - type: DoorBolt
+      powered: True
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 7EA1-A0C4
+  - uid: 22921
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: -1.5707963267948966 rad
+      pos: 0.5,4.5
+    - type: Airlock
+      powered: True
+    - type: DoorBolt
+      powered: True
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: Wires
+      wireSeed: 2056851615
+    - type: ContainerContainer
+      containers:
+        board: !type:Container
+          ents:
+          - 22922
+          showEnts: False
+          occludes: True
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 2420-01C7
+    - type: Forensics
+      residues: []
+      fingerprints: []
+      fibers: []
+      dNAs: []
+  - uid: 22923
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: -1.5707963267948966 rad
+      pos: 0.5,6.5
+    - type: Airlock
+      powered: True
+    - type: DoorBolt
+      powered: True
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: Wires
+      wireSeed: 985550364
+    - type: ContainerContainer
+      containers:
+        board: !type:Container
+          ents:
+          - 22924
+          showEnts: False
+          occludes: True
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 39D7-01A6
+    - type: Forensics
+      residues: []
+      fingerprints: []
+      fibers: []
+      dNAs: []
+- proto: APCBasic
+  entities:
+  - uid: 22925
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: -1.5707963267948966 rad
+      pos: 6.5,3.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: Battery
+      lastUpdate: -23.0893427
+      lastCharge: 20000
+    - type: AccessReader
+      accessNames:
+      - Engineering
+      accessLog:
+      - accessTime: 2026-12-07T18:30:22.8770851-05:00
+        accessor: Unknown
+    - type: PowerNetworkBattery
+      supplyRampPosition: 0.0234375
+      loadingNetworkDemand: 16345
+      currentSupply: 16345
+      currentReceiving: 16344.977
+    - type: Wires
+      wireSeed: 1165055636
+    - type: Forensics
+      residues: []
+      fingerprints:
+      - 934906565D143192A701361A984263FF
+      fibers: []
+      dNAs: []
+- proto: AtmosDeviceFanDirectional
+  entities:
+  - uid: 22926
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: -1.5707963267948966 rad
+      pos: 0.5,4.5
+  - uid: 22927
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: -1.5707963267948966 rad
+      pos: 0.5,6.5
+  - uid: 22928
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 1.5707963267948966 rad
+      pos: 6.5,6.5
+  - uid: 22929
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 1.5707963267948966 rad
+      pos: 6.5,4.5
+- proto: BlastDoor
+  entities:
+  - uid: 22930
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: -1.5707963267948966 rad
+      pos: 0.5,5.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: ContainerContainer
+      containers:
+        board: !type:Container
+          ents:
+          - 22931
+          showEnts: False
+          occludes: True
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 6C8F-8673
+    - type: DeviceLinkSink
+      invokeCounter: 1
+  - uid: 22932
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 1.5707963267948966 rad
+      pos: 6.5,5.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: ContainerContainer
+      containers:
+        board: !type:Container
+          ents:
+          - 22933
+          showEnts: False
+          occludes: True
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 13C4-105B
+    - type: DeviceLinkSink
+      invokeCounter: 1
+- proto: BoxInflatable
+  entities:
+  - uid: 22894
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22887
+    - type: Storage
+      storedItems:
+        22897:
+          position: 0,0
+          _rotation: South
+        22898:
+          position: 1,0
+          _rotation: South
+        22895:
+          position: 2,0
+          _rotation: South
+        22896:
+          position: 0,2
+          _rotation: East
+    - type: ContainerContainer
+      containers:
+        storagebase: !type:Container
+          ents:
+          - 22897
+          - 22898
+          - 22895
+          - 22896
+          showEnts: False
+          occludes: True
+    - type: EmitSoundOnCollide
+      nextSound: -207355.2570778
+    - type: Physics
+      canCollide: False
+    - type: UseDelay
+      delays:
+        default:
+          startTime: 12.549567
+          length: 1
+          endTime: 13.549567
+        quickInsert:
+          startTime: 12.549567
+          length: 0.5
+          endTime: 13.049567
+        storage:
+          startTime: 12.549567
+          endTime: 12.549567
+- proto: ButtonFrameCaution
+  entities:
+  - uid: 22934
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: -1.5707963267948966 rad
+      pos: 6.5,7.5
+  - uid: 22935
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 1.5707963267948966 rad
+      pos: 0.5,7.5
+- proto: CableApcExtension
+  entities:
+  - uid: 1
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 4.5,3.5
+    - type: Destructible
+      thresholds:
+      - triggersOnce: False
+        triggered: False
+        trigger: !type:DamageTrigger
+          damage: 120
+        behaviors:
+        - !type:DoActsBehavior
+          acts: Destruction
+      - triggersOnce: False
+        triggered: False
+        trigger: !type:DamageTrigger
+          damage: 60
+        behaviors:
+        - !type:SpawnEntitiesBehavior
+          spawnInContainer: False
+          spawn:
+            CableApcStack1:
+              min: 1
+              max: 1
+          offset: 0.5
+          transferForensics: False
+        - !type:PlaySoundBehavior
+          sound: !type:SoundPathSpecifier
+            path: /Audio/Effects/cig_snuff.ogg
+            params:
+              volume: 0
+              variation: null
+              rolloffFactor: 1
+              referenceDistance: 1
+              playOffsetSeconds: 0
+              pitch: 1
+              maxDistance: 15
+              loop: False
+        - !type:DoActsBehavior
+          acts: Destruction
+    - type: Electrified
+      nextShock: -54.3613434
+  - uid: 2
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 3.5,3.5
+    - type: Destructible
+      thresholds:
+      - triggersOnce: False
+        triggered: False
+        trigger: !type:DamageTrigger
+          damage: 120
+        behaviors:
+        - !type:DoActsBehavior
+          acts: Destruction
+      - triggersOnce: False
+        triggered: False
+        trigger: !type:DamageTrigger
+          damage: 60
+        behaviors:
+        - !type:SpawnEntitiesBehavior
+          spawnInContainer: False
+          spawn:
+            CableApcStack1:
+              min: 1
+              max: 1
+          offset: 0.5
+          transferForensics: False
+        - !type:PlaySoundBehavior
+          sound: !type:SoundPathSpecifier
+            path: /Audio/Effects/cig_snuff.ogg
+            params:
+              volume: 0
+              variation: null
+              rolloffFactor: 1
+              referenceDistance: 1
+              playOffsetSeconds: 0
+              pitch: 1
+              maxDistance: 15
+              loop: False
+        - !type:DoActsBehavior
+          acts: Destruction
+    - type: Electrified
+      nextShock: -55.1902588
+  - uid: 3
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 1.5,7.5
+    - type: Destructible
+      thresholds:
+      - triggersOnce: False
+        triggered: False
+        trigger: !type:DamageTrigger
+          damage: 120
+        behaviors:
+        - !type:DoActsBehavior
+          acts: Destruction
+      - triggersOnce: False
+        triggered: False
+        trigger: !type:DamageTrigger
+          damage: 60
+        behaviors:
+        - !type:SpawnEntitiesBehavior
+          spawnInContainer: False
+          spawn:
+            CableApcStack1:
+              min: 1
+              max: 1
+          offset: 0.5
+          transferForensics: False
+        - !type:PlaySoundBehavior
+          sound: !type:SoundPathSpecifier
+            path: /Audio/Effects/cig_snuff.ogg
+            params:
+              volume: 0
+              variation: null
+              rolloffFactor: 1
+              referenceDistance: 1
+              playOffsetSeconds: 0
+              pitch: 1
+              maxDistance: 15
+              loop: False
+        - !type:DoActsBehavior
+          acts: Destruction
+    - type: Electrified
+      nextShock: -58.9597581
+  - uid: 4
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 1.5,8.5
+    - type: Destructible
+      thresholds:
+      - triggersOnce: False
+        triggered: False
+        trigger: !type:DamageTrigger
+          damage: 120
+        behaviors:
+        - !type:DoActsBehavior
+          acts: Destruction
+      - triggersOnce: False
+        triggered: False
+        trigger: !type:DamageTrigger
+          damage: 60
+        behaviors:
+        - !type:SpawnEntitiesBehavior
+          spawnInContainer: False
+          spawn:
+            CableApcStack1:
+              min: 1
+              max: 1
+          offset: 0.5
+          transferForensics: False
+        - !type:PlaySoundBehavior
+          sound: !type:SoundPathSpecifier
+            path: /Audio/Effects/cig_snuff.ogg
+            params:
+              volume: 0
+              variation: null
+              rolloffFactor: 1
+              referenceDistance: 1
+              playOffsetSeconds: 0
+              pitch: 1
+              maxDistance: 15
+              loop: False
+        - !type:DoActsBehavior
+          acts: Destruction
+    - type: Electrified
+      nextShock: -59.3461816
+  - uid: 5
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 2.5,8.5
+    - type: Destructible
+      thresholds:
+      - triggersOnce: False
+        triggered: False
+        trigger: !type:DamageTrigger
+          damage: 120
+        behaviors:
+        - !type:DoActsBehavior
+          acts: Destruction
+      - triggersOnce: False
+        triggered: False
+        trigger: !type:DamageTrigger
+          damage: 60
+        behaviors:
+        - !type:SpawnEntitiesBehavior
+          spawnInContainer: False
+          spawn:
+            CableApcStack1:
+              min: 1
+              max: 1
+          offset: 0.5
+          transferForensics: False
+        - !type:PlaySoundBehavior
+          sound: !type:SoundPathSpecifier
+            path: /Audio/Effects/cig_snuff.ogg
+            params:
+              volume: 0
+              variation: null
+              rolloffFactor: 1
+              referenceDistance: 1
+              playOffsetSeconds: 0
+              pitch: 1
+              maxDistance: 15
+              loop: False
+        - !type:DoActsBehavior
+          acts: Destruction
+    - type: Electrified
+      nextShock: -59.734344
+  - uid: 6
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 3.5,8.5
+    - type: Destructible
+      thresholds:
+      - triggersOnce: False
+        triggered: False
+        trigger: !type:DamageTrigger
+          damage: 120
+        behaviors:
+        - !type:DoActsBehavior
+          acts: Destruction
+      - triggersOnce: False
+        triggered: False
+        trigger: !type:DamageTrigger
+          damage: 60
+        behaviors:
+        - !type:SpawnEntitiesBehavior
+          spawnInContainer: False
+          spawn:
+            CableApcStack1:
+              min: 1
+              max: 1
+          offset: 0.5
+          transferForensics: False
+        - !type:PlaySoundBehavior
+          sound: !type:SoundPathSpecifier
+            path: /Audio/Effects/cig_snuff.ogg
+            params:
+              volume: 0
+              variation: null
+              rolloffFactor: 1
+              referenceDistance: 1
+              playOffsetSeconds: 0
+              pitch: 1
+              maxDistance: 15
+              loop: False
+        - !type:DoActsBehavior
+          acts: Destruction
+    - type: Electrified
+      nextShock: -60.2311111
+  - uid: 7
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 4.5,8.5
+    - type: Destructible
+      thresholds:
+      - triggersOnce: False
+        triggered: False
+        trigger: !type:DamageTrigger
+          damage: 120
+        behaviors:
+        - !type:DoActsBehavior
+          acts: Destruction
+      - triggersOnce: False
+        triggered: False
+        trigger: !type:DamageTrigger
+          damage: 60
+        behaviors:
+        - !type:SpawnEntitiesBehavior
+          spawnInContainer: False
+          spawn:
+            CableApcStack1:
+              min: 1
+              max: 1
+          offset: 0.5
+          transferForensics: False
+        - !type:PlaySoundBehavior
+          sound: !type:SoundPathSpecifier
+            path: /Audio/Effects/cig_snuff.ogg
+            params:
+              volume: 0
+              variation: null
+              rolloffFactor: 1
+              referenceDistance: 1
+              playOffsetSeconds: 0
+              pitch: 1
+              maxDistance: 15
+              loop: False
+        - !type:DoActsBehavior
+          acts: Destruction
+    - type: Electrified
+      nextShock: -60.6483095
+  - uid: 8
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 5.5,8.5
+    - type: Destructible
+      thresholds:
+      - triggersOnce: False
+        triggered: False
+        trigger: !type:DamageTrigger
+          damage: 120
+        behaviors:
+        - !type:DoActsBehavior
+          acts: Destruction
+      - triggersOnce: False
+        triggered: False
+        trigger: !type:DamageTrigger
+          damage: 60
+        behaviors:
+        - !type:SpawnEntitiesBehavior
+          spawnInContainer: False
+          spawn:
+            CableApcStack1:
+              min: 1
+              max: 1
+          offset: 0.5
+          transferForensics: False
+        - !type:PlaySoundBehavior
+          sound: !type:SoundPathSpecifier
+            path: /Audio/Effects/cig_snuff.ogg
+            params:
+              volume: 0
+              variation: null
+              rolloffFactor: 1
+              referenceDistance: 1
+              playOffsetSeconds: 0
+              pitch: 1
+              maxDistance: 15
+              loop: False
+        - !type:DoActsBehavior
+          acts: Destruction
+    - type: Electrified
+      nextShock: -61.0127675
+  - uid: 9
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 5.5,7.5
+    - type: Destructible
+      thresholds:
+      - triggersOnce: False
+        triggered: False
+        trigger: !type:DamageTrigger
+          damage: 120
+        behaviors:
+        - !type:DoActsBehavior
+          acts: Destruction
+      - triggersOnce: False
+        triggered: False
+        trigger: !type:DamageTrigger
+          damage: 60
+        behaviors:
+        - !type:SpawnEntitiesBehavior
+          spawnInContainer: False
+          spawn:
+            CableApcStack1:
+              min: 1
+              max: 1
+          offset: 0.5
+          transferForensics: False
+        - !type:PlaySoundBehavior
+          sound: !type:SoundPathSpecifier
+            path: /Audio/Effects/cig_snuff.ogg
+            params:
+              volume: 0
+              variation: null
+              rolloffFactor: 1
+              referenceDistance: 1
+              playOffsetSeconds: 0
+              pitch: 1
+              maxDistance: 15
+              loop: False
+        - !type:DoActsBehavior
+          acts: Destruction
+    - type: Electrified
+      nextShock: -61.5037583
+  - uid: 10
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 5.5,6.5
+    - type: Destructible
+      thresholds:
+      - triggersOnce: False
+        triggered: False
+        trigger: !type:DamageTrigger
+          damage: 120
+        behaviors:
+        - !type:DoActsBehavior
+          acts: Destruction
+      - triggersOnce: False
+        triggered: False
+        trigger: !type:DamageTrigger
+          damage: 60
+        behaviors:
+        - !type:SpawnEntitiesBehavior
+          spawnInContainer: False
+          spawn:
+            CableApcStack1:
+              min: 1
+              max: 1
+          offset: 0.5
+          transferForensics: False
+        - !type:PlaySoundBehavior
+          sound: !type:SoundPathSpecifier
+            path: /Audio/Effects/cig_snuff.ogg
+            params:
+              volume: 0
+              variation: null
+              rolloffFactor: 1
+              referenceDistance: 1
+              playOffsetSeconds: 0
+              pitch: 1
+              maxDistance: 15
+              loop: False
+        - !type:DoActsBehavior
+          acts: Destruction
+    - type: Electrified
+      nextShock: -61.9387611
+  - uid: 11
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 5.5,5.5
+    - type: Destructible
+      thresholds:
+      - triggersOnce: False
+        triggered: False
+        trigger: !type:DamageTrigger
+          damage: 120
+        behaviors:
+        - !type:DoActsBehavior
+          acts: Destruction
+      - triggersOnce: False
+        triggered: False
+        trigger: !type:DamageTrigger
+          damage: 60
+        behaviors:
+        - !type:SpawnEntitiesBehavior
+          spawnInContainer: False
+          spawn:
+            CableApcStack1:
+              min: 1
+              max: 1
+          offset: 0.5
+          transferForensics: False
+        - !type:PlaySoundBehavior
+          sound: !type:SoundPathSpecifier
+            path: /Audio/Effects/cig_snuff.ogg
+            params:
+              volume: 0
+              variation: null
+              rolloffFactor: 1
+              referenceDistance: 1
+              playOffsetSeconds: 0
+              pitch: 1
+              maxDistance: 15
+              loop: False
+        - !type:DoActsBehavior
+          acts: Destruction
+    - type: Electrified
+      nextShock: -62.3892602
+  - uid: 12
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 5.5,4.5
+    - type: Destructible
+      thresholds:
+      - triggersOnce: False
+        triggered: False
+        trigger: !type:DamageTrigger
+          damage: 120
+        behaviors:
+        - !type:DoActsBehavior
+          acts: Destruction
+      - triggersOnce: False
+        triggered: False
+        trigger: !type:DamageTrigger
+          damage: 60
+        behaviors:
+        - !type:SpawnEntitiesBehavior
+          spawnInContainer: False
+          spawn:
+            CableApcStack1:
+              min: 1
+              max: 1
+          offset: 0.5
+          transferForensics: False
+        - !type:PlaySoundBehavior
+          sound: !type:SoundPathSpecifier
+            path: /Audio/Effects/cig_snuff.ogg
+            params:
+              volume: 0
+              variation: null
+              rolloffFactor: 1
+              referenceDistance: 1
+              playOffsetSeconds: 0
+              pitch: 1
+              maxDistance: 15
+              loop: False
+        - !type:DoActsBehavior
+          acts: Destruction
+    - type: Electrified
+      nextShock: -62.8845466
+  - uid: 13
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 5.5,3.5
+    - type: Destructible
+      thresholds:
+      - triggersOnce: False
+        triggered: False
+        trigger: !type:DamageTrigger
+          damage: 120
+        behaviors:
+        - !type:DoActsBehavior
+          acts: Destruction
+      - triggersOnce: False
+        triggered: False
+        trigger: !type:DamageTrigger
+          damage: 60
+        behaviors:
+        - !type:SpawnEntitiesBehavior
+          spawnInContainer: False
+          spawn:
+            CableApcStack1:
+              min: 1
+              max: 1
+          offset: 0.5
+          transferForensics: False
+        - !type:PlaySoundBehavior
+          sound: !type:SoundPathSpecifier
+            path: /Audio/Effects/cig_snuff.ogg
+            params:
+              volume: 0
+              variation: null
+              rolloffFactor: 1
+              referenceDistance: 1
+              playOffsetSeconds: 0
+              pitch: 1
+              maxDistance: 15
+              loop: False
+        - !type:DoActsBehavior
+          acts: Destruction
+    - type: Electrified
+      nextShock: -63.6715714
+  - uid: 14
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 6.5,3.5
+    - type: Destructible
+      thresholds:
+      - triggersOnce: False
+        triggered: False
+        trigger: !type:DamageTrigger
+          damage: 120
+        behaviors:
+        - !type:DoActsBehavior
+          acts: Destruction
+      - triggersOnce: False
+        triggered: False
+        trigger: !type:DamageTrigger
+          damage: 60
+        behaviors:
+        - !type:SpawnEntitiesBehavior
+          spawnInContainer: False
+          spawn:
+            CableApcStack1:
+              min: 1
+              max: 1
+          offset: 0.5
+          transferForensics: False
+        - !type:PlaySoundBehavior
+          sound: !type:SoundPathSpecifier
+            path: /Audio/Effects/cig_snuff.ogg
+            params:
+              volume: 0
+              variation: null
+              rolloffFactor: 1
+              referenceDistance: 1
+              playOffsetSeconds: 0
+              pitch: 1
+              maxDistance: 15
+              loop: False
+        - !type:DoActsBehavior
+          acts: Destruction
+    - type: Electrified
+      nextShock: -64.0722984
+  - uid: 15
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 1.5,4.5
+    - type: Destructible
+      thresholds:
+      - triggersOnce: False
+        triggered: False
+        trigger: !type:DamageTrigger
+          damage: 120
+        behaviors:
+        - !type:DoActsBehavior
+          acts: Destruction
+      - triggersOnce: False
+        triggered: False
+        trigger: !type:DamageTrigger
+          damage: 60
+        behaviors:
+        - !type:SpawnEntitiesBehavior
+          spawnInContainer: False
+          spawn:
+            CableApcStack1:
+              min: 1
+              max: 1
+          offset: 0.5
+          transferForensics: False
+        - !type:PlaySoundBehavior
+          sound: !type:SoundPathSpecifier
+            path: /Audio/Effects/cig_snuff.ogg
+            params:
+              volume: 0
+              variation: null
+              rolloffFactor: 1
+              referenceDistance: 1
+              playOffsetSeconds: 0
+              pitch: 1
+              maxDistance: 15
+              loop: False
+        - !type:DoActsBehavior
+          acts: Destruction
+    - type: Electrified
+      nextShock: -57.6438839
+  - uid: 16
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 1.5,5.5
+    - type: Destructible
+      thresholds:
+      - triggersOnce: False
+        triggered: False
+        trigger: !type:DamageTrigger
+          damage: 120
+        behaviors:
+        - !type:DoActsBehavior
+          acts: Destruction
+      - triggersOnce: False
+        triggered: False
+        trigger: !type:DamageTrigger
+          damage: 60
+        behaviors:
+        - !type:SpawnEntitiesBehavior
+          spawnInContainer: False
+          spawn:
+            CableApcStack1:
+              min: 1
+              max: 1
+          offset: 0.5
+          transferForensics: False
+        - !type:PlaySoundBehavior
+          sound: !type:SoundPathSpecifier
+            path: /Audio/Effects/cig_snuff.ogg
+            params:
+              volume: 0
+              variation: null
+              rolloffFactor: 1
+              referenceDistance: 1
+              playOffsetSeconds: 0
+              pitch: 1
+              maxDistance: 15
+              loop: False
+        - !type:DoActsBehavior
+          acts: Destruction
+    - type: Electrified
+      nextShock: -58.086816
+  - uid: 17
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 1.5,6.5
+    - type: Destructible
+      thresholds:
+      - triggersOnce: False
+        triggered: False
+        trigger: !type:DamageTrigger
+          damage: 120
+        behaviors:
+        - !type:DoActsBehavior
+          acts: Destruction
+      - triggersOnce: False
+        triggered: False
+        trigger: !type:DamageTrigger
+          damage: 60
+        behaviors:
+        - !type:SpawnEntitiesBehavior
+          spawnInContainer: False
+          spawn:
+            CableApcStack1:
+              min: 1
+              max: 1
+          offset: 0.5
+          transferForensics: False
+        - !type:PlaySoundBehavior
+          sound: !type:SoundPathSpecifier
+            path: /Audio/Effects/cig_snuff.ogg
+            params:
+              volume: 0
+              variation: null
+              rolloffFactor: 1
+              referenceDistance: 1
+              playOffsetSeconds: 0
+              pitch: 1
+              maxDistance: 15
+              loop: False
+        - !type:DoActsBehavior
+          acts: Destruction
+    - type: Electrified
+      nextShock: -58.5343156
+  - uid: 18
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 1.5,3.5
+    - type: Destructible
+      thresholds:
+      - triggersOnce: False
+        triggered: False
+        trigger: !type:DamageTrigger
+          damage: 120
+        behaviors:
+        - !type:DoActsBehavior
+          acts: Destruction
+      - triggersOnce: False
+        triggered: False
+        trigger: !type:DamageTrigger
+          damage: 60
+        behaviors:
+        - !type:SpawnEntitiesBehavior
+          spawnInContainer: False
+          spawn:
+            CableApcStack1:
+              min: 1
+              max: 1
+          offset: 0.5
+          transferForensics: False
+        - !type:PlaySoundBehavior
+          sound: !type:SoundPathSpecifier
+            path: /Audio/Effects/cig_snuff.ogg
+            params:
+              volume: 0
+              variation: null
+              rolloffFactor: 1
+              referenceDistance: 1
+              playOffsetSeconds: 0
+              pitch: 1
+              maxDistance: 15
+              loop: False
+        - !type:DoActsBehavior
+          acts: Destruction
+    - type: Electrified
+      nextShock: -56.330228
+  - uid: 19
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 2.5,3.5
+    - type: Destructible
+      thresholds:
+      - triggersOnce: False
+        triggered: False
+        trigger: !type:DamageTrigger
+          damage: 120
+        behaviors:
+        - !type:DoActsBehavior
+          acts: Destruction
+      - triggersOnce: False
+        triggered: False
+        trigger: !type:DamageTrigger
+          damage: 60
+        behaviors:
+        - !type:SpawnEntitiesBehavior
+          spawnInContainer: False
+          spawn:
+            CableApcStack1:
+              min: 1
+              max: 1
+          offset: 0.5
+          transferForensics: False
+        - !type:PlaySoundBehavior
+          sound: !type:SoundPathSpecifier
+            path: /Audio/Effects/cig_snuff.ogg
+            params:
+              volume: 0
+              variation: null
+              rolloffFactor: 1
+              referenceDistance: 1
+              playOffsetSeconds: 0
+              pitch: 1
+              maxDistance: 15
+              loop: False
+        - !type:DoActsBehavior
+          acts: Destruction
+    - type: Electrified
+      nextShock: -55.7606329
+- proto: CableApcStack1
+  entities:
+  - uid: 22877
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22876
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: Stack
+      count: 5
+    - type: SolutionContainerManager
+      containers:
+      - lvcable
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+    - type: ContainerContainer
+      containers:
+        solution@lvcable: !type:ContainerSlot
+          ent: 22878
+  - uid: 22903
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22902
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: Stack
+      count: 5
+    - type: SolutionContainerManager
+      containers:
+      - lvcable
+    - type: EmitSoundOnCollide
+      nextSound: -207355.2570778
+    - type: Physics
+      canCollide: False
+    - type: ContainerContainer
+      containers:
+        solution@lvcable: !type:ContainerSlot
+          ent: 22904
+- proto: CableHV
+  entities:
+  - uid: 20
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 3.5,4.5
+    - type: Destructible
+      thresholds:
+      - triggersOnce: False
+        triggered: False
+        trigger: !type:DamageTrigger
+          damage: 120
+        behaviors:
+        - !type:DoActsBehavior
+          acts: Destruction
+      - triggersOnce: False
+        triggered: False
+        trigger: !type:DamageTrigger
+          damage: 60
+        behaviors:
+        - !type:SpawnEntitiesBehavior
+          spawnInContainer: False
+          spawn:
+            CableHVStack1:
+              min: 1
+              max: 1
+          offset: 0.5
+          transferForensics: False
+        - !type:PlaySoundBehavior
+          sound: !type:SoundPathSpecifier
+            path: /Audio/Effects/cig_snuff.ogg
+            params:
+              volume: 0
+              variation: null
+              rolloffFactor: 1
+              referenceDistance: 1
+              playOffsetSeconds: 0
+              pitch: 1
+              maxDistance: 15
+              loop: False
+        - !type:DoActsBehavior
+          acts: Destruction
+    - type: Electrified
+      nextShock: -27.5139942
+  - uid: 22955
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 5.5,2.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 22956
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 4.5,2.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 22957
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 3.5,2.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 22958
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 3.5,3.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 22960
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 3.5,5.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 22961
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 3.5,6.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 22962
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 3.5,7.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 22963
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 3.5,8.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 22964
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 3.5,9.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 22965
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 4.5,4.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 22966
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 5.5,4.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 22967
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 6.5,4.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+- proto: CableHVStack1
+  entities:
+  - uid: 22840
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22839
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: Stack
+      count: 20
+    - type: SolutionContainerManager
+      containers:
+      - hvcable
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+    - type: ContainerContainer
+      containers:
+        solution@hvcable: !type:ContainerSlot
+          ent: 22841
+  - uid: 22855
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22852
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: Stack
+      count: 5
+    - type: SolutionContainerManager
+      containers:
+      - hvcable
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+    - type: ContainerContainer
+      containers:
+        solution@hvcable: !type:ContainerSlot
+          ent: 22856
+  - uid: 22881
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22876
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: Stack
+      count: 5
+    - type: SolutionContainerManager
+      containers:
+      - hvcable
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+    - type: ContainerContainer
+      containers:
+        solution@hvcable: !type:ContainerSlot
+          ent: 22882
+  - uid: 22907
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22902
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: Stack
+      count: 5
+    - type: SolutionContainerManager
+      containers:
+      - hvcable
+    - type: EmitSoundOnCollide
+      nextSound: -207355.2570778
+    - type: Physics
+      canCollide: False
+    - type: ContainerContainer
+      containers:
+        solution@hvcable: !type:ContainerSlot
+          ent: 22908
+- proto: CableMV
+  entities:
+  - uid: 22968
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 5.5,2.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 22969
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 5.5,3.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 22970
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 6.5,3.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 22971
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 6.5,4.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+- proto: CableMVStack1
+  entities:
+  - uid: 22879
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22876
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: Stack
+      count: 5
+    - type: SolutionContainerManager
+      containers:
+      - mvcable
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+    - type: ContainerContainer
+      containers:
+        solution@mvcable: !type:ContainerSlot
+          ent: 22880
+  - uid: 22905
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22902
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: Stack
+      count: 5
+    - type: SolutionContainerManager
+      containers:
+      - mvcable
+    - type: EmitSoundOnCollide
+      nextSound: -207355.2570778
+    - type: Physics
+      canCollide: False
+    - type: ContainerContainer
+      containers:
+        solution@mvcable: !type:ContainerSlot
+          ent: 22906
+- proto: CableTerminal
+  entities:
+  - uid: 22972
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 3.5,3.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+- proto: CargoPallet
+  entities:
+  - uid: 22973
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 1.5,6.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 22974
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 1.5,7.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 22975
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 1.5,9.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 22976
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 2.5,6.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 22977
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 2.5,7.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 22978
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 2.5,8.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 22979
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 2.5,9.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 22980
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 3.5,6.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 22981
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 3.5,7.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 22982
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 3.5,8.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 22983
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 3.5,9.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 22984
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 1.5,8.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 22985
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 4.5,6.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 22986
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 4.5,8.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 22987
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 4.5,9.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 22988
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 4.5,7.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 22989
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 5.5,7.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 22990
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 5.5,9.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 22991
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 5.5,8.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 22992
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 5.5,6.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+- proto: Catwalk
+  entities:
+  - uid: 22993
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 3.141592653589793 rad
+      pos: 5.5,4.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 22994
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 3.141592653589793 rad
+      pos: 4.5,4.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 22995
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 3.141592653589793 rad
+      pos: 4.5,3.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 22996
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 3.141592653589793 rad
+      pos: 3.5,3.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 22997
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 3.141592653589793 rad
+      pos: 2.5,3.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 22998
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 3.141592653589793 rad
+      pos: 1.5,3.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 22999
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 3.141592653589793 rad
+      pos: 1.5,4.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 23000
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 3.141592653589793 rad
+      pos: 5.5,3.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+- proto: ChairPilotSeat
+  entities:
+  - uid: 23001
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 3.141592653589793 rad
+      pos: 3.5,3.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: Forensics
+      residues: []
+      fingerprints: []
+      fibers: []
+      dNAs: []
+- proto: ComputerShuttle
+  entities:
+  - uid: 23002
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 3.5,4.5
+    - type: AccessReader
+      accessLog:
+      - accessTime: 2026-12-07T18:30:26.9765803-05:00
+        accessor: Unknown
+    - type: PointLight
+      enabled: True
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: ContainerContainer
+      containers:
+        board: !type:Container
+          ents:
+          - 23003
+          showEnts: False
+          occludes: True
+        disk_slot: !type:ContainerSlot
+          ent: null
+          showEnts: False
+          occludes: True
+    - type: Wires
+      wireSeed: 386427282
+    - type: Forensics
+      residues: []
+      fingerprints: []
+      fibers: []
+      dNAs: []
+- proto: ConveyorBelt
+  entities:
+  - uid: 23004
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 1.5707963267948966 rad
+      pos: 6.5,5.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 082E-4061
+    - type: DeviceLinkSink
+      invokeCounter: 1
+  - uid: 23005
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: -4.71238898038469 rad
+      pos: 5.5,5.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 76E7-64E2
+    - type: DeviceLinkSink
+      invokeCounter: 1
+  - uid: 23006
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: -4.71238898038469 rad
+      pos: 4.5,5.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 0EA8-18BB
+    - type: DeviceLinkSink
+      invokeCounter: 1
+  - uid: 23007
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: -4.71238898038469 rad
+      pos: 1.5,5.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 35F2-3A28
+    - type: DeviceLinkSink
+      invokeCounter: 1
+  - uid: 23008
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: -4.71238898038469 rad
+      pos: 2.5,5.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 0DBA-8153
+    - type: DeviceLinkSink
+      invokeCounter: 1
+  - uid: 23009
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 1.5707963267948966 rad
+      pos: 0.5,5.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 53D5-729C
+    - type: DeviceLinkSink
+      invokeCounter: 1
+  - uid: 23010
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: -4.71238898038469 rad
+      pos: 3.5,5.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 334D-2FBD
+    - type: DeviceLinkSink
+      invokeCounter: 1
+- proto: DoorElectronics
+  entities:
+  - uid: 22918
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22917
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+  - uid: 22920
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22919
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+  - uid: 22922
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22921
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+  - uid: 22924
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22923
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+  - uid: 22931
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22930
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+  - uid: 22933
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22932
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+- proto: FirelockEdge
+  entities:
+  - uid: 23011
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 1.5707963267948966 rad
+      pos: 5.5,6.5
+    - type: Firelock
+      powered: True
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: ContainerContainer
+      containers:
+        board: !type:Container
+          ents:
+          - 23012
+          showEnts: False
+          occludes: True
+    - type: DeviceNetwork
+      receiveFrequency: 1621
+      address: 79FB-A3C7
+    - type: AccessReader
+      accessNames:
+      - Engineering
+  - uid: 23013
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 1.5707963267948966 rad
+      pos: 5.5,4.5
+    - type: Firelock
+      powered: True
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: ContainerContainer
+      containers:
+        board: !type:Container
+          ents:
+          - 23014
+          showEnts: False
+          occludes: True
+    - type: DeviceNetwork
+      receiveFrequency: 1621
+      address: 22F8-170A
+    - type: AccessReader
+      accessNames:
+      - Engineering
+  - uid: 23015
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: -1.5707963267948966 rad
+      pos: 1.5,6.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: ContainerContainer
+      containers:
+        board: !type:Container
+          ents:
+          - 23016
+          showEnts: False
+          occludes: True
+    - type: DeviceNetwork
+      receiveFrequency: 1621
+      address: 153F-920B
+    - type: Firelock
+      pressure: True
+      powered: True
+      emergencyCloseCooldown: 26625.1733768
+    - type: AccessReader
+      accessNames:
+      - Engineering
+    - type: PointLight
+      enabled: True
+    - type: Forensics
+      residues: []
+      fingerprints: []
+      fibers: []
+      dNAs: []
+  - uid: 23017
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: -1.5707963267948966 rad
+      pos: 1.5,4.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: ContainerContainer
+      containers:
+        board: !type:Container
+          ents:
+          - 23018
+          showEnts: False
+          occludes: True
+    - type: DeviceNetwork
+      receiveFrequency: 1621
+      address: 1AE7-7483
+    - type: Firelock
+      pressure: True
+      powered: True
+      emergencyCloseCooldown: 26542.8734591
+    - type: AccessReader
+      accessNames:
+      - Engineering
+    - type: PointLight
+      enabled: True
+    - type: Forensics
+      residues: []
+      fingerprints: []
+      fibers: []
+      dNAs: []
+- proto: FirelockElectronics
+  entities:
+  - uid: 23012
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 23011
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+  - uid: 23014
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 23013
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+  - uid: 23016
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 23015
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+  - uid: 23018
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 23017
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+- proto: GasPassiveVent
+  entities:
+  - uid: 23019
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 3.141592653589793 rad
+      pos: 3.5,0.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeLayers
+      pipeLayer: Secondary
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: EmitSoundOnCollide
+      nextSound: -207355.2570778
+    - type: Forensics
+      residues: []
+      fingerprints: []
+      fibers: []
+      dNAs: []
+    - type: PipeNetGasSnapshot
+      nodeAir:
+        pipe:
+          temperature: 235.05815
+          volume: 1200
+          moles:
+            CarbonDioxide: 3.820637E-07
+- proto: GasPipeBendAlt1
+  entities:
+  - uid: 23020
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 3.5,3.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: MeleeWeapon
+      nextAttack: -207355.2570778
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: EmitSoundOnCollide
+      nextSound: -207355.2570778
+    - type: Forensics
+      residues: []
+      fingerprints: []
+      fibers: []
+      dNAs: []
+- proto: GasPipeStraight
+  entities:
+  - uid: 23021
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 1.5707963267948966 rad
+      pos: 4.5,4.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: MeleeWeapon
+      nextAttack: -207355.2570778
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: EmitSoundOnCollide
+      nextSound: -207355.2570778
+    - type: Forensics
+      residues: []
+      fingerprints: []
+      fibers: []
+      dNAs: []
+  - uid: 23022
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 3.141592653589793 rad
+      pos: 3.5,5.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: MeleeWeapon
+      nextAttack: -207355.2570778
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: EmitSoundOnCollide
+      nextSound: -207355.2570778
+    - type: Forensics
+      residues: []
+      fingerprints: []
+      fibers: []
+      dNAs: []
+  - uid: 23023
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 3.141592653589793 rad
+      pos: 3.5,6.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: MeleeWeapon
+      nextAttack: -207355.2570778
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: EmitSoundOnCollide
+      nextSound: -207355.2570778
+    - type: Forensics
+      residues: []
+      fingerprints: []
+      fibers: []
+      dNAs: []
+  - uid: 23024
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 3.141592653589793 rad
+      pos: 3.5,7.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: MeleeWeapon
+      nextAttack: -207355.2570778
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: EmitSoundOnCollide
+      nextSound: -207355.2570778
+    - type: Forensics
+      residues: []
+      fingerprints: []
+      fibers: []
+      dNAs: []
+  - uid: 23025
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 3.141592653589793 rad
+      pos: 3.5,8.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: MeleeWeapon
+      nextAttack: -207355.2570778
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: EmitSoundOnCollide
+      nextSound: -207355.2570778
+    - type: Forensics
+      residues: []
+      fingerprints: []
+      fibers: []
+      dNAs: []
+- proto: GasPipeStraightAlt1
+  entities:
+  - uid: 23026
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 3.141592653589793 rad
+      pos: 3.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: MeleeWeapon
+      nextAttack: -207355.2570778
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: EmitSoundOnCollide
+      nextSound: -207355.2570778
+    - type: Forensics
+      residues: []
+      fingerprints: []
+      fibers: []
+      dNAs: []
+  - uid: 23027
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 3.141592653589793 rad
+      pos: 3.5,2.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: MeleeWeapon
+      nextAttack: -207355.2570778
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: EmitSoundOnCollide
+      nextSound: -207355.2570778
+    - type: Forensics
+      residues: []
+      fingerprints: []
+      fibers: []
+      dNAs: []
+  - uid: 23028
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 1.5707963267948966 rad
+      pos: 2.5,3.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: MeleeWeapon
+      nextAttack: -207355.2570778
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: EmitSoundOnCollide
+      nextSound: -207355.2570778
+    - type: Forensics
+      residues: []
+      fingerprints: []
+      fibers: []
+      dNAs: []
+- proto: GasPipeTJunction
+  entities:
+  - uid: 23029
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 5.5,4.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: MeleeWeapon
+      nextAttack: -207355.2570778
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: EmitSoundOnCollide
+      nextSound: -207355.2570778
+    - type: Forensics
+      residues: []
+      fingerprints: []
+      fibers: []
+      dNAs: []
+  - uid: 23030
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 3.141592653589793 rad
+      pos: 3.5,4.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: MeleeWeapon
+      nextAttack: -207355.2570778
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: EmitSoundOnCollide
+      nextSound: -207355.2570778
+    - type: Forensics
+      residues: []
+      fingerprints: []
+      fibers: []
+      dNAs: []
+- proto: GasPort
+  entities:
+  - uid: 23031
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 1.5707963267948966 rad
+      pos: 2.5,4.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: EmitSoundOnCollide
+      nextSound: -207355.2570778
+    - type: Forensics
+      residues: []
+      fingerprints: []
+      fibers: []
+      dNAs: []
+- proto: GasVentPump
+  entities:
+  - uid: 23032
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 3.141592653589793 rad
+      pos: 5.5,3.5
+    - type: GasVentPump
+      manualLockoutReenabledAt: -412.8222863
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: DeviceNetwork
+      transmitFrequency: 1621
+      receiveFrequency: 1621
+      deviceLists:
+      - 22914
+      address: VNT-2609-FE76
+    - type: AtmosPipeColor
+      color: '#0055CCFF'
+    - type: EmitSoundOnCollide
+      nextSound: -207355.2570778
+    - type: AtmosMonitor
+      temperatureThreshold:
+        upperBound:
+          threshold: 393.15
+          enabled: True
+        lowerBound:
+          threshold: 193.15
+          enabled: True
+        upperWarnAround:
+          threshold: 0.8
+          enabled: True
+        lowerWarnAround:
+          threshold: 1.1
+          enabled: True
+        ignore: False
+      registeredDevices:
+      - AIR-71C2-67BE
+      - AIR-3963-303D
+      pressureThreshold:
+        upperBound:
+          threshold: 550
+          enabled: True
+        lowerBound:
+          threshold: 85
+          enabled: True
+        upperWarnAround:
+          threshold: 0.7
+          enabled: True
+        lowerWarnAround:
+          threshold: 1.05
+          enabled: True
+        ignore: False
+      gasThresholds:
+        Oxygen:
+          upperBound:
+            threshold: 0.3
+            enabled: True
+          lowerBound:
+            threshold: 0.1
+            enabled: True
+          upperWarnAround:
+            threshold: 0.8
+            enabled: True
+          lowerWarnAround:
+            threshold: 1.5
+            enabled: True
+          ignore: False
+        Nitrogen:
+          upperBound:
+            threshold: 0
+            enabled: False
+          lowerBound:
+            threshold: 0.1
+            enabled: True
+          upperWarnAround:
+            threshold: 0
+            enabled: False
+          lowerWarnAround:
+            threshold: 1.5
+            enabled: True
+          ignore: False
+        CarbonDioxide:
+          upperBound:
+            threshold: 0.006
+            enabled: True
+          lowerBound:
+            threshold: 0
+            enabled: False
+          upperWarnAround:
+            threshold: 0.5
+            enabled: True
+          lowerWarnAround:
+            threshold: 0
+            enabled: False
+          ignore: False
+        Plasma:
+          upperBound:
+            threshold: 0.005
+            enabled: True
+          lowerBound:
+            threshold: 0
+            enabled: False
+          upperWarnAround:
+            threshold: 0.5
+            enabled: True
+          lowerWarnAround:
+            threshold: 0
+            enabled: False
+          ignore: False
+        Tritium:
+          upperBound:
+            threshold: 0.004
+            enabled: True
+          lowerBound:
+            threshold: 0
+            enabled: False
+          upperWarnAround:
+            threshold: 0.5
+            enabled: True
+          lowerWarnAround:
+            threshold: 0
+            enabled: False
+          ignore: False
+        WaterVapor:
+          upperBound:
+            threshold: 1.5
+            enabled: True
+          lowerBound:
+            threshold: 0
+            enabled: False
+          upperWarnAround:
+            threshold: 0.5
+            enabled: True
+          lowerWarnAround:
+            threshold: 0
+            enabled: False
+          ignore: False
+        Ammonia:
+          upperBound:
+            threshold: 0.05
+            enabled: True
+          lowerBound:
+            threshold: 0
+            enabled: False
+          upperWarnAround:
+            threshold: 0.5
+            enabled: True
+          lowerWarnAround:
+            threshold: 0
+            enabled: False
+          ignore: False
+        NitrousOxide:
+          upperBound:
+            threshold: 0.01
+            enabled: True
+          lowerBound:
+            threshold: 0
+            enabled: False
+          upperWarnAround:
+            threshold: 0.5
+            enabled: True
+          lowerWarnAround:
+            threshold: 0
+            enabled: False
+          ignore: False
+        Frezon:
+          upperBound:
+            threshold: 0.0001
+            enabled: True
+          lowerBound:
+            threshold: 0
+            enabled: False
+          upperWarnAround:
+            threshold: 0
+            enabled: False
+          lowerWarnAround:
+            threshold: 0
+            enabled: False
+          ignore: False
+    - type: Forensics
+      residues: []
+      fingerprints: []
+      fibers: []
+      dNAs: []
+- proto: GasVentScrubber
+  entities:
+  - uid: 23033
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 1.5707963267948966 rad
+      pos: 1.5,3.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: DeviceNetwork
+      transmitFrequency: 1621
+      receiveFrequency: 1621
+      deviceLists:
+      - 22914
+      address: SCR-22E2-7465
+    - type: AtmosPipeLayers
+      pipeLayer: Secondary
+    - type: AtmosPipeColor
+      color: '#990000FF'
+    - type: EmitSoundOnCollide
+      nextSound: -207355.2570778
+    - type: AtmosMonitor
+      temperatureThreshold:
+        upperBound:
+          threshold: 393.15
+          enabled: True
+        lowerBound:
+          threshold: 193.15
+          enabled: True
+        upperWarnAround:
+          threshold: 0.8
+          enabled: True
+        lowerWarnAround:
+          threshold: 1.1
+          enabled: True
+        ignore: False
+      registeredDevices:
+      - AIR-71C2-67BE
+      - AIR-3963-303D
+      pressureThreshold:
+        upperBound:
+          threshold: 550
+          enabled: True
+        lowerBound:
+          threshold: 85
+          enabled: True
+        upperWarnAround:
+          threshold: 0.7
+          enabled: True
+        lowerWarnAround:
+          threshold: 1.05
+          enabled: True
+        ignore: False
+      gasThresholds:
+        Oxygen:
+          upperBound:
+            threshold: 0.3
+            enabled: True
+          lowerBound:
+            threshold: 0.1
+            enabled: True
+          upperWarnAround:
+            threshold: 0.8
+            enabled: True
+          lowerWarnAround:
+            threshold: 1.5
+            enabled: True
+          ignore: False
+        Nitrogen:
+          upperBound:
+            threshold: 0
+            enabled: False
+          lowerBound:
+            threshold: 0.1
+            enabled: True
+          upperWarnAround:
+            threshold: 0
+            enabled: False
+          lowerWarnAround:
+            threshold: 1.5
+            enabled: True
+          ignore: False
+        CarbonDioxide:
+          upperBound:
+            threshold: 0.006
+            enabled: True
+          lowerBound:
+            threshold: 0
+            enabled: False
+          upperWarnAround:
+            threshold: 0.5
+            enabled: True
+          lowerWarnAround:
+            threshold: 0
+            enabled: False
+          ignore: False
+        Plasma:
+          upperBound:
+            threshold: 0.005
+            enabled: True
+          lowerBound:
+            threshold: 0
+            enabled: False
+          upperWarnAround:
+            threshold: 0.5
+            enabled: True
+          lowerWarnAround:
+            threshold: 0
+            enabled: False
+          ignore: False
+        Tritium:
+          upperBound:
+            threshold: 0.004
+            enabled: True
+          lowerBound:
+            threshold: 0
+            enabled: False
+          upperWarnAround:
+            threshold: 0.5
+            enabled: True
+          lowerWarnAround:
+            threshold: 0
+            enabled: False
+          ignore: False
+        WaterVapor:
+          upperBound:
+            threshold: 1.5
+            enabled: True
+          lowerBound:
+            threshold: 0
+            enabled: False
+          upperWarnAround:
+            threshold: 0.5
+            enabled: True
+          lowerWarnAround:
+            threshold: 0
+            enabled: False
+          ignore: False
+        Ammonia:
+          upperBound:
+            threshold: 0.05
+            enabled: True
+          lowerBound:
+            threshold: 0
+            enabled: False
+          upperWarnAround:
+            threshold: 0.5
+            enabled: True
+          lowerWarnAround:
+            threshold: 0
+            enabled: False
+          ignore: False
+        NitrousOxide:
+          upperBound:
+            threshold: 0.01
+            enabled: True
+          lowerBound:
+            threshold: 0
+            enabled: False
+          upperWarnAround:
+            threshold: 0.5
+            enabled: True
+          lowerWarnAround:
+            threshold: 0
+            enabled: False
+          ignore: False
+        Frezon:
+          upperBound:
+            threshold: 0.0001
+            enabled: True
+          lowerBound:
+            threshold: 0
+            enabled: False
+          upperWarnAround:
+            threshold: 0
+            enabled: False
+          lowerWarnAround:
+            threshold: 0
+            enabled: False
+          ignore: False
+    - type: Forensics
+      residues: []
+      fingerprints: []
+      fibers: []
+      dNAs: []
+- proto: GravityGeneratorMini
+  entities:
+  - uid: 22852
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 2.5,2.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: PointLight
+      radius: 1.1624191
+    - type: PowerCharge
+      charge: 0.23566802
+    - type: ContainerContainer
+      containers:
+        machine_board: !type:Container
+          ents:
+          - 22860
+          showEnts: False
+          occludes: True
+        machine_parts: !type:Container
+          ents:
+          - 22859
+          - 22853
+          - 22855
+          - 22857
+          showEnts: False
+          occludes: True
+- proto: Gyroscope
+  entities:
+  - uid: 22819
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: -1.5707963267948966 rad
+      pos: 4.5,2.5
+    - type: ApcPowerReceiver
+      powerDisabled: True
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 0570-C63A
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: Thruster
+      nextFire: 1.9333697
+      enabled: False
+    - type: ContainerContainer
+      containers:
+        machine_board: !type:Container
+          ents:
+          - 22822
+          showEnts: False
+          occludes: True
+        machine_parts: !type:Container
+          ents:
+          - 22823
+          - 22820
+          showEnts: False
+          occludes: True
+    - type: Forensics
+      residues: []
+      fingerprints: []
+      fibers: []
+      dNAs: []
+- proto: GyroscopeMachineCircuitboard
+  entities:
+  - uid: 22822
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22819
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+- proto: HolofanProjector
+  entities:
+  - uid: 22888
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22887
+    - type: UseDelay
+      delays:
+        default:
+          startTime: 12.549567
+          length: 1
+          endTime: 13.549567
+    - type: ContainerContainer
+      containers:
+        cell_slot: !type:ContainerSlot
+          ent: 22889
+          showEnts: False
+          occludes: True
+    - type: EmitSoundOnCollide
+      nextSound: -207355.2570778
+    - type: Physics
+      canCollide: False
+- proto: InflatableDoorStack
+  entities:
+  - uid: 22895
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22894
+    - type: EmitSoundOnCollide
+      nextSound: -207355.2570778
+    - type: Physics
+      canCollide: False
+  - uid: 22896
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22894
+    - type: EmitSoundOnCollide
+      nextSound: -207355.2570778
+    - type: Physics
+      canCollide: False
+- proto: InflatableWallStack
+  entities:
+  - uid: 22897
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22894
+    - type: EmitSoundOnCollide
+      nextSound: -207355.2570778
+    - type: Physics
+      canCollide: False
+  - uid: 22898
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22894
+    - type: EmitSoundOnCollide
+      nextSound: -207355.2570778
+    - type: Physics
+      canCollide: False
+- proto: LightTube
+  entities:
+  - uid: 23035
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 23034
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+  - uid: 23037
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 23036
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+- proto: LockerWallEvacRepairFilled
+  entities:
+  - uid: 22887
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 3.141592653589793 rad
+      pos: 4.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: AccessReader
+      accessNames:
+      - Engineering
+    - type: EntityStorage
+      air:
+        temperature: 293.14694
+        volume: 200
+        moles:
+          Oxygen: 1.7043513
+          Nitrogen: 6.4116635
+        immutable: False
+    - type: ContainerContainer
+      containers:
+        entity_storage: !type:Container
+          ents:
+          - 22894
+          - 22888
+          - 22899
+          - 22900
+          - 22901
+          - 22891
+          - 22892
+          - 22893
+          showEnts: False
+          occludes: True
+- proto: MCTNMachineCircuitboard
+  entities:
+  - uid: 22885
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22876
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+  - uid: 22912
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22902
+    - type: EmitSoundOnCollide
+      nextSound: -207355.2570778
+    - type: Physics
+      canCollide: False
+- proto: MCTNodeMachine
+  entities:
+  - uid: 22876
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 3.5,9.5
+    - type: Damageable
+      radiationDamageTypes:
+      - Radiation
+      painDamageGroups:
+      - Brute
+      - Burn
+      healthIcons:
+        Alive: HealthIconFine
+        Critical: HealthIconCritical
+        Dead: HealthIconDead
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: Physics
+      canCollide: False
+    - type: ContainerContainer
+      containers:
+        machine_board: !type:Container
+          ents:
+          - 22885
+          showEnts: False
+          occludes: True
+        machine_parts: !type:Container
+          ents:
+          - 22877
+          - 22879
+          - 22881
+          - 22886
+          - 22883
+          showEnts: False
+          occludes: True
+    - type: Forensics
+      residues: []
+      fingerprints: []
+      fibers: []
+      dNAs: []
+    - type: PipeNetGasSnapshot
+      nodeAir:
+        pipe2:
+          temperature: 293.15
+          volume: 200
+          moles: {}
+        pipe3:
+          temperature: 293.15
+          volume: 200
+          moles: {}
+  - uid: 22902
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 6.5,4.5
+    - type: AccessReader
+      accessLog:
+      - accessTime: 2026-12-07T18:28:10.2433721-05:00
+        accessor: Unknown
+    - type: Damageable
+      radiationDamageTypes:
+      - Radiation
+      painDamageGroups:
+      - Brute
+      - Burn
+      healthIcons:
+        Alive: HealthIconFine
+        Critical: HealthIconCritical
+        Dead: HealthIconDead
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: Physics
+      canCollide: False
+    - type: ContainerContainer
+      containers:
+        machine_board: !type:Container
+          ents:
+          - 22912
+          showEnts: False
+          occludes: True
+        machine_parts: !type:Container
+          ents:
+          - 22903
+          - 22905
+          - 22907
+          - 22913
+          - 22909
+          showEnts: False
+          occludes: True
+    - type: Forensics
+      residues: []
+      fingerprints: []
+      fibers: []
+      dNAs: []
+    - type: PipeNetGasSnapshot
+      nodeAir:
+        pipe2:
+          temperature: 293.15
+          volume: 200
+          moles: {}
+        pipe1:
+          temperature: 292.71146
+          volume: 2201
+          moles:
+            Oxygen: 62.72761
+            Nitrogen: 222.31264
+        pipe3:
+          temperature: 293.15
+          volume: 200
+          moles: {}
+- proto: MetalFoamGrenade
+  entities:
+  - uid: 22899
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22887
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: TimerTrigger
+      nextTrigger: -207355.2570778
+      nextBeep: -207355.2570778
+    - type: EmitSoundOnCollide
+      nextSound: -207355.2570778
+    - type: Physics
+      canCollide: False
+  - uid: 22900
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22887
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: TimerTrigger
+      nextTrigger: -207355.2570778
+      nextBeep: -207355.2570778
+    - type: EmitSoundOnCollide
+      nextSound: -207355.2570778
+    - type: Physics
+      canCollide: False
+  - uid: 22901
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22887
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: TimerTrigger
+      nextTrigger: -207355.2570778
+      nextBeep: -207355.2570778
+    - type: EmitSoundOnCollide
+      nextSound: -207355.2570778
+    - type: Physics
+      canCollide: False
+- proto: MicroManipulatorStockPart
+  entities:
+  - uid: 22802
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22799
+    - type: Stack
+      count: 4
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+  - uid: 22807
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22804
+    - type: Stack
+      count: 4
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+  - uid: 22812
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22809
+    - type: Stack
+      count: 4
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+  - uid: 22817
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22814
+    - type: Stack
+      count: 4
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+  - uid: 22823
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22819
+    - type: Stack
+      count: 3
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+  - uid: 22827
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22824
+    - type: Stack
+      count: 4
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+  - uid: 22832
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22829
+    - type: Stack
+      count: 4
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+  - uid: 22837
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22834
+    - type: Stack
+      count: 4
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+  - uid: 22850
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22839
+    - type: Stack
+      count: 2
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+  - uid: 22859
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22852
+    - type: Stack
+      count: 7
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+  - uid: 22864
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22861
+    - type: Stack
+      count: 4
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+  - uid: 22869
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22866
+    - type: Stack
+      count: 4
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+  - uid: 22874
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22871
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+  - uid: 22886
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22876
+    - type: Stack
+      count: 2
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+  - uid: 22913
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22902
+    - type: Stack
+      count: 2
+    - type: EmitSoundOnCollide
+      nextSound: -207355.2570778
+    - type: Physics
+      canCollide: False
+- proto: MiniGravityGeneratorCircuitboard
+  entities:
+  - uid: 22860
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22852
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+- proto: Multitool
+  entities:
+  - uid: 23038
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 1.5707963267948966 rad
+      pos: 5.286789,8.27021
+    - type: NetworkConfigurator
+      lastUseAttempt: -328180.0362529
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      linearDamping: 0
+      canCollide: False
+      angularDamping: 0
+    - type: Forensics
+      residues: []
+      fingerprints:
+      - 934906565D143192A701361A984263FF
+      fibers: []
+      dNAs: []
+- proto: PlasticFlapsAirtightClear
+  entities:
+  - uid: 23039
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: -1.5707963267948966 rad
+      pos: 0.5,5.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 23040
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: -1.5707963267948966 rad
+      pos: 6.5,5.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+- proto: PowerCellMedium
+  entities:
+  - uid: 22842
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22839
+    - type: Battery
+      lastUpdate: -328135.6362374
+      lastCharge: 720
+    - type: SolutionContainerManager
+      containers:
+      - battery
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+    - type: ContainerContainer
+      containers:
+        solution@battery: !type:ContainerSlot
+          ent: 22843
+  - uid: 22844
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22839
+    - type: Battery
+      lastUpdate: -328135.6362374
+      lastCharge: 720
+    - type: SolutionContainerManager
+      containers:
+      - battery
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+    - type: ContainerContainer
+      containers:
+        solution@battery: !type:ContainerSlot
+          ent: 22845
+  - uid: 22846
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22839
+    - type: Battery
+      lastUpdate: -328135.6362374
+      lastCharge: 720
+    - type: SolutionContainerManager
+      containers:
+      - battery
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+    - type: ContainerContainer
+      containers:
+        solution@battery: !type:ContainerSlot
+          ent: 22847
+  - uid: 22848
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22839
+    - type: Battery
+      lastUpdate: -328135.6362374
+      lastCharge: 720
+    - type: SolutionContainerManager
+      containers:
+      - battery
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+    - type: ContainerContainer
+      containers:
+        solution@battery: !type:ContainerSlot
+          ent: 22849
+  - uid: 22889
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22888
+    - type: Battery
+      lastUpdate: -200722.65771
+      lastCharge: 720
+    - type: SolutionContainerManager
+      containers:
+      - battery
+    - type: EmitSoundOnCollide
+      nextSound: -207355.2570778
+    - type: Physics
+      canCollide: False
+    - type: ContainerContainer
+      containers:
+        solution@battery: !type:ContainerSlot
+          ent: 22890
+- proto: PowerCellSmall
+  entities:
+  - uid: 22872
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22871
+    - type: Battery
+      lastUpdate: -328621.8302878
+      lastCharge: 360
+    - type: SolutionContainerManager
+      containers:
+      - battery
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+    - type: ContainerContainer
+      containers:
+        solution@battery: !type:ContainerSlot
+          ent: 22873
+- proto: Poweredlight
+  entities:
+  - uid: 23034
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 3.141592653589793 rad
+      pos: 3.5,2.5
+    - type: SpookyPoweredLight
+      nextGhostBlink: -412.8222863
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: PoweredLight
+      lastThunk: 26750.1399165
+    - type: ContainerContainer
+      containers:
+        light_bulb: !type:ContainerSlot
+          ent: 23035
+          showEnts: False
+          occludes: True
+    - type: ApcPowerReceiver
+      powerLoad: 25
+    - type: DeviceNetwork
+      receiveFrequency: 1173
+      address: 4C7D-FAC2
+  - uid: 23036
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 3.5,9.5
+    - type: SpookyPoweredLight
+      nextGhostBlink: -412.8222863
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: PoweredLight
+      lastThunk: 26750.1399165
+    - type: ContainerContainer
+      containers:
+        light_bulb: !type:ContainerSlot
+          ent: 23037
+          showEnts: False
+          occludes: True
+    - type: ApcPowerReceiver
+      powerLoad: 25
+    - type: DeviceNetwork
+      receiveFrequency: 1173
+      address: 2FE1-9C48
+- proto: SheetGlass1
+  entities:
+  - uid: 22820
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22819
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: Stack
+      count: 2
+    - type: SolutionContainerManager
+      containers:
+      - glass
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+    - type: ContainerContainer
+      containers:
+        solution@glass: !type:ContainerSlot
+          ent: 22821
+- proto: SheetSteel1
+  entities:
+  - uid: 22800
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22799
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: Stack
+      count: 5
+    - type: SolutionContainerManager
+      containers:
+      - steel
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+    - type: ContainerContainer
+      containers:
+        solution@steel: !type:ContainerSlot
+          ent: 22801
+  - uid: 22805
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22804
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: Stack
+      count: 5
+    - type: SolutionContainerManager
+      containers:
+      - steel
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+    - type: ContainerContainer
+      containers:
+        solution@steel: !type:ContainerSlot
+          ent: 22806
+  - uid: 22810
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22809
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: Stack
+      count: 5
+    - type: SolutionContainerManager
+      containers:
+      - steel
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+    - type: ContainerContainer
+      containers:
+        solution@steel: !type:ContainerSlot
+          ent: 22811
+  - uid: 22815
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22814
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: Stack
+      count: 5
+    - type: SolutionContainerManager
+      containers:
+      - steel
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+    - type: ContainerContainer
+      containers:
+        solution@steel: !type:ContainerSlot
+          ent: 22816
+  - uid: 22825
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22824
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: Stack
+      count: 5
+    - type: SolutionContainerManager
+      containers:
+      - steel
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+    - type: ContainerContainer
+      containers:
+        solution@steel: !type:ContainerSlot
+          ent: 22826
+  - uid: 22830
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22829
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: Stack
+      count: 5
+    - type: SolutionContainerManager
+      containers:
+      - steel
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+    - type: ContainerContainer
+      containers:
+        solution@steel: !type:ContainerSlot
+          ent: 22831
+  - uid: 22835
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22834
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: Stack
+      count: 5
+    - type: SolutionContainerManager
+      containers:
+      - steel
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+    - type: ContainerContainer
+      containers:
+        solution@steel: !type:ContainerSlot
+          ent: 22836
+  - uid: 22853
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22852
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: Stack
+      count: 5
+    - type: SolutionContainerManager
+      containers:
+      - steel
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+    - type: ContainerContainer
+      containers:
+        solution@steel: !type:ContainerSlot
+          ent: 22854
+  - uid: 22862
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22861
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: Stack
+      count: 5
+    - type: SolutionContainerManager
+      containers:
+      - steel
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+    - type: ContainerContainer
+      containers:
+        solution@steel: !type:ContainerSlot
+          ent: 22863
+  - uid: 22867
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22866
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: Stack
+      count: 5
+    - type: SolutionContainerManager
+      containers:
+      - steel
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+    - type: ContainerContainer
+      containers:
+        solution@steel: !type:ContainerSlot
+          ent: 22868
+  - uid: 22883
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22876
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: Stack
+      count: 10
+    - type: SolutionContainerManager
+      containers:
+      - steel
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+    - type: ContainerContainer
+      containers:
+        solution@steel: !type:ContainerSlot
+          ent: 22884
+  - uid: 22909
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22902
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: Stack
+      count: 10
+    - type: SolutionContainerManager
+      containers:
+      - steel
+    - type: EmitSoundOnCollide
+      nextSound: -207355.2570778
+    - type: Physics
+      canCollide: False
+    - type: ContainerContainer
+      containers:
+        solution@steel: !type:ContainerSlot
+          ent: 22910
+- proto: SheetUranium1
+  entities:
+  - uid: 22857
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22852
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: Stack
+      count: 2
+    - type: SolutionContainerManager
+      solutions:
+        food:
+          reagents: []
+      containers:
+      - food
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+    - type: ContainerContainer
+      containers:
+        solution@food: !type:ContainerSlot
+          ent: 22858
+- proto: ShuttleConsoleCircuitboard
+  entities:
+  - uid: 23003
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 23002
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+- proto: SignalButton
+  entities:
+  - uid: 23041
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 1.5707963267948966 rad
+      pos: 0.5,7.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: UseDelay
+      delays:
+        default:
+          startTime: 12.549567
+          length: 0.5
+          endTime: 13.049567
+    - type: DeviceNetwork
+      address: 0F2C-5DC0
+    - type: DeviceLinkSource
+      linkedPorts:
+        22930:
+        - - Pressed
+          - Toggle
+    - type: Forensics
+      residues: []
+      fingerprints:
+      - 934906565D143192A701361A984263FF
+      fibers: []
+      dNAs: []
+  - uid: 23042
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: -1.5707963267948966 rad
+      pos: 6.5,7.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: UseDelay
+      delays:
+        default:
+          startTime: 371.1329622
+          length: 0.5
+          endTime: 371.6329622
+    - type: DeviceNetwork
+      address: 4D4D-46C0
+    - type: DeviceLinkSource
+      linkedPorts:
+        22932:
+        - - Pressed
+          - Toggle
+    - type: Forensics
+      residues: []
+      fingerprints:
+      - 934906565D143192A701361A984263FF
+      fibers: []
+      dNAs: []
+- proto: SMESAdvanced
+  entities:
+  - uid: 22839
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 3.5,2.5
+    - type: DeviceLinkSource
+      lastSignals:
+        PowerChargeLevel0: False
+        PowerChargeLevel4: True
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: PowerNetworkBattery
+      supplyRampPosition: 16346.266
+      loadingNetworkDemand: 16346.266
+      currentSupply: 16346.266
+    - type: Battery
+      lastUpdate: -0.0560324
+      lastCharge: 31611620
+    - type: DeviceNetwork
+      transmitFrequency: 1621
+      receiveFrequency: 1621
+      address: SMS-6378-061A
+    - type: ContainerContainer
+      containers:
+        machine_board: !type:Container
+          ents:
+          - 22851
+          showEnts: False
+          occludes: True
+        machine_parts: !type:Container
+          ents:
+          - 22850
+          - 22840
+          - 22842
+          - 22844
+          - 22846
+          - 22848
+          showEnts: False
+          occludes: True
+    - type: Forensics
+      residues: []
+      fingerprints:
+      - 934906565D143192A701361A984263FF
+      fibers: []
+      dNAs: []
+- proto: SMESAdvancedMachineCircuitboard
+  entities:
+  - uid: 22851
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22839
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+- proto: SubstationWallBasic
+  entities:
+  - uid: 22871
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 3.141592653589793 rad
+      pos: 5.5,2.5
+    - type: PowerNetworkBattery
+      loadingNetworkDemand: 16344.977
+      currentSupply: 16344.977
+      currentReceiving: 16346.266
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: Battery
+      lastUpdate: -21.4893443
+      lastCharge: 2000000
+    - type: ContainerContainer
+      containers:
+        board: !type:Container
+          ents:
+          - 22875
+          showEnts: False
+          occludes: True
+        manipulator: !type:Container
+          ents:
+          - 22874
+          showEnts: False
+          occludes: True
+        powercell: !type:Container
+          ents:
+          - 22872
+          showEnts: False
+          occludes: True
+    - type: Forensics
+      residues: []
+      fingerprints: []
+      fibers: []
+      dNAs: []
+- proto: Thruster
+  entities:
+  - uid: 22799
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 3.141592653589793 rad
+      pos: 2.5,0.5
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 646F-ABF4
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: Thruster
+      nextFire: 0.5902968
+    - type: ContainerContainer
+      containers:
+        machine_board: !type:Container
+          ents:
+          - 22803
+          showEnts: False
+          occludes: True
+        machine_parts: !type:Container
+          ents:
+          - 22802
+          - 22800
+          showEnts: False
+          occludes: True
+  - uid: 22804
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 3.141592653589793 rad
+      pos: 3.5,0.5
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 18D7-BF33
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: Thruster
+      nextFire: 0.5902968
+    - type: ContainerContainer
+      containers:
+        machine_board: !type:Container
+          ents:
+          - 22808
+          showEnts: False
+          occludes: True
+        machine_parts: !type:Container
+          ents:
+          - 22807
+          - 22805
+          showEnts: False
+          occludes: True
+  - uid: 22809
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 3.141592653589793 rad
+      pos: 4.5,0.5
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 53F4-5CBE
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: Thruster
+      nextFire: 0.5902968
+    - type: ContainerContainer
+      containers:
+        machine_board: !type:Container
+          ents:
+          - 22813
+          showEnts: False
+          occludes: True
+        machine_parts: !type:Container
+          ents:
+          - 22812
+          - 22810
+          showEnts: False
+          occludes: True
+  - uid: 22814
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: -1.5707963267948966 rad
+      pos: 5.5,0.5
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 1556-4AD4
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: Thruster
+      nextFire: 1.161521
+    - type: ContainerContainer
+      containers:
+        machine_board: !type:Container
+          ents:
+          - 22818
+          showEnts: False
+          occludes: True
+        machine_parts: !type:Container
+          ents:
+          - 22817
+          - 22815
+          showEnts: False
+          occludes: True
+  - uid: 22824
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 1.5707963267948966 rad
+      pos: 1.5,0.5
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 09EB-1E6B
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: Thruster
+      nextFire: 1.174194
+      enabled: False
+    - type: ContainerContainer
+      containers:
+        machine_board: !type:Container
+          ents:
+          - 22828
+          showEnts: False
+          occludes: True
+        machine_parts: !type:Container
+          ents:
+          - 22827
+          - 22825
+          showEnts: False
+          occludes: True
+    - type: Forensics
+      residues: []
+      fingerprints: []
+      fibers: []
+      dNAs: []
+  - uid: 22829
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 1.5707963267948966 rad
+      pos: 0.5,1.5
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 2EE6-0D0C
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: Thruster
+      nextFire: 1.3415599
+    - type: ContainerContainer
+      containers:
+        machine_board: !type:Container
+          ents:
+          - 22833
+          showEnts: False
+          occludes: True
+        machine_parts: !type:Container
+          ents:
+          - 22832
+          - 22830
+          showEnts: False
+          occludes: True
+  - uid: 22834
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: -1.5707963267948966 rad
+      pos: 6.5,1.5
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 14B7-4CD8
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: Thruster
+      nextFire: 0.2733661
+    - type: ContainerContainer
+      containers:
+        machine_board: !type:Container
+          ents:
+          - 22838
+          showEnts: False
+          occludes: True
+        machine_parts: !type:Container
+          ents:
+          - 22837
+          - 22835
+          showEnts: False
+          occludes: True
+  - uid: 22861
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 6.5,10.5
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 3A64-674F
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: Thruster
+      nextFire: 1.4688386
+    - type: ContainerContainer
+      containers:
+        machine_board: !type:Container
+          ents:
+          - 22865
+          showEnts: False
+          occludes: True
+        machine_parts: !type:Container
+          ents:
+          - 22864
+          - 22862
+          showEnts: False
+          occludes: True
+  - uid: 22866
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 0.5,10.5
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 0BE6-EAB2
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: Thruster
+      nextFire: 0.068621
+    - type: ContainerContainer
+      containers:
+        machine_board: !type:Container
+          ents:
+          - 22870
+          showEnts: False
+          occludes: True
+        machine_parts: !type:Container
+          ents:
+          - 22869
+          - 22867
+          showEnts: False
+          occludes: True
+- proto: ThrusterMachineCircuitboard
+  entities:
+  - uid: 22803
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22799
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+  - uid: 22808
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22804
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+  - uid: 22813
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22809
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+  - uid: 22818
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22814
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+  - uid: 22828
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22824
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+  - uid: 22833
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22829
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+  - uid: 22838
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22834
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+  - uid: 22865
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22861
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+  - uid: 22870
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22866
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+- proto: TwoWayLever
+  entities:
+  - uid: 23043
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 4.5,3.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+    - type: UseDelay
+      delays:
+        default:
+          startTime: 12.549567
+          length: 0.2
+          endTime: 12.749567
+    - type: DeviceNetwork
+      address: 272F-F1E8
+    - type: DeviceLinkSource
+      linkedPorts:
+        23004:
+        - - Left
+          - Reverse
+        - - Right
+          - Forward
+        - - Middle
+          - Off
+        23005:
+        - - Left
+          - Reverse
+        - - Right
+          - Forward
+        - - Middle
+          - Off
+        23006:
+        - - Left
+          - Reverse
+        - - Right
+          - Forward
+        - - Middle
+          - Off
+        23010:
+        - - Left
+          - Reverse
+        - - Right
+          - Forward
+        - - Middle
+          - Off
+        23008:
+        - - Left
+          - Reverse
+        - - Right
+          - Forward
+        - - Middle
+          - Off
+        23007:
+        - - Left
+          - Reverse
+        - - Right
+          - Forward
+        - - Middle
+          - Off
+        23009:
+        - - Left
+          - Reverse
+        - - Right
+          - Forward
+        - - Middle
+          - Off
+    - type: Forensics
+      residues: []
+      fingerprints:
+      - 934906565D143192A701361A984263FF
+      fibers: []
+      dNAs: []
+- proto: WallmountSubstationElectronics
+  entities:
+  - uid: 22875
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22871
+    - type: EmitSoundOnCollide
+      nextSound: -333357.3977421
+    - type: Physics
+      canCollide: False
+- proto: WallShuttle
+  entities:
+  - uid: 23044
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: -1.5707963267948966 rad
+      pos: 2.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 23045
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: -1.5707963267948966 rad
+      pos: 3.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 23046
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: -1.5707963267948966 rad
+      pos: 4.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 23047
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: -1.5707963267948966 rad
+      pos: 6.5,3.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 23048
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 1.5707963267948966 rad
+      pos: 3.5,10.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 23049
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 1.5707963267948966 rad
+      pos: 2.5,10.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 23050
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 1.5707963267948966 rad
+      pos: 4.5,10.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 23051
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 1.5707963267948966 rad
+      pos: 6.5,8.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 23052
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 1.5707963267948966 rad
+      pos: 6.5,7.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 23053
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 1.5707963267948966 rad
+      pos: 0.5,8.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 23054
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 1.5707963267948966 rad
+      pos: 0.5,7.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 23055
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 3.141592653589793 rad
+      pos: 0.5,3.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+- proto: WallShuttleDiagonal
+  entities:
+  - uid: 23056
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 1.5707963267948966 rad
+      pos: 1.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 23057
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 3.141592653589793 rad
+      pos: 5.5,1.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 23058
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 3.141592653589793 rad
+      pos: 6.5,2.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 23059
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 1.5,10.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 23060
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 0.5,9.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 23061
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: -1.5707963267948966 rad
+      pos: 5.5,10.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 23062
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: -1.5707963267948966 rad
+      pos: 6.5,9.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 23063
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 3.141592653589793 rad
+      pos: 1.5,9.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 23064
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 1.5707963267948966 rad
+      pos: 5.5,9.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 23065
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: 1.5707963267948966 rad
+      pos: 0.5,2.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 23066
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      pos: 5.5,2.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+  - uid: 23067
+    mapInit: true
+    components:
+    - type: Transform
+      parent: 22798
+      rot: -1.5707963267948966 rad
+      pos: 1.5,2.5
+    - type: Damageable
+      damage:
+        types:
+          Heat: 0
+          Shock: 0
+          Structural: 0
+          Blunt: 0
+          Slash: 0
+          Piercing: 0
+...

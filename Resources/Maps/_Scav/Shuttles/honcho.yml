@@ -1,0 +1,1666 @@
+meta:
+  format: 7
+  category: Grid
+  engineVersion: 295.0.4
+  forkId: ""
+  forkVersion: ""
+  time: 12/07/2026 23:37:06
+  entityCount: 219
+maps: []
+grids:
+- 19155
+orphans:
+- 19155
+nullspace: []
+tilemap:
+  8: Space
+  39: FloorAsteroidIronsand
+  7: FloorAsteroidSandUnvariantized
+  40: FloorAstroAsteroidSand
+  0: FloorAstroGrass
+  17: FloorConcrete
+  13: FloorConcreteMono
+  4: FloorDark
+  29: FloorDarkDiagonal
+  45: FloorDarkDiagonalMini
+  33: FloorDarkHerringbone
+  44: FloorDarkHorizontalSlatsBordered
+  5: FloorDarkMini
+  10: FloorDarkMono
+  31: FloorDarkPavement
+  32: FloorDarkPavementVertical
+  62: FloorDarkSlatsContinuous
+  65: FloorDarkVerticalSlatsBordered
+  58: FloorDesert
+  38: FloorDirt
+  23: FloorFreezer
+  12: FloorGlass
+  15: FloorGrayConcrete
+  16: FloorGrayConcreteMono
+  28: FloorHydro
+  47: FloorIce
+  49: FloorLino
+  52: FloorMetalDiamond
+  63: FloorMining
+  61: FloorMiningDark
+  14: FloorMowedAstroGrass
+  25: FloorOldConcreteSmooth
+  2: FloorRGlass
+  41: FloorReinforced
+  48: FloorShowroom
+  64: FloorShuttleBlack
+  42: FloorShuttlePurple
+  35: FloorShuttleWhite
+  1: FloorSteel
+  24: FloorSteelCheckerDark
+  54: FloorSteelDiagonalMini
+  56: FloorSteelHerringbone
+  36: FloorSteelMini
+  30: FloorSteelMono
+  55: FloorSteelPavement
+  37: FloorSteelPavementVertical
+  27: FloorTechMaint
+  18: FloorTechMaint2
+  21: FloorTechMaint3
+  6: FloorTechMaintDark
+  20: FloorWhite
+  51: FloorWhiteHerringbone
+  19: FloorWhiteMini
+  50: FloorWhiteMono
+  57: FloorWhitePavement
+  43: FloorWhitePavementVertical
+  34: FloorWhitePlastic
+  53: FloorWhiteVerticalSlatsBordered
+  11: FloorWood
+  26: FloorWoodLarge
+  46: FloorWoodTile
+  9: Lattice
+  3: Plating
+  59: PlatingAsteroid
+  22: PlatingDamaged
+  60: PlatingIronsand
+entities:
+- proto: ""
+  entities:
+  - uid: 19155
+    components:
+    - type: MetaData
+      name: ECL-748 Transport "Honcho"
+    - type: Transform
+      parent: invalid
+      pos: 0,0
+    - type: MapGrid
+      chunks:
+        0,0:
+          ind: 0,0
+          tiles: CgAAAAAAAEEAAAAAAAADAAAAAAAACQAAAAAAAAkAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAIAAAAAAABBAAAAAAAAAwAAAAAAAAkAAAAAAAAJAAAAAAAACAAAAAAAAAkAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAACAAAAAAAAQQAAAAAAAAYAAAAAAAAGAAAAAAAAAwAAAAAAAAkAAAAAAAAJAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACgAAAAAAAEEAAAAAAAAKAAAAAAAABgAAAAAAAAkAAAAAAAAIAAAAAAAACQAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAIAAAAAAABBAAAAAAAABgAAAAAAAAYAAAAAAAAJAAAAAAAACQAAAAAAAAkAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAACAAAAAAAAQQAAAAAAAAMAAAAAAAADAAAAAAAACQAAAAAAAAgAAAAAAAAJAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAAAgAAAAAAAEEAAAAAAAADAAAAAAAACQAAAAAAAAkAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAoAAAAAAABBAAAAAAAAAwAAAAAAAAkAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAACAAAAAAAAQQAAAAAAAAMAAAAAAAAJAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAAAgAAAAAAAEEAAAAAAAADAAAAAAAACAAAAAAAAAkAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAoAAAAAAABBAAAAAAAAAwAAAAAAAAgAAAAAAAAJAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAABBAAAAAAAAAwAAAAAAAAkAAAAAAAAJAAAAAAAACQAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAAAwAAAAAAAAMAAAAAAAAJAAAAAAAACAAAAAAAAAkAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACQAAAAAAAAgAAAAAAAAJAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAJAAAAAAAACQAAAAAAAAkAAAAAAAAJAAAAAAAACQAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAA==
+          version: 7
+        -1,0:
+          ind: -1,0
+          tiles: CAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACQAAAAAAAAkAAAAAAAADAAAAAAAAQQAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAJAAAAAAAACAAAAAAAAAkAAAAAAAAJAAAAAAAAAwAAAAAAAEEAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACQAAAAAAAAkAAAAAAAAJAAAAAAAABgAAAAAAAAYAAAAAAABBAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAkAAAAAAAAIAAAAAAAACQAAAAAAAAYAAAAAAAAKAAAAAAAAQQAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAJAAAAAAAACQAAAAAAAAkAAAAAAAAGAAAAAAAABgAAAAAAAEEAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACQAAAAAAAAgAAAAAAAAJAAAAAAAAAwAAAAAAAAMAAAAAAABBAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACQAAAAAAAAkAAAAAAAADAAAAAAAAQQAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAJAAAAAAAAAwAAAAAAAEEAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACQAAAAAAAAMAAAAAAABBAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACQAAAAAAAAgAAAAAAAADAAAAAAAAQQAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAkAAAAAAAAIAAAAAAAAAwAAAAAAAEEAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAJAAAAAAAACQAAAAAAAAkAAAAAAAADAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACQAAAAAAAAgAAAAAAAAJAAAAAAAAAwAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAkAAAAAAAAIAAAAAAAACQAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAJAAAAAAAACQAAAAAAAAkAAAAAAAAJAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAA==
+          version: 7
+        -1,-1:
+          ind: -1,-1
+          tiles: CAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACQAAAAAAAAgAAAAAAAADAAAAAAAAQQAAAAAAAA==
+          version: 7
+        0,-1:
+          ind: 0,-1
+          tiles: CAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACgAAAAAAAEEAAAAAAAADAAAAAAAACAAAAAAAAAkAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAAgAAAAAAAAIAAAAAAAACAAAAAAAAA==
+          version: 7
+    - type: Broadphase
+    - type: Physics
+      fixedRotation: False
+      bodyType: Dynamic
+      bodyStatus: InAir
+    - type: Fixtures
+      fixtures: {}
+    - type: GridSplitNode
+    - type: ChunkContainer
+      chunkEntities: []
+    - type: OccluderTree
+    - type: TileHistory
+      chunkHistory: {}
+    - type: SpreaderGrid
+    - type: Shuttle
+      dampingModifier: 0.25
+    - type: ImplicitRoof
+    - type: GridPathfinding
+    - type: Gravity
+      gravityShakeSound: !type:SoundPathSpecifier
+        path: /Audio/Effects/alert.ogg
+    - type: GridAtmosphere
+      version: 2
+      data:
+        uniqueMixes:
+        - temperature: 293.15
+          volume: 2500
+          moles:
+            Oxygen: 21.824879
+            Nitrogen: 82.10312
+        - volume: 2500
+          moles: {}
+          immutable: True
+        tiles:
+          0,0:
+            0: 65331
+            1: 136
+          0,-1:
+            0: 12288
+          -1,0:
+            0: 61064
+            1: 4403
+          0,1:
+            0: 13119
+            1: 34816
+          -1,1:
+            0: 34958
+            1: 8977
+          0,2:
+            0: 4915
+            1: 49160
+          -1,2:
+            0: 2184
+            1: 28946
+          0,3:
+            1: 3908
+          -1,3:
+            1: 3925
+          1,0:
+            1: 22097
+          1,1:
+            1: 343
+          1,2:
+            1: 4368
+          1,3:
+            1: 273
+          1,-1:
+            1: 4096
+          -2,0:
+            1: 19520
+          -2,1:
+            1: 76
+          -1,-1:
+            1: 4096
+            0: 32768
+        chunkSize: 4
+      atmosDevicesOrder: []
+    - type: GasTileOverlay
+    - type: RadiationGridResistance
+    - type: ExplosionAirtightGrid
+- proto: AirAlarm
+  entities:
+  - uid: 19300
+    components:
+    - type: Transform
+      parent: 19155
+      rot: 1.5707963267948966 rad
+      pos: -1.5,9.5
+    - type: DeviceNetwork
+      transmitFrequency: 1621
+      receiveFrequency: 1621
+      address: AIR-10F5-4880
+    - type: DeviceList
+      devices:
+      - 19302
+      - 19307
+      - 19306
+      - 19304
+      - 19308
+      - 19301
+      - 19303
+      - 19309
+    - type: Wires
+      wireSeed: 1645763387
+- proto: AirlockGlassShuttle
+  entities:
+  - uid: 19164
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -0.5,-0.5
+    - type: Wires
+      wireSeed: 1424564234
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 2B31-7ED1
+  - uid: 19222
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 0.5,-0.5
+    - type: Wires
+      wireSeed: 1467351800
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 614E-5829
+  - uid: 19223
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 1.5,-0.5
+    - type: Wires
+      wireSeed: 1390537762
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 0108-580F
+- proto: APCMediumCapacity
+  entities:
+  - uid: 19210
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 2.5,5.5
+    - type: Wires
+      wireSeed: 410855833
+- proto: AtmosDeviceFanDirectional
+  entities:
+  - uid: 19339
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -0.5,-0.5
+  - uid: 19340
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 0.5,-0.5
+  - uid: 19341
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 1.5,-0.5
+- proto: CableApcExtension
+  entities:
+  - uid: 19281
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 2.5,5.5
+  - uid: 19282
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 2.5,4.5
+  - uid: 19283
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 2.5,3.5
+  - uid: 19284
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 1.5,3.5
+  - uid: 19285
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 0.5,3.5
+  - uid: 19286
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -0.5,3.5
+  - uid: 19287
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -1.5,3.5
+  - uid: 19288
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 0.5,4.5
+  - uid: 19289
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 0.5,5.5
+  - uid: 19290
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 0.5,6.5
+  - uid: 19291
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 0.5,7.5
+  - uid: 19292
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 0.5,8.5
+  - uid: 19293
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 0.5,9.5
+  - uid: 19294
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 0.5,10.5
+  - uid: 19295
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 0.5,2.5
+  - uid: 19296
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 0.5,1.5
+  - uid: 19297
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 0.5,0.5
+  - uid: 19357
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -0.5,6.5
+  - uid: 19358
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -1.5,6.5
+  - uid: 19359
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -2.5,6.5
+  - uid: 19360
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 1.5,6.5
+  - uid: 19361
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 2.5,6.5
+  - uid: 19362
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 3.5,6.5
+  - uid: 19363
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 1.5,1.5
+  - uid: 19364
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 2.5,1.5
+  - uid: 19365
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 3.5,1.5
+  - uid: 19366
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -0.5,1.5
+  - uid: 19367
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -1.5,1.5
+  - uid: 19368
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -2.5,1.5
+- proto: CableHV
+  entities:
+  - uid: 19298
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 3.5,3.5
+  - uid: 19299
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 3.5,2.5
+  - uid: 19344
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 0.5,-0.5
+  - uid: 19345
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 0.5,0.5
+  - uid: 19346
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 0.5,1.5
+  - uid: 19347
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 0.5,2.5
+  - uid: 19348
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 0.5,3.5
+  - uid: 19349
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 0.5,4.5
+  - uid: 19350
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 1.5,4.5
+  - uid: 19351
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 2.5,4.5
+  - uid: 19352
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 3.5,4.5
+- proto: CableMV
+  entities:
+  - uid: 19276
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 3.5,2.5
+  - uid: 19277
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 2.5,2.5
+  - uid: 19278
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 2.5,3.5
+  - uid: 19279
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 2.5,4.5
+  - uid: 19280
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 2.5,5.5
+- proto: CableTerminal
+  entities:
+  - uid: 19275
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 3.5,4.5
+- proto: ChairPilotSeat
+  entities:
+  - uid: 19217
+    components:
+    - type: Transform
+      parent: 19155
+      rot: 3.141592653589793 rad
+      pos: 0.5,10.5
+  - uid: 19218
+    components:
+    - type: Transform
+      parent: 19155
+      rot: 1.5707963267948966 rad
+      pos: -0.5,8.5
+  - uid: 19219
+    components:
+    - type: Transform
+      parent: 19155
+      rot: 1.5707963267948966 rad
+      pos: -0.5,7.5
+  - uid: 19220
+    components:
+    - type: Transform
+      parent: 19155
+      rot: 1.5707963267948966 rad
+      pos: -0.5,6.5
+  - uid: 19271
+    components:
+    - type: Transform
+      parent: 19155
+      rot: 1.5707963267948966 rad
+      pos: -0.5,5.5
+  - uid: 19272
+    components:
+    - type: Transform
+      parent: 19155
+      rot: -1.5707963267948966 rad
+      pos: 1.5,7.5
+  - uid: 19273
+    components:
+    - type: Transform
+      parent: 19155
+      rot: -1.5707963267948966 rad
+      pos: 1.5,6.5
+  - uid: 19274
+    components:
+    - type: Transform
+      parent: 19155
+      rot: -1.5707963267948966 rad
+      pos: 1.5,5.5
+- proto: ComputerGridControl
+  entities:
+  - uid: 19266
+    components:
+    - type: Transform
+      parent: 19155
+      rot: 1.5707963267948966 rad
+      pos: -2.5,3.5
+    - type: Wires
+      wireSeed: 1205073376
+- proto: ComputerIFF
+  entities:
+  - uid: 19265
+    components:
+    - type: Transform
+      parent: 19155
+      rot: 3.141592653589793 rad
+      pos: 2.5,2.5
+    - type: Wires
+      wireSeed: 1263975974
+- proto: ComputerInvoicePrinter
+  entities:
+  - uid: 19216
+    components:
+    - type: Transform
+      parent: 19155
+      rot: -1.5707963267948966 rad
+      pos: 1.5,8.5
+    - type: Wires
+      wireSeed: 1899124918
+    - type: ContainerContainer
+      containers:
+        board: !type:Container
+          ents: []
+          showEnts: False
+          occludes: True
+        InvoicePrinter-privilegedId: !type:ContainerSlot
+          ent: null
+          showEnts: False
+          occludes: True
+    - type: ItemSlots
+- proto: ComputerMessageBoard
+  entities:
+  - uid: 19215
+    components:
+    - type: Transform
+      parent: 19155
+      rot: 1.5707963267948966 rad
+      pos: -0.5,10.5
+    - type: Wires
+      wireSeed: 1024951569
+- proto: ComputerRadar
+  entities:
+  - uid: 19206
+    components:
+    - type: Transform
+      parent: 19155
+      rot: -1.5707963267948966 rad
+      pos: 1.5,10.5
+    - type: Wires
+      wireSeed: 2071657429
+- proto: ComputerShuttle
+  entities:
+  - uid: 19205
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 0.5,11.5
+    - type: Wires
+      wireSeed: 369254788
+- proto: GasPassiveGate
+  entities:
+  - uid: 19337
+    components:
+    - type: Transform
+      parent: 19155
+      rot: 1.5707963267948966 rad
+      pos: 1.5,0.5
+- proto: GasPassiveVent
+  entities:
+  - uid: 19305
+    components:
+    - type: Transform
+      parent: 19155
+      rot: -1.5707963267948966 rad
+      pos: 3.5,0.5
+- proto: GasPipeBend
+  entities:
+  - uid: 19325
+    components:
+    - type: Transform
+      parent: 19155
+      rot: 1.5707963267948966 rad
+      pos: 0.5,8.5
+  - uid: 19326
+    components:
+    - type: Transform
+      parent: 19155
+      rot: -1.5707963267948966 rad
+      pos: 2.5,3.5
+  - uid: 19327
+    components:
+    - type: Transform
+      parent: 19155
+      rot: 1.5707963267948966 rad
+      pos: -1.5,3.5
+  - uid: 19338
+    components:
+    - type: Transform
+      parent: 19155
+      rot: 3.141592653589793 rad
+      pos: 0.5,0.5
+- proto: GasPipeBendAlt1
+  entities:
+  - uid: 19311
+    components:
+    - type: Transform
+      parent: 19155
+      rot: -1.5707963267948966 rad
+      pos: -1.5,2.5
+  - uid: 19314
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 0.5,8.5
+  - uid: 19315
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 2.5,3.5
+  - uid: 19316
+    components:
+    - type: Transform
+      parent: 19155
+      rot: 3.141592653589793 rad
+      pos: 0.5,1.5
+- proto: GasPipeFourway
+  entities:
+  - uid: 19328
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 0.5,3.5
+- proto: GasPipeFourwayAlt1
+  entities:
+  - uid: 19313
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 0.5,3.5
+- proto: GasPipeStraight
+  entities:
+  - uid: 19329
+    components:
+    - type: Transform
+      parent: 19155
+      rot: 1.5707963267948966 rad
+      pos: -0.5,3.5
+  - uid: 19330
+    components:
+    - type: Transform
+      parent: 19155
+      rot: 1.5707963267948966 rad
+      pos: 1.5,3.5
+  - uid: 19331
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 0.5,4.5
+  - uid: 19332
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 0.5,5.5
+  - uid: 19333
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 0.5,6.5
+  - uid: 19334
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 0.5,7.5
+  - uid: 19335
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 0.5,2.5
+  - uid: 19336
+    components:
+    - type: Transform
+      parent: 19155
+      rot: -1.5707963267948966 rad
+      pos: 2.5,0.5
+- proto: GasPipeStraightAlt1
+  entities:
+  - uid: 19317
+    components:
+    - type: Transform
+      parent: 19155
+      rot: 1.5707963267948966 rad
+      pos: -0.5,3.5
+  - uid: 19318
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 0.5,2.5
+  - uid: 19319
+    components:
+    - type: Transform
+      parent: 19155
+      rot: -1.5707963267948966 rad
+      pos: 1.5,3.5
+  - uid: 19320
+    components:
+    - type: Transform
+      parent: 19155
+      rot: 3.141592653589793 rad
+      pos: 0.5,4.5
+  - uid: 19321
+    components:
+    - type: Transform
+      parent: 19155
+      rot: 3.141592653589793 rad
+      pos: 0.5,5.5
+  - uid: 19322
+    components:
+    - type: Transform
+      parent: 19155
+      rot: 3.141592653589793 rad
+      pos: 0.5,6.5
+  - uid: 19323
+    components:
+    - type: Transform
+      parent: 19155
+      rot: 3.141592653589793 rad
+      pos: 0.5,7.5
+- proto: GasPipeTJunction
+  entities:
+  - uid: 19324
+    components:
+    - type: Transform
+      parent: 19155
+      rot: -1.5707963267948966 rad
+      pos: 0.5,1.5
+- proto: GasPipeTJunctionAlt1
+  entities:
+  - uid: 19312
+    components:
+    - type: Transform
+      parent: 19155
+      rot: 1.5707963267948966 rad
+      pos: -1.5,3.5
+- proto: GasPort
+  entities:
+  - uid: 19310
+    components:
+    - type: Transform
+      parent: 19155
+      rot: 1.5707963267948966 rad
+      pos: -2.5,2.5
+    - type: AtmosPipeLayers
+      pipeLayer: Secondary
+- proto: GasVentPump
+  entities:
+  - uid: 19301
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -1.5,4.5
+    - type: DeviceNetwork
+      transmitFrequency: 1621
+      receiveFrequency: 1621
+      deviceLists:
+      - 19300
+      address: VNT-0C4F-451C
+    - type: AtmosPipeLayers
+      pipeLayer: Secondary
+  - uid: 19306
+    components:
+    - type: Transform
+      parent: 19155
+      rot: -1.5707963267948966 rad
+      pos: 1.5,1.5
+    - type: DeviceNetwork
+      transmitFrequency: 1621
+      receiveFrequency: 1621
+      deviceLists:
+      - 19300
+      address: VNT-463C-1FB9
+    - type: AtmosPipeLayers
+      pipeLayer: Secondary
+  - uid: 19307
+    components:
+    - type: Transform
+      parent: 19155
+      rot: 3.141592653589793 rad
+      pos: 2.5,2.5
+    - type: DeviceNetwork
+      transmitFrequency: 1621
+      receiveFrequency: 1621
+      deviceLists:
+      - 19300
+      address: VNT-79AB-E665
+    - type: AtmosPipeLayers
+      pipeLayer: Secondary
+  - uid: 19309
+    components:
+    - type: Transform
+      parent: 19155
+      rot: 1.5707963267948966 rad
+      pos: -0.5,8.5
+    - type: DeviceNetwork
+      transmitFrequency: 1621
+      receiveFrequency: 1621
+      deviceLists:
+      - 19300
+      address: VNT-4DA7-B002
+    - type: AtmosPipeLayers
+      pipeLayer: Secondary
+- proto: GasVentScrubber
+  entities:
+  - uid: 19302
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 2.5,4.5
+    - type: DeviceNetwork
+      transmitFrequency: 1621
+      receiveFrequency: 1621
+      deviceLists:
+      - 19300
+      address: SCR-70F5-7018
+  - uid: 19303
+    components:
+    - type: Transform
+      parent: 19155
+      rot: -1.5707963267948966 rad
+      pos: 1.5,8.5
+    - type: DeviceNetwork
+      transmitFrequency: 1621
+      receiveFrequency: 1621
+      deviceLists:
+      - 19300
+      address: SCR-76DE-28A4
+  - uid: 19304
+    components:
+    - type: Transform
+      parent: 19155
+      rot: 1.5707963267948966 rad
+      pos: -0.5,1.5
+    - type: DeviceNetwork
+      transmitFrequency: 1621
+      receiveFrequency: 1621
+      deviceLists:
+      - 19300
+      address: SCR-1E96-6D5C
+  - uid: 19308
+    components:
+    - type: Transform
+      parent: 19155
+      rot: 3.141592653589793 rad
+      pos: -1.5,2.5
+    - type: DeviceNetwork
+      transmitFrequency: 1621
+      receiveFrequency: 1621
+      deviceLists:
+      - 19300
+      address: SCR-5654-A32C
+- proto: GravityGeneratorMini
+  entities:
+  - uid: 19221
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -2.5,4.5
+- proto: Grille
+  entities:
+  - uid: 19173
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -0.5,11.5
+  - uid: 19174
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -0.5,12.5
+  - uid: 19176
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -1.5,11.5
+  - uid: 19177
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 0.5,12.5
+  - uid: 19179
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 1.5,12.5
+  - uid: 19184
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 1.5,11.5
+  - uid: 19185
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 2.5,10.5
+  - uid: 19194
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -1.5,10.5
+  - uid: 19196
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 2.5,11.5
+- proto: GrilleReinforced
+  entities:
+  - uid: 19236
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -3.5,13.5
+    - type: Construction
+      defaultTarget: null
+  - uid: 19237
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -3.5,12.5
+    - type: Construction
+      defaultTarget: null
+  - uid: 19238
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -3.5,10.5
+    - type: Construction
+      defaultTarget: null
+  - uid: 19239
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -3.5,9.5
+    - type: Construction
+      defaultTarget: null
+  - uid: 19240
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -2.5,14.5
+    - type: Construction
+      defaultTarget: null
+  - uid: 19241
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -0.5,14.5
+    - type: Construction
+      defaultTarget: null
+  - uid: 19242
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 0.5,14.5
+    - type: Construction
+      defaultTarget: null
+  - uid: 19243
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 1.5,14.5
+    - type: Construction
+      defaultTarget: null
+  - uid: 19244
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 3.5,14.5
+    - type: Construction
+      defaultTarget: null
+  - uid: 19245
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 4.5,13.5
+    - type: Construction
+      defaultTarget: null
+  - uid: 19246
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 4.5,12.5
+    - type: Construction
+      defaultTarget: null
+  - uid: 19247
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 4.5,10.5
+    - type: Construction
+      defaultTarget: null
+  - uid: 19248
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 4.5,9.5
+    - type: Construction
+      defaultTarget: null
+  - uid: 19255
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -5.5,5.5
+    - type: Construction
+      defaultTarget: null
+  - uid: 19256
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -5.5,3.5
+    - type: Construction
+      defaultTarget: null
+  - uid: 19257
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -5.5,1.5
+    - type: Construction
+      defaultTarget: null
+  - uid: 19258
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 6.5,1.5
+    - type: Construction
+      defaultTarget: null
+  - uid: 19259
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 6.5,3.5
+    - type: Construction
+      defaultTarget: null
+  - uid: 19260
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 6.5,5.5
+    - type: Construction
+      defaultTarget: null
+- proto: Gyroscope
+  entities:
+  - uid: 19373
+    components:
+    - type: Transform
+      parent: 19155
+      rot: 1.5707963267948966 rad
+      pos: -1.5,4.5
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 2427-A79C
+- proto: HolopadLongRange
+  entities:
+  - uid: 19342
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 0.5,7.5
+    - type: Wires
+      wireSeed: 584456018
+- proto: MCTNodeMachine
+  entities:
+  - uid: 19343
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 0.5,-0.5
+    - type: Physics
+      canCollide: False
+- proto: PortableGeneratorPacman
+  entities:
+  - uid: 19209
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 3.5,4.5
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 35A6-0B0F
+- proto: Poweredlight
+  entities:
+  - uid: 19353
+    components:
+    - type: Transform
+      parent: 19155
+      rot: -1.5707963267948966 rad
+      pos: 1.5,9.5
+    - type: DeviceNetwork
+      receiveFrequency: 1173
+      address: 510F-7B7D
+  - uid: 19354
+    components:
+    - type: Transform
+      parent: 19155
+      rot: 1.5707963267948966 rad
+      pos: -0.5,0.5
+    - type: DeviceNetwork
+      receiveFrequency: 1173
+      address: 5698-1682
+  - uid: 19355
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -1.5,4.5
+    - type: DeviceNetwork
+      receiveFrequency: 1173
+      address: 0455-30D6
+  - uid: 19356
+    components:
+    - type: Transform
+      parent: 19155
+      rot: 3.141592653589793 rad
+      pos: 2.5,2.5
+    - type: DeviceNetwork
+      receiveFrequency: 1173
+      address: 3D7A-9E7C
+- proto: PoweredlightBlue
+  entities:
+  - uid: 19369
+    components:
+    - type: Transform
+      parent: 19155
+      rot: 1.5707963267948966 rad
+      pos: 3.5,8.5
+    - type: DeviceNetwork
+      receiveFrequency: 1173
+      address: 059B-AB39
+  - uid: 19370
+    components:
+    - type: Transform
+      parent: 19155
+      rot: -1.5707963267948966 rad
+      pos: -2.5,8.5
+    - type: DeviceNetwork
+      receiveFrequency: 1173
+      address: 37D0-1F9E
+  - uid: 19371
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -2.5,0.5
+    - type: DeviceNetwork
+      receiveFrequency: 1173
+      address: 3BD4-EE67
+  - uid: 19372
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 3.5,0.5
+    - type: DeviceNetwork
+      receiveFrequency: 1173
+      address: 7888-D4D2
+- proto: ReinforcedGirder
+  entities:
+  - uid: 19249
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -3.5,14.5
+  - uid: 19250
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -3.5,11.5
+  - uid: 19251
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -1.5,14.5
+  - uid: 19252
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 2.5,14.5
+  - uid: 19253
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 4.5,14.5
+  - uid: 19254
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 4.5,11.5
+  - uid: 19261
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 6.5,4.5
+  - uid: 19262
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 6.5,2.5
+  - uid: 19263
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -5.5,2.5
+  - uid: 19264
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -5.5,4.5
+- proto: ReinforcedPhoronGlassWindow
+  entities:
+  - uid: 19156
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -1.5,11.5
+  - uid: 19159
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -0.5,11.5
+  - uid: 19161
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -1.5,10.5
+  - uid: 19172
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -0.5,12.5
+  - uid: 19175
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 0.5,12.5
+  - uid: 19187
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 1.5,12.5
+  - uid: 19193
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 1.5,11.5
+  - uid: 19197
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 2.5,11.5
+  - uid: 19198
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 2.5,10.5
+- proto: ReinforcedPhoronGlassWindowDirectional
+  entities:
+  - uid: 19212
+    components:
+    - type: Transform
+      parent: 19155
+      rot: -1.5707963267948966 rad
+      pos: 2.5,2.5
+  - uid: 19213
+    components:
+    - type: Transform
+      parent: 19155
+      rot: -1.5707963267948966 rad
+      pos: 2.5,4.5
+  - uid: 19268
+    components:
+    - type: Transform
+      parent: 19155
+      rot: 1.5707963267948966 rad
+      pos: -1.5,4.5
+  - uid: 19269
+    components:
+    - type: Transform
+      parent: 19155
+      rot: 1.5707963267948966 rad
+      pos: -1.5,2.5
+- proto: SMESAdvanced
+  entities:
+  - uid: 19207
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 3.5,3.5
+    - type: DeviceNetwork
+      transmitFrequency: 1621
+      receiveFrequency: 1621
+      address: SMS-3BBB-6D4B
+- proto: SubstationBasic
+  entities:
+  - uid: 19208
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 3.5,2.5
+- proto: Thruster
+  entities:
+  - uid: 19224
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -2.5,8.5
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 44D7-BC48
+  - uid: 19225
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -2.5,7.5
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 5507-0A4E
+  - uid: 19226
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 3.5,8.5
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 4964-B30D
+  - uid: 19227
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 3.5,7.5
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 7439-6AB2
+  - uid: 19228
+    components:
+    - type: Transform
+      parent: 19155
+      rot: -1.5707963267948966 rad
+      pos: 4.5,6.5
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 1121-2E80
+  - uid: 19229
+    components:
+    - type: Transform
+      parent: 19155
+      rot: -1.5707963267948966 rad
+      pos: 4.5,0.5
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 2DB4-99E1
+  - uid: 19230
+    components:
+    - type: Transform
+      parent: 19155
+      rot: 3.141592653589793 rad
+      pos: 3.5,0.5
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 3E23-3F99
+  - uid: 19231
+    components:
+    - type: Transform
+      parent: 19155
+      rot: 3.141592653589793 rad
+      pos: 4.5,-0.5
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 1A2E-47D1
+  - uid: 19232
+    components:
+    - type: Transform
+      parent: 19155
+      rot: 3.141592653589793 rad
+      pos: -2.5,0.5
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 1516-EE3F
+  - uid: 19233
+    components:
+    - type: Transform
+      parent: 19155
+      rot: 3.141592653589793 rad
+      pos: -3.5,-0.5
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 7349-16FA
+  - uid: 19234
+    components:
+    - type: Transform
+      parent: 19155
+      rot: 1.5707963267948966 rad
+      pos: -3.5,0.5
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 65EC-8F67
+  - uid: 19235
+    components:
+    - type: Transform
+      parent: 19155
+      rot: 1.5707963267948966 rad
+      pos: -3.5,6.5
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 41AB-1C6A
+- proto: WallShuttleTitanium
+  entities:
+  - uid: 19157
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 2.5,6.5
+  - uid: 19158
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -1.5,6.5
+  - uid: 19160
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -1.5,1.5
+  - uid: 19162
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -1.5,-0.5
+  - uid: 19163
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 2.5,-0.5
+  - uid: 19165
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -2.5,1.5
+  - uid: 19166
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -1.5,0.5
+  - uid: 19167
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -3.5,1.5
+  - uid: 19168
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 4.5,4.5
+  - uid: 19169
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -3.5,5.5
+  - uid: 19170
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 3.5,6.5
+  - uid: 19171
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -2.5,6.5
+  - uid: 19178
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -3.5,2.5
+  - uid: 19180
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 4.5,2.5
+  - uid: 19181
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 4.5,5.5
+  - uid: 19182
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 2.5,0.5
+  - uid: 19183
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 3.5,1.5
+  - uid: 19186
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -3.5,3.5
+  - uid: 19188
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -3.5,4.5
+  - uid: 19189
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 3.5,5.5
+  - uid: 19190
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 2.5,1.5
+  - uid: 19191
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 4.5,3.5
+  - uid: 19192
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 4.5,1.5
+  - uid: 19195
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -2.5,5.5
+  - uid: 19199
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 2.5,7.5
+  - uid: 19200
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 2.5,8.5
+  - uid: 19201
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 2.5,9.5
+  - uid: 19202
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -1.5,9.5
+  - uid: 19203
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -1.5,8.5
+  - uid: 19204
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -1.5,7.5
+  - uid: 19211
+    components:
+    - type: Transform
+      parent: 19155
+      pos: 2.5,5.5
+  - uid: 19267
+    components:
+    - type: Transform
+      parent: 19155
+      pos: -1.5,5.5
+- proto: WindoorPhoron
+  entities:
+  - uid: 19214
+    components:
+    - type: Transform
+      parent: 19155
+      rot: -1.5707963267948966 rad
+      pos: 2.5,3.5
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 4472-F722
+    - type: Wires
+      wireSeed: 715155929
+  - uid: 19270
+    components:
+    - type: Transform
+      parent: 19155
+      rot: 1.5707963267948966 rad
+      pos: -1.5,3.5
+    - type: DeviceNetwork
+      receiveFrequency: 1280
+      address: 386D-6EBA
+    - type: Wires
+      wireSeed: 533894994
+...
