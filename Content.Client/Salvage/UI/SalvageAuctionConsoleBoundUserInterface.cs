@@ -76,7 +76,7 @@ public sealed partial class SalvageAuctionConsoleBoundUserInterface : BoundUserI
                 case DebrisOffering debris:
                     option.Title = Loc.GetString($"salvage-auction-default");
                     rating = debris.Rating;
-                    price = (int)(debris.Rating * 0.01 * 3000);
+                    price = (int)(debris.Rating * 0.01 * 10000);
                     break;
                 case SalvageOffering salvage:
                     option.Title = salvage.SalvageMap.Name;

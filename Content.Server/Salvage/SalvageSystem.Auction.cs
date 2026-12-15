@@ -101,7 +101,7 @@ public sealed partial class SalvageSystem
         //Try to charge the bank account, if possible
         var offeringPrice = offering switch
         {
-            DebrisOffering debris => ApplyRatingModifier(3000, debris.Rating),
+            DebrisOffering debris => ApplyRatingModifier(10000, debris.Rating),
             SalvageOffering wreck => wreck.SalvageMap.Price,
             _ => throw new ArgumentOutOfRangeException()
         };
@@ -128,11 +128,29 @@ public sealed partial class SalvageSystem
         {
             case DebrisOffering debris:
                 var debrisProto = ProtoMan.Index<DungeonConfigPrototype>(debris.Id);
-                var noiseDunGen = debrisProto.Layers.FirstOrDefault(x => x is NoiseDunGen) as NoiseDunGen;
-                noiseDunGen?.TileCap = ApplyRatingModifier(noiseDunGen.TileCap, debris.Rating);
-                noiseDunGen?.CapStd = ApplyRatingModifier(noiseDunGen.CapStd, debris.Rating);
+                var debrisConfig = new DungeonConfig
+                {
+                    Layers =
+                    [
+                        ..debrisProto.Layers.OfType<NoiseDunGen>()
+                            .Select(d => new NoiseDunGen
+                            {
+                                Iterations = d.Iterations,
+                                TileCap = ApplyRatingModifier(d.TileCap, debris.Rating),
+                                CapStd = ApplyRatingModifier(d.CapStd, debris.Rating),
+                                Layers = d.Layers,
+                            }),
+                        ..debrisProto.Layers.Where(l => l is not NoiseDunGen),
+                    ],
+                    MaxCount = debrisProto.MaxCount,
+                    MinCount = debrisProto.MinCount,
+                    MaxOffset = debrisProto.MaxOffset,
+                    MinOffset = debrisProto.MinOffset,
+                    ReserveTiles = debrisProto.ReserveTiles,
+                };
+
                 var debrisGrid = _mapSystem.CreateGridEntity(salvMap);
-                await _dungeon.GenerateDungeonAsync(debrisProto, debrisGrid.Owner, debrisGrid.Comp, Vector2i.Zero, seed);
+                await _dungeon.GenerateDungeonAsync(debrisConfig, debrisGrid.Owner, debrisGrid.Comp, Vector2i.Zero, seed);
                 break;
             case SalvageOffering wreck:
                 var salvageProto = wreck.SalvageMap;
@@ -227,7 +245,10 @@ public sealed partial class SalvageSystem
         data.Comp.Announced = false;
     }
 
-    private static int ApplyRatingModifier(double value, double rating) => (int)(value * rating * 0.01);
+    private static int ApplyRatingModifier(double value, double rating)
+    {
+        return (int)(value * rating * 0.01);
+    }
 
     private bool TryGetSalvagePlacementLocation(Entity<SalvageAuctionConsoleComponent> console, MapId mapId, Box2Rotated attachedBounds, Box2 bounds, Angle worldAngle, out MapCoordinates coords, out Angle angle)
     {
