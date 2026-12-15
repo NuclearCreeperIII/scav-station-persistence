@@ -1,5 +1,5 @@
 salvage-auction-announcement-purchased = A new salvage auction item has been purchased: {$name}
-salvage-auction-default = Miscellaneous wreckage
+salvage-auction-default = Miscellaneous Wreckage
 
 salvage-auction-window-title = Salvage auction console
 

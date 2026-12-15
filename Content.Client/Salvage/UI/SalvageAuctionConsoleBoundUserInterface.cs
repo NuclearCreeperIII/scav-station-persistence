@@ -74,37 +74,14 @@ public sealed partial class SalvageAuctionConsoleBoundUserInterface : BoundUserI
             switch (offer)
             {
                 case DebrisOffering debris:
-                    option.Title = Loc.GetString($"salvage-magnet-debris-{debris.Id}");
+                    option.Title = Loc.GetString($"salvage-auction-default");
                     rating = debris.Rating;
                     price = (int)(debris.Rating * 0.01 * 3000);
                     break;
                 case SalvageOffering salvage:
-                    option.Title = Loc.GetString($"salvage-map-wreck");
+                    option.Title = salvage.SalvageMap.Name;
                     rating = salvage.SalvageMap.Rating;
                     price = salvage.SalvageMap.Price;
-
-                    var nameContainer = new BoxContainer
-                    {
-                        Orientation = BoxContainer.LayoutOrientation.Horizontal,
-                        HorizontalExpand = true,
-                    };
-                    var nameLabel = new Label
-                    {
-                        Text = Loc.GetString("salvage-map-wreck-desc-name"),
-                        HorizontalAlignment = Control.HAlignment.Left,
-                    };
-
-                    var nameValueLabel = new RichTextLabel
-                    {
-                        HorizontalAlignment = Control.HAlignment.Right,
-                        HorizontalExpand = true,
-                    };
-                    nameValueLabel.SetMarkup(salvage.SalvageMap.Name);
-
-                    nameContainer.AddChild(nameLabel);
-                    nameContainer.AddChild(nameValueLabel);
-                    option.AddContent(nameContainer);
-
                     break;
                 default:
                     continue;
