@@ -31,6 +31,8 @@
     unitsDestroyedPerSecond: 0 # Disabled for Persistence14
   - type: DumpableSolution
     solution: drainBuffer
+  - type: ExaminableSolution # Wilds Sector 14 - Adds the solution to the examine window, see the exact chems with goggles
+    solution: drainBuffer
   - type: Appearance
   - type: SolutionContainerVisuals
     maxFillLevels: 1
