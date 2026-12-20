@@ -175,6 +175,18 @@
         Slash: 3
   - type: Wagging
     action: "ActionToggleWaggingAvali"
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeCircle
+          radius: 0.25
+        density: 60
+        restitution: 0.0
+        mask:
+        - MobMask
+        layer:
+        - MobLayer
   - type: Temperature
     specificHeat: 44
     temperature: 220
