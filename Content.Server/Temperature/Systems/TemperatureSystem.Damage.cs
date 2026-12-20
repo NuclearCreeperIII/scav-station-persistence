@@ -5,6 +5,7 @@ using Content.Shared.Alert;
 using Content.Shared.Damage.Components;
 using Content.Shared.Damage.Systems;
 using Content.Shared.Database;
+using Content.Shared.Medical.Cryogenics;
 using Content.Shared.Rounding;
 using Content.Shared.Temperature;
 using Content.Shared.Temperature.Components;
@@ -84,7 +85,7 @@ public sealed partial class TemperatureSystem
     {
         entity.Comp.LastUpdate = _gameTiming.CurTime;
 
-        if (!HasComp<DamageableComponent>(entity) || !TemperatureQuery.TryComp(entity, out var temperature))
+        if (!HasComp<DamageableComponent>(entity) || !TemperatureQuery.TryComp(entity, out var temperature) || HasComp<InsideCryoPodComponent>(entity))
             return;
 
         // See this link for where the scaling func comes from:
