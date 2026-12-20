@@ -223,6 +223,7 @@
   physicalDesc: reagent-physical-desc-bubbling
   flavor: medicine
   color: "#32cd32"
+  worksOnTheDead: true # Scav
   metabolisms:
     Bloodstream:
       effects:

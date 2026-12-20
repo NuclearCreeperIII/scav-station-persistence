@@ -6,6 +6,7 @@
   physicalDesc: reagent-physical-desc-fizzy
   flavor: medicine
   color: "#f2773a"
+  worksOnTheDead: true # Scav
   metabolisms:
     Bloodstream:
       effects:
