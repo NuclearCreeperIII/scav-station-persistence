@@ -15,6 +15,7 @@ using Content.Server.Popups;
 using Content.Server.Salvage.Auction;
 using Content.Shared.Procedural.DungeonGenerators;
 using Content.Shared.Salvage.Auction;
+using Robust.Shared.Audio;
 
 namespace Content.Server.Salvage;
 
@@ -22,6 +23,9 @@ public sealed partial class SalvageSystem
 {
     [Dependency] private BankSystem _bank = default!;
     [Dependency] private PopupSystem _popup = default!;
+    private static readonly SoundPathSpecifier ApproveSound = new("/Audio/Effects/Cargo/ping.ogg");
+    private static readonly SoundCollectionSpecifier DenySound = new ("CargoError");
+
 
     private void InitializeAuction()
     {
@@ -116,6 +120,7 @@ public sealed partial class SalvageSystem
         if (offeringPrice > balance)
         {
             _popup.PopupCursor(Loc.GetString("cargo-console-insufficient-funds", ("cost", offeringPrice)), buyer);
+            _audio.PlayPvs(_audio.ResolveSound(DenySound), console);
             return;
         }
 
@@ -176,6 +181,7 @@ public sealed partial class SalvageSystem
         if (salvMapXform.ChildCount == 0)
         {
             Report(console.Owner, MagnetChannel, "salvage-system-announcement-spawn-no-debris-available");
+            _audio.PlayPvs(_audio.ResolveSound(DenySound), console);
             return;
         }
 
@@ -217,6 +223,7 @@ public sealed partial class SalvageSystem
         {
             Report(console.Owner, MagnetChannel, "salvage-system-announcement-spawn-no-debris-available");
             _mapSystem.DeleteMap(salvMapXform.MapID);
+            _audio.PlayPvs(_audio.ResolveSound(DenySound), console);
             return;
         }
 
@@ -241,9 +248,11 @@ public sealed partial class SalvageSystem
         if (!_bank.TryBankWithdraw(buyer, offeringPrice))
         {
             _popup.PopupCursor("Withdraw error!", buyer); //Unlike the cargo console we cant easily abort at this point
+            _audio.PlayPvs(_audio.ResolveSound(DenySound), console);
         }
 
         Report(console.Owner, MagnetChannel, "salvage-auction-announcement-purchased", ("name", salvageName));
+        _audio.PlayPvs(ApproveSound, console);
         _mapSystem.DeleteMap(salvMapXform.MapID);
 
         data.Comp.Announced = false;
