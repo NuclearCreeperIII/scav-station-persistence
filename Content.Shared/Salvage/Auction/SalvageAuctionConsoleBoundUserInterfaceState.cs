@@ -12,6 +12,10 @@ public sealed class SalvageAuctionConsoleBoundUserInterfaceState : BoundUserInte
     public List<int> Offers;
     public List<int> Claimed;
 
+    public int DebrisPrice;
+
+    public Dictionary<int, float> SalvageMapPriceModifiers = [];
+
     public SalvageAuctionConsoleBoundUserInterfaceState(List<int> offers, List<int> claimed)
     {
         Offers = offers;

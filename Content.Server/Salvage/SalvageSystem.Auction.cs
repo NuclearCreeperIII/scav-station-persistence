@@ -79,6 +79,8 @@ public sealed partial class SalvageSystem
             {
                 Cooldown = dataComp.OfferCooldown,
                 NextOffer = dataComp.NextOffer,
+                DebrisPrice = entity.Comp.DebrisPrice,
+                SalvageMapPriceModifiers = entity.Comp.SalvageMapPriceModifiers,
             });
     }
 
@@ -91,6 +93,8 @@ public sealed partial class SalvageSystem
 
     private async Task TryAuctionPurchase(Entity<SalvageMagnetDataComponent> data, int index, Entity<SalvageAuctionConsoleComponent> console, EntityUid buyer)
     {
+        //TODO: may want to display balance onscreen
+        // add accept and fail noises
         var seed = data.Comp.Offered[index];
 
         if (data.Comp.ClaimedSeeds.Contains(seed))
@@ -101,8 +105,8 @@ public sealed partial class SalvageSystem
         //Try to charge the bank account, if possible
         var offeringPrice = offering switch
         {
-            DebrisOffering debris => ApplyRatingModifier(10000, debris.Rating),
-            SalvageOffering wreck => wreck.SalvageMap.Price,
+            DebrisOffering debris => ApplyRatingModifier(console.Comp.DebrisPrice, debris.Rating),
+            SalvageOffering wreck => ApplyScaledRating(wreck.SalvageMap.Price, wreck.SalvageMap.Rating, console.Comp),
             _ => throw new ArgumentOutOfRangeException()
         };
 
@@ -248,6 +252,23 @@ public sealed partial class SalvageSystem
     private static int ApplyRatingModifier(double value, double rating)
     {
         return (int)(value * rating * 0.01);
+    }
+
+    private static int ApplyScaledRating(double value, double rating, SalvageAuctionConsoleComponent consoleComp)
+    {
+        var salvModifiers = consoleComp.SalvageMapPriceModifiers;
+
+        var min = salvModifiers.Keys.First(x => x <= rating);
+        var max = salvModifiers.Keys.Last(x => x >= rating);
+
+        if (min == max)
+            return (int)(value * salvModifiers[min]);
+
+        var percentage = (rating - min) / (max - min);
+        var modifier = salvModifiers[min] + percentage *
+            (salvModifiers[max] - salvModifiers[min]);
+
+        return (int)(value * modifier);
     }
 
     private bool TryGetSalvagePlacementLocation(Entity<SalvageAuctionConsoleComponent> console, MapId mapId, Box2Rotated attachedBounds, Box2 bounds, Angle worldAngle, out MapCoordinates coords, out Angle angle)

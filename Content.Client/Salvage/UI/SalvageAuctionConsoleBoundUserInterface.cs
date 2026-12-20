@@ -76,12 +76,12 @@ public sealed partial class SalvageAuctionConsoleBoundUserInterface : BoundUserI
                 case DebrisOffering debris:
                     option.Title = Loc.GetString($"salvage-auction-default");
                     rating = debris.Rating;
-                    price = (int)(debris.Rating * 0.01 * 10000);
+                    price = (int)(debris.Rating * 0.01 * current.DebrisPrice);
                     break;
                 case SalvageOffering salvage:
                     option.Title = salvage.SalvageMap.Name;
                     rating = salvage.SalvageMap.Rating;
-                    price = salvage.SalvageMap.Price;
+                    price = ApplyScaledRating(salvage.SalvageMap.Price, salvage.SalvageMap.Rating, current.SalvageMapPriceModifiers);
                     break;
                 default:
                     continue;
@@ -130,5 +130,20 @@ public sealed partial class SalvageAuctionConsoleBoundUserInterface : BoundUserI
 
             _window.AddOption(option);
         }
+    }
+
+    private static int ApplyScaledRating(double value, double rating, Dictionary<int, float> salvModifiers)
+    {
+        var min = salvModifiers.Keys.First(x => x <= rating);
+        var max = salvModifiers.Keys.Last(x => x >= rating);
+
+        if (min == max)
+            return (int)(value * salvModifiers[min]);
+
+        var percentage = (rating - min) / (max - min);
+        var modifier = salvModifiers[min] + percentage *
+            (salvModifiers[max] - salvModifiers[min]);
+
+        return (int)(value * modifier);
     }
 }

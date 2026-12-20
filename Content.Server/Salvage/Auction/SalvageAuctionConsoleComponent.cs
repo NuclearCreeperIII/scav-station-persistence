@@ -18,4 +18,24 @@ public sealed partial class SalvageAuctionConsoleComponent : Component
     /// </summary>
     [DataField]
     public float LateralOffset = 16f;
+
+    /// <summary>
+    /// The price of a full-size procedural debris.
+    /// </summary>
+    [DataField]
+    public int DebrisPrice = 9500;
+
+    /// <summary>
+    /// The modifiers applied to salvage maps' sale prices, scaled to their rating.
+    /// </summary>
+    [DataField]
+    public Dictionary<int, float> SalvageMapPriceModifiers = new ()
+    {
+        { 0, 0.1f },
+        { 10, 0.1f },
+        { 40, 0.5f },
+        { 80, 1f },
+        { 100, 2f },
+    };
+
 }
