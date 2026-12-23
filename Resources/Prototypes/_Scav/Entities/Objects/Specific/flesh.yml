@@ -1,0 +1,59 @@
+- type: entity
+  id: FleshCocoon
+  name: flesh cocoon
+  description: A living cocoon made of flesh.
+  components:
+  - type: Sprite
+    drawdepth: SmallObjects # I guess body bags need appear above a coroner's table?
+    sprite: _Scav/Objects/Flesh/fleshcocoon.rsi
+    layers:
+    - state: bag
+      map: ["unfoldedLayer", "enum.StorageVisualLayers.Base"]
+    - state: open_overlay
+      map: ["enum.StorageVisualLayers.Door"]
+  - type: Icon
+    sprite: _Scav/Objects/Flesh/fleshcocoon.rsi
+    state: bag
+  - type: GravityAffected
+  - type: Tag
+    tags:
+    - BodyBag
+    - HighRiskItem # Able to delete people... not good.
+    - MedFultonable
+  - type: Clickable
+  - type: InteractionOutline
+  - type: MovedByPressure
+  - type: Physics
+    bodyType: Dynamic
+  - type: Transform
+    noRot: true
+  - type: Fixtures
+    fixtures:
+      fix1:
+        shape:
+          !type:PhysShapeAabb
+          bounds: "-0.25,-0.4,0.25,0.1"
+        density: 80
+        mask:
+        - ItemMask
+  - type: EntityStorage
+    capacity: 1
+    isCollidableWhenOpen: true
+    whitelist: # Use a tag whitelist rather than filtering for PerishableComponent to avoid chefs using body bags for food preservation
+      tags:
+        - VimPilot # Pets
+        - CanPilot # People
+    closeSound:
+      path: /Audio/_Funkystation/Effects/ribcrack.ogg
+    openSound:
+      path: /Audio/_Funkystation/Effects/ribcrack.ogg
+  - type: EntityStorageLayingDownOverride
+  - type: Appearance
+  - type: EntityStorageVisuals
+    stateDoorOpen: open_overlay
+  - type: Pullable
+  - type: AntiRottingContainer
+  - type: ContainerContainer
+    containers:
+      entity_storage: !type:Container
+      paper_label: !type:ContainerSlot
